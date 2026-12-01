@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Tuesday, Dec 1, 2026 · 4:48 PM CT",
+  "updated": "Tuesday, Dec 1, 2026 · 5:17 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2008,6 +2008,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Tue Dec 1 5 PM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 unchanged (live). Apologetics Moral Argument Video Quiz (due tonight) already done 100/100. Next: Memory Verse 3 and Unit 4 Summative Quiz due Fri Dec 4 11:59 PM; Graphic Design weekly 12/1-12/4 due Fri 3:59 PM. Ethos as of 3:58 PM CT today (grades 94/87/87/90/86): Precalculus Quiz 4.5-4.8 shows 0 (due Dec 1) and Test Unit 4 due Dec 7; English Macbeth Unit Test due Fri Dec 4; Sociology Concept Module 1 due Thu Dec 3. No new Canvas inbox mail, announcements, or Ethos messages.",
         "Tue Dec 1 4 PM CT check: Apologetics 86.57% (was 86.52) after Fine-Tuning Argument Understanding Check 100/100; Graphic Design 97.3% unchanged. Ethos re-checked live 4:03 PM CT: English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 — unchanged.",
         "Tue Dec 1 12 PM CT check: Canvas Apologetics 86.52 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (Mon Nov 30 3:49 PM CT; not refreshed this run — the 4 PM check refreshes it).",
         "Tue Dec 1 8 AM CT check: Canvas Apologetics 86.52 and Graphic Design 97.3 unchanged (live Canvas). Ethos grades carried over from the last good pull (Mon Nov 30 3:49 PM CT; not refreshed this run — no browser available).",
@@ -3968,7 +3969,7 @@ window.RECAP_DATA = {
               "group": "Formative"
             }
           ],
-          "note": "Tue Dec 1 4 PM CT pull: 86.57% (was 86.52) — Fine-Tuning Argument: Understanding Check 100/100 graded ~2:52 PM CT. Earlier: Tue Dec 1 12 PM CT pull: unchanged. Earlier: Tue Dec 1 8 AM CT pull: 86.52% unchanged. Earlier: Tue Dec 1 12 AM CT pull: unchanged. Earlier: 86.52% — Canvas live pull Mon Nov 30 ~8 PM CT (was 86.4). Unit 4 Summative Quiz (Memory Section & Essay) scored 80/100 (graded Sun Nov 29 5:56 PM CT). Memory Verse 3 is now 100. New upcoming: Fine-Tuning Argument: Understanding Check due Tue Dec 8; Video Quiz: The Fine-Tuning of the Universe due Fri Dec 11; Summative Exam — The Case for Theism due Fri Dec 11 4:00 PM. Earlier: 86.4% — Canvas live pull Fri Nov 20 ~5:20 PM CT (unchanged). Depth Chart Ladder: Kalam due Fri Nov 20; announcement (Nov 11) says two memory-verse assessments plus Kalam summative essay are coming. Memory Verse 3 and Unit 4 Summative Quiz showed due Dec 4 earlier."
+          "note": "Tue Dec 1 5 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 4 PM CT pull: 86.57% (was 86.52) — Fine-Tuning Argument: Understanding Check 100/100 graded ~2:52 PM CT. Earlier: Tue Dec 1 12 PM CT pull: unchanged. Earlier: Tue Dec 1 8 AM CT pull: 86.52% unchanged. Earlier: Tue Dec 1 12 AM CT pull: unchanged. Earlier: 86.52% — Canvas live pull Mon Nov 30 ~8 PM CT (was 86.4). Unit 4 Summative Quiz (Memory Section & Essay) scored 80/100 (graded Sun Nov 29 5:56 PM CT). Memory Verse 3 is now 100. New upcoming: Fine-Tuning Argument: Understanding Check due Tue Dec 8; Video Quiz: The Fine-Tuning of the Universe due Fri Dec 11; Summative Exam — The Case for Theism due Fri Dec 11 4:00 PM. Earlier: 86.4% — Canvas live pull Fri Nov 20 ~5:20 PM CT (unchanged). Depth Chart Ladder: Kalam due Fri Nov 20; announcement (Nov 11) says two memory-verse assessments plus Kalam summative essay are coming. Memory Verse 3 and Unit 4 Summative Quiz showed due Dec 4 earlier."
         },
         {
           "name": "Graphic Design",
@@ -4091,7 +4092,7 @@ window.RECAP_DATA = {
               "due": "Nov 20"
             }
           ],
-          "note": "Tue Dec 1 4 PM CT pull: unchanged. Earlier: Tue Dec 1 12 PM CT pull: unchanged. Earlier: Tue Dec 1 8 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 12 AM CT pull: unchanged. Earlier: 97.3% — Canvas live pull Mon Nov 30 ~8 PM CT (unchanged). 11/17–11/20 classwork posted 100/100 this morning. Weekly 12/1–12/4 classwork (on paper) due Fri Dec 4. Earlier: 97.3% — Canvas live pull Fri Nov 20 ~5:20 PM CT (unchanged). Weekly 11/17-11/20 classwork (on paper) due Fri Nov 20."
+          "note": "Tue Dec 1 5 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 4 PM CT pull: unchanged. Earlier: Tue Dec 1 12 PM CT pull: unchanged. Earlier: Tue Dec 1 8 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 12 AM CT pull: unchanged. Earlier: 97.3% — Canvas live pull Mon Nov 30 ~8 PM CT (unchanged). 11/17–11/20 classwork posted 100/100 this morning. Weekly 12/1–12/4 classwork (on paper) due Fri Dec 4. Earlier: 97.3% — Canvas live pull Fri Nov 20 ~5:20 PM CT (unchanged). Weekly 11/17-11/20 classwork (on paper) due Fri Nov 20."
         }
       ]
     }
