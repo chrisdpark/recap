@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Tuesday, Dec 1, 2026 · 12:04 AM CT",
+  "updated": "Tuesday, Dec 1, 2026 · 4:10 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Tue Dec 1 4 AM CT check (live Canvas): all seven grades unchanged — Bible 86.65, Worship 96.88, Algebra I 22.56, German I 87.47, World Geography 86.85, Biology 77.85, English I 80.84. Assignment lists carried over from the earlier pull (grades unchanged, so no new grading); items due today (Dec 1, e.g. Biology Pedigree Practice) should be checked at the morning refresh.",
         "Tue Dec 1 12 AM CT check (live Canvas): all seven grades unchanged — Bible 86.65, Worship 96.88, Algebra I 22.56, German I 87.47, World Geography 86.85, Biology 77.85, English I 80.84. Assignment lists carried over from the Mon 8 PM CT pull (grades unchanged, so no new grading); items due today (Dec 1, e.g. Biology Pedigree Practice) should be checked at the morning refresh.",
         "Mon Nov 30 8 PM CT check (live Canvas): English I 80.65 → 80.84 (Romeo and Juliet Balcony Scene Comic 100/100, posted this morning). The other six grades are unchanged — Bible 86.65, Worship 96.88, Algebra I 22.56, German I 87.47, World Geography 86.85, Biology 77.85. Bible: Review Packet (Sub Day) 20/20; Return Exit Ticket 0/4 missing (due 10:55 AM today); new Scene Cards due Dec 2/4/7 and Waiting Exit Ticket due Dec 3; Capstones now due Mon Dec 7 10:55 AM. Algebra: Direct Variation Homework due Wed Dec 2 11 AM; Unit 3 Part 2 Test is marked graded but has no posted score; Station Rotation Review and Linear Inequalities Homework still unsubmitted. Geography this week (Nov 30–Dec 4): Frisco Analysis Questions due Wed Dec 2 and Current Event Post due Fri Dec 4; Nov. 18th Current Event Post is still awaiting a grade. Biology Forensics Project was turned in tonight at 8:03 PM CT (pending review, due Tue 8 AM); Pedigree Practice due Tue Dec 1; Lab 07 Genetics still not turned in. English: Romeo and Juliet Test due Thu Dec 3 8:30 AM; Membean Program 3, Program 4, and Q2 Membean Quiz 2 still not turned in; APA Research Paper pending review.",
         "Sun Nov 22 8 PM CT check (live Canvas): all seven Olen course grades unchanged — Bible 86.65, Worship 96.88, Algebra I 22.56, German I 87.47, World Geography 86.85, Biology 77.85, English I 80.65.",
@@ -1985,6 +1986,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Tue Dec 1 4 AM CT check: Canvas Apologetics 86.52 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (Mon Nov 30 3:49 PM CT; not refreshed this run).",
         "Tue Dec 1 12 AM CT check: Canvas Apologetics 86.52 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (Mon Nov 30 3:49 PM CT; not refreshed this run).",
         "Mon Nov 30 8 PM CT check: Canvas Apologetics 86.4 → 86.52 (Unit 4 Summative Quiz 80/100, graded Sun Nov 29); Graphic Design 97.3 unchanged (11/17–11/20 classwork posted 100 this morning). Upcoming in Canvas: Apologetics Fine-Tuning Understanding Check due Tue Dec 8, Fine-Tuning video quiz and The Case for Theism exam due Fri Dec 11; Graphic Design 12/1–12/4 classwork (on paper) due Fri Dec 4. Ethos as of 3:49 PM CT today: English 94, Physics 87, Government 87, Precalculus 90, Sociology 86. Physics 84→87 this pull; Circular Motion Lab is now posted 0. English DWS #7 is due today; Macbeth Unit Test due Fri Dec 4. No new Ethos messages or announcements.",
         "Sun Nov 22 8 PM CT check: Canvas unchanged (Apologetics 86.4, Graphic Design 97.3). Ethos grades are from the last capture (Fri Nov 20 3:52 PM CT), not refreshed tonight.",
