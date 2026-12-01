@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Sunday, Nov 22, 2026 · 8:10 PM CT",
+  "updated": "Monday, Nov 30, 2026 · 8:11 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Mon Nov 30 8 PM CT check (live Canvas): English I 80.65 → 80.84 (Romeo and Juliet Balcony Scene Comic 100/100, posted this morning). The other six grades are unchanged — Bible 86.65, Worship 96.88, Algebra I 22.56, German I 87.47, World Geography 86.85, Biology 77.85. Bible: Review Packet (Sub Day) 20/20; Return Exit Ticket 0/4 missing (due 10:55 AM today); new Scene Cards due Dec 2/4/7 and Waiting Exit Ticket due Dec 3; Capstones now due Mon Dec 7 10:55 AM. Algebra: Direct Variation Homework due Wed Dec 2 11 AM; Unit 3 Part 2 Test is marked graded but has no posted score; Station Rotation Review and Linear Inequalities Homework still unsubmitted. Geography this week (Nov 30–Dec 4): Frisco Analysis Questions due Wed Dec 2 and Current Event Post due Fri Dec 4; Nov. 18th Current Event Post is still awaiting a grade. Biology Forensics Project was turned in tonight at 8:03 PM CT (pending review, due Tue 8 AM); Pedigree Practice due Tue Dec 1; Lab 07 Genetics still not turned in. English: Romeo and Juliet Test due Thu Dec 3 8:30 AM; Membean Program 3, Program 4, and Q2 Membean Quiz 2 still not turned in; APA Research Paper pending review.",
         "Sun Nov 22 8 PM CT check (live Canvas): all seven Olen course grades unchanged — Bible 86.65, Worship 96.88, Algebra I 22.56, German I 87.47, World Geography 86.85, Biology 77.85, English I 80.65.",
         "Fri Nov 20 5 PM CT check (live Canvas): all seven Olen course grades unchanged since 4 PM — Bible 86.65, Worship 96.88, Algebra I 22.56, German I 87.47, World Geography 86.85, Biology 77.85, English I 80.65. Geography Nov. 18th Current Event Post was turned in Fri 10:26 AM CT (awaiting grade). Nothing else is due this weekend or Mon Nov 23; no Thanksgiving-week items posted in Canvas. Biology posted 'Forensics Day #2' (Thu Nov 19): crime-scene projects still due Nov 30 (A) / Dec 1 (B). Still not showing as turned in: Algebra Unit 3 Part 2 Test + Station Rotation Review (due Thu 11 AM, no score), German Vocabulary Test #1, English Membean Program 3/4 and Q2 Membean Quiz 2, Biology Lab 07 Genetics; English APA Research Paper is submitted, pending review. No new Canvas inbox messages (latest Nov 6).",
         "Fri Nov 20 4 PM CT check (live Canvas): all seven Olen course grades unchanged since noon.",
@@ -76,8 +77,13 @@ window.RECAP_DATA = {
           "period": "P2",
           "source": "canvas",
           "grade": 86.65,
-          "note": "Fri Nov 20 5 PM CT pull: Bible 86.65% unchanged. Earlier: Thu Nov 19 5 PM CT pull: Bible 86.65%. Kings to Exile Summative scored 87/100 (graded Thu 6:40 AM). Earlier: Bible 86.8% (was 86.99) — Sun Nov 15 ~9:54-9:57 PM CT: Jerusalem Falls graded 0/10 (never submitted); Exile and Hope Group Work 5/5 and Exit Ticket 4/4. Mon Nov 16: Kings to Exile Check-in Start/End done; Review Packet (Sub Day) submitted 10:29 AM — awaiting grade. Unit 9 Kings to Exile test Wed Nov 18 in class (study guide on Canvas). Earlier: Mon Nov 16 12 AM CT pull: 86.8% (was 86.99). Earlier: Fri Nov 13 5 PM CT pull: no grade change (86.99%). New: Exile and Hope Group Work turned in Nov 12; Exit Ticket 2/4 pending review. Earlier: 86.99% (was 86.62) — Wed Nov 11 ~12:10 PM CT pull: Psalm 20:7 Memory Verse quiz taken 9:41 AM CT, 100/100. Psalm 20:7 Memory Verse: Picture (omitted from final grade) auto-zeroed 0/100 after its 10:15 AM due time (not submitted). Jerusalem Falls (unlocked 9:35 AM, no due date) still open. | 86.62% (was 85.12) — Mon Nov 9 ~4 PM CT pull: Samuel Summative: (Combined) re-graded 61 → 71/100 (graded ~3:12 PM CT). Nothing else changed. Earlier: 85.12% (unchanged) — Mon Nov 9 noon CT pull: new Formative items: The North Falls (5 pts, omitted from final grade, turned in ~10:42 AM CT), The North Falls: Exit Ticket (4 pts, omitted, turned in ~10:47 AM CT — pending review, 2/4 so far), Psalm 20:7 Memory Verse: Picture (100 pts, omitted, due Wed Nov 11 10:15 AM), Jerusalem Falls (10 pts, unlocks Wed Nov 11 9:35 AM, no due date). Earlier: 85.12% (was 85.26) — as of Mon Nov 9 ~12 AM CT: graded Sun Nov 8 evening: Elijah: Carmel Case File 10/10 (~8:52 PM CT), The Kingdom Splits: Pattern Chart 10/10 (~8:47 PM CT), The Kingdom Splits: Exit Ticket 3/4 (~8:51 PM CT, was pending review). Thursday Choice Board: Turn-In (0/10, not submitted) is no longer omitted from the final grade — Canvas now counts it. Psalm 20:7 Memory Verse now due Wed Nov 11 10:15 AM CT (was Tue Nov 10 11:59 PM; unlocks Mon Nov 9 7:00 AM). New in Canvas: Capstone Part 1: Your Story Exhibit (60 pts summative, file upload/text entry, no due date) and Capstone Part 2: Your Statement (40 pts summative, quiz, no due date) — both unsubmitted. Earlier: 85.26% (was 85.21) — Samuel Summative: (Combined) (100 pts, summative quiz, was due Thu Oct 29 4:00 PM; submitted on time Thu Oct 29 10:37 AM) was graded 53/100 Sun Nov 1 at ~8:03 AM CT, then re-graded to 61/100 at ~10:04 AM CT, which took the grade to 85.21% (it was 90.16% before the summative was graded). Samuel Key Terms Quiz (10 pts) taken Wed Oct 21 (7/10), then retaken Tue Nov 3 at 8:18 AM — second attempt auto-graded 9/10 (Canvas marks it late), raising the grade to 85.26%. David 1: Road to the Throne and David 2: The Promise graded 7/10 each; David 3: The Failure was removed from Canvas. David — What Kind of King? Classwork 12/12 and David — Exit Ticket 3.5/4; Individual Jigsaw: Leviticus still 94 (not counted); Meet Samuel, Saul, and David still awaiting grade; Judges Cycle part 2 and Group Jigsaw still 0. Mon Oct 26 Solomon work (due Mon Oct 26 10:55 AM) was graded Tue Oct 27 evening (~8:40 PM): Solomon: The Heir of David (10 pts; renamed from \"Solomon: The King Who Almost Was\") 4/10; Solomon — Exit Ticket (4-pt quiz) 2/4; Solomon Bell Ringer (Photo) (practice, not counted) uploaded Mon Oct 26 9:42 AM, graded 2/3 that night. Samuel Test: Write the Review (0 pts) was due Thu Oct 29 8:00 AM — Canvas now omits it from the final grade (no longer marked missing). New Sun Nov 1 ~7:00 PM (formative): The Kingdom Splits: Pattern Chart (10 pts, online text entry) due Thu Nov 5 11:59 PM; The Kingdom Splits: Exit Ticket (4-pt quiz) due Fri Nov 6 11:59 PM; Elijah: Carmel Case File (10 pts, online text entry) due Mon Nov 9 11:59 PM; and (added ~7:15 PM) Psalm 20:7 Memory Verse (100 pts, quiz) due Tue Nov 10 11:59 PM. Mon Nov 2 late morning: The Kingdom Splits: Exit Ticket was taken at 10:49 AM — Canvas shows 0/4 pending teacher review (not counted in the grade yet) — and The Kingdom Splits: Pattern Chart was turned in at 10:59 AM (awaiting grade). Wed Nov 4 10:05 AM: Elijah: Carmel Case File (due Mon Nov 9) turned in — awaiting grade. New Thu Nov 5 ~7:06 AM: Thursday Choice Board: Turn-In (10 pts formative, not counted in the grade, online text entry) was due Fri Nov 6 11:59 PM — not submitted; Canvas auto-graded 0/10 Sat Nov 7 ~12:35 AM CT (still not counted).",
           "work": [
+            {
+              "title": "Jerusalem Falls",
+              "status": "zero",
+              "detail": "0/10",
+              "due": ""
+            },
             {
               "title": "Group Jigsaw- The Patriarchs",
               "status": "zero",
@@ -92,33 +98,15 @@ window.RECAP_DATA = {
             },
             {
               "title": "Samuel Test: Write the Review",
-              "status": "due",
-              "detail": "0 pts · online text entry · was due Thu Oct 29 8:00 AM — Canvas now omits it from the final grade (omit_from_final_grade; no longer marked missing; scored 0 Fri Nov 6 ~12:25 PM CT)",
+              "status": "zero",
+              "detail": "0 (omitted from final grade)",
               "due": "Oct 29"
             },
             {
               "title": "Thursday Choice Board: Turn-In",
               "status": "zero",
-              "detail": "0/10 missing — Canvas auto-graded 0 Sat Nov 7 ~12:35 AM CT (was due Fri Nov 6 11:59 PM; not submitted) · 10 pts formative (Canvas now counts it in the grade) · online text entry · new Thu Nov 5 ~7:06 AM",
+              "detail": "0/10 missing",
               "due": "Nov 6"
-            },
-            {
-              "title": "Capstone Part 1: Your Story Exhibit",
-              "status": "due",
-              "detail": "new in Canvas Mon Nov 9 pull · 60 pts summative · file upload or text entry · no due date set in Canvas · unsubmitted",
-              "due": "No due date"
-            },
-            {
-              "title": "Capstone Part 2: Your Statement",
-              "status": "due",
-              "detail": "new in Canvas Mon Nov 9 pull · 40 pts summative · quiz · no due date set in Canvas · unsubmitted",
-              "due": "No due date"
-            },
-            {
-              "title": "The North Falls: Exit Ticket",
-              "status": "due",
-              "detail": "new Mon Nov 9 · 4 pts formative (omitted from final grade) · turned in ~10:47 AM CT — pending review (2/4 so far)",
-              "due": "Nov 9"
             },
             {
               "title": "Psalm 20:7 Memory Verse: Picture",
@@ -127,78 +115,74 @@ window.RECAP_DATA = {
               "due": "Nov 11"
             },
             {
-              "title": "Jerusalem Falls",
+              "title": "Return: Exit Ticket",
               "status": "zero",
-              "detail": "0/10 missing — Canvas graded 0 Sun Nov 15 ~9:57 PM CT (unsubmitted; 10 pts formative)",
-              "due": "No due date"
+              "detail": "0/4 missing — due Mon Nov 30 10:55 AM",
+              "due": "Nov 30"
             },
             {
-              "title": "Exile and Hope Group Work",
+              "title": "Scene Card 1: Beginning",
               "status": "due",
-              "detail": "5/5 graded Sun Nov 15 ~9:55 PM CT (5 pts formative)",
-              "due": "No due date"
+              "detail": "10 pts formative · text entry or file upload · due Wed Dec 2 3:35 PM — unsubmitted",
+              "due": "Dec 2"
             },
             {
-              "title": "Exile and Hope: Exit Ticket",
+              "title": "Scene Card 2: Judges",
               "status": "due",
-              "detail": "4/4 graded Sun Nov 15 ~9:54 PM CT (4 pts formative)",
-              "due": "No due date"
+              "detail": "10 pts formative · text entry or file upload · due Wed Dec 2 3:35 PM — unsubmitted",
+              "due": "Dec 2"
             },
             {
-              "title": "Kings to Exile: Review Packet (Sub Day)",
+              "title": "Waiting: Exit Ticket",
               "status": "due",
-              "detail": "20 pts · submitted Mon Nov 16 10:29 AM CT — awaiting grade · was due Mon Nov 16 10:55 AM",
-              "due": "Nov 16"
+              "detail": "4 pts formative · quiz · due Thu Dec 3 10:55 AM — unsubmitted",
+              "due": "Dec 3"
             },
             {
-              "title": "Kings to Exile Summative: (Combined)",
+              "title": "Scene Card 3: Samuel",
               "status": "due",
-              "detail": "100 pts · Unit 9 test in class Wed Nov 18 (opens 9:35 AM CT, due 10:15 AM) · Part 1 53 pts closed notes, Part 2 47 pts open Bible · study guide posted in Canvas",
-              "due": "Nov 18"
+              "detail": "10 pts formative · text entry or file upload · due Fri Dec 4 3:35 PM — unsubmitted",
+              "due": "Dec 4"
+            },
+            {
+              "title": "Scene Card 4: Kings",
+              "status": "due",
+              "detail": "10 pts formative · text entry or file upload · due Fri Dec 4 3:35 PM — unsubmitted",
+              "due": "Dec 4"
+            },
+            {
+              "title": "Capstone Part 1: Your Story Exhibit",
+              "status": "due",
+              "detail": "60 pts summative · file upload or text entry · due Mon Dec 7 10:55 AM — unsubmitted",
+              "due": "Dec 7"
+            },
+            {
+              "title": "Capstone Part 2: Your Statement",
+              "status": "due",
+              "detail": "40 pts summative · quiz · due Mon Dec 7 10:55 AM — unsubmitted",
+              "due": "Dec 7"
+            },
+            {
+              "title": "Scene Card 5: Exile and Return",
+              "status": "due",
+              "detail": "10 pts formative · text entry or file upload · due Mon Dec 7 10:55 AM — unsubmitted",
+              "due": "Dec 7"
             }
           ],
           "grades": [
             {
-              "title": "1 Samuel Overview Video Check",
-              "score": "5/6",
-              "percent": 83.3,
-              "group": "Formative Assessment",
-              "due": "Oct 5"
-            },
-            {
-              "title": "BibleProject- Genesis 12-50",
-              "score": "95/100",
-              "percent": 95,
-              "group": "Formative Assessment",
-              "due": "Sep 3"
-            },
-            {
-              "title": "David 1: Road to the Throne",
-              "score": "7/10",
-              "percent": 70,
-              "group": "Formative Assessment",
-              "due": "Oct 19"
-            },
-            {
-              "title": "David 2: The Promise",
-              "score": "7/10",
-              "percent": 70,
-              "group": "Formative Assessment",
-              "due": "Oct 19"
-            },
-            {
-              "title": "David — Exit Ticket",
-              "score": "3.5/4",
-              "percent": 87.5,
-              "group": "Formative Assessment",
-              "due": "Oct 15"
-            },
-            {
-              "title": "David — What Kind of King? Classwork",
-              "score": "12/12",
+              "title": "Genesis 4-6 Playlist",
+              "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Oct 15"
+              "due": "Aug 26"
+            },
+            {
+              "title": "Key Terms Quiz 1",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Aug 26"
             },
             {
               "title": "Did The Flood Fix The Problem?",
@@ -208,52 +192,38 @@ window.RECAP_DATA = {
               "due": "Aug 27"
             },
             {
-              "title": "Elijah: Carmel Case File",
-              "score": "10/10",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Nov 9"
-            },
-            {
-              "title": "Exit Ticket Exodus 19 40",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Sep 14"
-            },
-            {
-              "title": "Exit Ticket: Joshua Judges",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Sep 30"
-            },
-            {
-              "title": "Exodus 34:6-7a Memory Verse",
+              "title": "The Flood and Babel-Slides Reading",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Sep 28"
+              "due": "Aug 27"
             },
             {
-              "title": "Explore Part 1: Numbers and Deuteronomy",
+              "title": "Unit 1 Genesis Test Readiness Check",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Sep 24"
+              "due": "Sep 2"
             },
             {
-              "title": "Genesis 4-6 Playlist",
-              "score": "100/100",
-              "percent": 100,
+              "title": "BibleProject- Genesis 12-50",
+              "score": "95/100",
+              "percent": 95,
               "group": "Formative Assessment",
-              "due": "Aug 26"
+              "due": "Sep 3"
             },
             {
               "title": "Group Jigsaw- The Patriarchs",
               "score": "0/100",
               "percent": 0,
               "group": "Formative Assessment",
+              "due": "Sep 3"
+            },
+            {
+              "title": "U1Test: Units 1: Genesis 1-11",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Summative Assessment",
               "due": "Sep 3"
             },
             {
@@ -264,10 +234,53 @@ window.RECAP_DATA = {
               "due": "Sep 9"
             },
             {
-              "title": "Individual Jigsaw: Leviticus",
-              "score": "94/100",
-              "percent": 94,
-              "group": "Formative Assessment (not counted in average)"
+              "title": "Quiz Key Terms Unit 3",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 10"
+            },
+            {
+              "title": "Exit Ticket Exodus 19 40",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Sep 14"
+            },
+            {
+              "title": "Leviticus- Bibleproject Reflection",
+              "score": "96/100",
+              "percent": 96,
+              "group": "Formative Assessment",
+              "due": "Sep 16"
+            },
+            {
+              "title": "U2&3Test: Units 2 and 3",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Summative Assessment",
+              "due": "Sep 16"
+            },
+            {
+              "title": "Explore Part 1: Numbers and Deuteronomy",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 24"
+            },
+            {
+              "title": "Exodus 34:6-7a Memory Verse",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 28"
+            },
+            {
+              "title": "Exit Ticket: Joshua Judges",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Sep 30"
             },
             {
               "title": "Judges Cycle part 1",
@@ -284,32 +297,18 @@ window.RECAP_DATA = {
               "due": "Oct 1"
             },
             {
-              "title": "Key Terms Quiz 1",
-              "score": "100/100",
-              "percent": 100,
+              "title": "1 Samuel Overview Video Check",
+              "score": "5/6",
+              "percent": 83.3,
               "group": "Formative Assessment",
-              "due": "Aug 26"
+              "due": "Oct 5"
             },
             {
-              "title": "Leviticus- Bibleproject Reflection",
-              "score": "96/100",
-              "percent": 96,
-              "group": "Formative Assessment",
-              "due": "Sep 16"
-            },
-            {
-              "title": "Quiz Key Terms Unit 3",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 10"
-            },
-            {
-              "title": "Samuel Key Terms Quiz",
-              "score": "9/10",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Oct 21"
+              "title": "SummativeTest — Torah Summative Exam",
+              "score": "92/100",
+              "percent": 92,
+              "group": "Summative Assessment",
+              "due": "Oct 5"
             },
             {
               "title": "Samuel — What Kind of King? Part 1",
@@ -324,6 +323,48 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Oct 8"
+            },
+            {
+              "title": "What Kind of King? — Exit Ticket",
+              "score": "4/4",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 8"
+            },
+            {
+              "title": "David — Exit Ticket",
+              "score": "3.5/4",
+              "percent": 87.5,
+              "group": "Formative Assessment",
+              "due": "Oct 15"
+            },
+            {
+              "title": "David — What Kind of King? Classwork",
+              "score": "12/12",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 15"
+            },
+            {
+              "title": "David 1: Road to the Throne",
+              "score": "7/10",
+              "percent": 70,
+              "group": "Formative Assessment",
+              "due": "Oct 19"
+            },
+            {
+              "title": "David 2: The Promise",
+              "score": "7/10",
+              "percent": 70,
+              "group": "Formative Assessment",
+              "due": "Oct 19"
+            },
+            {
+              "title": "Samuel Key Terms Quiz",
+              "score": "9/10",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Oct 21"
             },
             {
               "title": "Solomon Bell Ringer (Photo)",
@@ -347,58 +388,11 @@ window.RECAP_DATA = {
               "due": "Oct 26"
             },
             {
-              "title": "The Flood and Babel-Slides Reading",
-              "score": "100/100",
-              "percent": 100,
+              "title": "Samuel Test: Write the Review",
+              "score": "0",
+              "percent": null,
               "group": "Formative Assessment",
-              "due": "Aug 27"
-            },
-            {
-              "title": "The Kingdom Splits: Exit Ticket",
-              "score": "3/4",
-              "percent": 75,
-              "group": "Formative Assessment",
-              "due": "Nov 6"
-            },
-            {
-              "title": "The Kingdom Splits: Pattern Chart",
-              "score": "10/10",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Nov 5"
-            },
-            {
-              "title": "The North Falls",
-              "score": "5/5",
-              "percent": 100,
-              "group": "Formative Assessment"
-            },
-            {
-              "title": "The North Falls: Exit Ticket",
-              "score": "4/4",
-              "percent": 100,
-              "group": "Formative Assessment"
-            },
-            {
-              "title": "Thursday Choice Board: Turn-In",
-              "score": "0/10",
-              "percent": 0,
-              "group": "Formative Assessment",
-              "due": "Nov 6"
-            },
-            {
-              "title": "Unit 1 Genesis Test Readiness Check",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 2"
-            },
-            {
-              "title": "What Kind of King? — Exit Ticket",
-              "score": "4/4",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 8"
+              "due": "Oct 29"
             },
             {
               "title": "Samuel Summative: (Combined)",
@@ -408,25 +402,32 @@ window.RECAP_DATA = {
               "due": "Oct 29"
             },
             {
-              "title": "SummativeTest — Torah Summative Exam",
-              "score": "92/100",
-              "percent": 92,
-              "group": "Summative Assessment",
-              "due": "Oct 5"
-            },
-            {
-              "title": "U1Test: Units 1: Genesis 1-11",
-              "score": "100/100",
+              "title": "The Kingdom Splits: Pattern Chart",
+              "score": "10/10",
               "percent": 100,
-              "group": "Summative Assessment",
-              "due": "Sep 3"
+              "group": "Formative Assessment",
+              "due": "Nov 5"
             },
             {
-              "title": "U2&3Test: Units 2 and 3",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Summative Assessment",
-              "due": "Sep 16"
+              "title": "The Kingdom Splits: Exit Ticket",
+              "score": "3/4",
+              "percent": 75,
+              "group": "Formative Assessment",
+              "due": "Nov 6"
+            },
+            {
+              "title": "Thursday Choice Board: Turn-In",
+              "score": "0/10",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Nov 6"
+            },
+            {
+              "title": "Elijah: Carmel Case File",
+              "score": "10/10",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 9"
             },
             {
               "title": "Psalm 20:7 Memory Verse",
@@ -434,6 +435,34 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Nov 11"
+            },
+            {
+              "title": "Psalm 20:7 Memory Verse: Picture",
+              "score": "0/100",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Nov 11"
+            },
+            {
+              "title": "Kings to Exile: Review Packet (Sub Day)",
+              "score": "20/20",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 16"
+            },
+            {
+              "title": "Kings to Exile Summative: (Combined)",
+              "score": "87/100",
+              "percent": 87,
+              "group": "Summative Assessment",
+              "due": "Nov 18"
+            },
+            {
+              "title": "Return: Exit Ticket",
+              "score": "0/4",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Nov 30"
             },
             {
               "title": "Exile and Hope Group Work",
@@ -448,12 +477,31 @@ window.RECAP_DATA = {
               "group": "Formative Assessment"
             },
             {
+              "title": "Individual Jigsaw: Leviticus",
+              "score": "94",
+              "percent": null,
+              "group": "Formative Assessment"
+            },
+            {
               "title": "Jerusalem Falls",
               "score": "0/10",
               "percent": 0,
               "group": "Formative Assessment"
+            },
+            {
+              "title": "The North Falls",
+              "score": "5/5",
+              "percent": 100,
+              "group": "Formative Assessment"
+            },
+            {
+              "title": "The North Falls: Exit Ticket",
+              "score": "4/4",
+              "percent": 100,
+              "group": "Formative Assessment"
             }
-          ]
+          ],
+          "note": "Mon Nov 30 8 PM CT pull: Bible 86.65% unchanged. Kings to Exile: Review Packet (Sub Day) scored 20/20 (Sun Nov 29 6:06 PM CT). Return: Exit Ticket posted 0/4 missing (due Mon 10:55 AM, not submitted). New Scene Cards due Wed Dec 2 (Beginning, Judges), Thu Dec 3 Waiting Exit Ticket, Fri Dec 4 (Samuel, Kings), and Mon Dec 7 (Exile and Return). Capstone Part 1 and Part 2 now have due dates of Mon Dec 7 10:55 AM. Earlier: Fri Nov 20 5 PM CT pull: Bible 86.65% unchanged. Earlier: Thu Nov 19 5 PM CT pull: Bible 86.65%. Kings to Exile Summative scored 87/100 (graded Thu 6:40 AM). Earlier: Bible 86.8% (was 86.99) — Sun Nov 15 ~9:54-9:57 PM CT: Jerusalem Falls graded 0/10 (never submitted); Exile and Hope Group Work 5/5 and Exit Ticket 4/4. Mon Nov 16: Kings to Exile Check-in Start/End done; Review Packet (Sub Day) submitted 10:29 AM — awaiting grade. Unit 9 Kings to Exile test Wed Nov 18 in class (study guide on Canvas). Earlier: Mon Nov 16 12 AM CT pull: 86.8% (was 86.99). Earlier: Fri Nov 13 5 PM CT pull: no grade change (86.99%). New: Exile and Hope Group Work turned in Nov 12; Exit Ticket 2/4 pending review. Earlier: 86.99% (was 86.62) — Wed Nov 11 ~12:10 PM CT pull: Psalm 20:7 Memory Verse quiz taken 9:41 AM CT, 100/100. Psalm 20:7 Memory Verse: Picture (omitted from final grade) auto-zeroed 0/100 after its 10:15 AM due time (not submitted). Jerusalem Falls (unlocked 9:35 AM, no due date) still open. | 86.62% (was 85.12) — Mon Nov 9 ~4 PM CT pull: Samuel Summative: (Combined) re-graded 61 → 71/100 (graded ~3:12 PM CT). Nothing else changed. Earlier: 85.12% (unchanged) — Mon Nov 9 noon CT pull: new Formative items: The North Falls (5 pts, omitted from final grade, turned in ~10:42 AM CT), The North Falls: Exit Ticket (4 pts, omitted, turned in ~10:47 AM CT — pending review, 2/4 so far), Psalm 20:7 Memory Verse: Picture (100 pts, omitted, due Wed Nov 11 10:15 AM), Jerusalem Falls (10 pts, unlocks Wed Nov 11 9:35 AM, no due date). Earlier: 85.12% (was 85.26) — as of Mon Nov 9 ~12 AM CT: graded Sun Nov 8 evening: Elijah: Carmel Case File 10/10 (~8:52 PM CT), The Kingdom Splits: Pattern Chart 10/10 (~8:47 PM CT), The Kingdom Splits: Exit Ticket 3/4 (~8:51 PM CT, was pending review). Thursday Choice Board: Turn-In (0/10, not submitted) is no longer omitted from the final grade — Canvas now counts it. Psalm 20:7 Memory Verse now due Wed Nov 11 10:15 AM CT (was Tue Nov 10 11:59 PM; unlocks Mon Nov 9 7:00 AM). New in Canvas: Capstone Part 1: Your Story Exhibit (60 pts summative, file upload/text entry, no due date) and Capstone Part 2: Your Statement (40 pts summative, quiz, no due date) — both unsubmitted. Earlier: 85.26% (was 85.21) — Samuel Summative: (Combined) (100 pts, summative quiz, was due Thu Oct 29 4:00 PM; submitted on time Thu Oct 29 10:37 AM) was graded 53/100 Sun Nov 1 at ~8:03 AM CT, then re-graded to 61/100 at ~10:04 AM CT, which took the grade to 85.21% (it was 90.16% before the summative was graded). Samuel Key Terms Quiz (10 pts) taken Wed Oct 21 (7/10), then retaken Tue Nov 3 at 8:18 AM — second attempt auto-graded 9/10 (Canvas marks it late), raising the grade to 85.26%. David 1: Road to the Throne and David 2: The Promise graded 7/10 each; David 3: The Failure was removed from Canvas. David — What Kind of King? Classwork 12/12 and David — Exit Ticket 3.5/4; Individual Jigsaw: Leviticus still 94 (not counted); Meet Samuel, Saul, and David still awaiting grade; Judges Cycle part 2 and Group Jigsaw still 0. Mon Oct 26 Solomon work (due Mon Oct 26 10:55 AM) was graded Tue Oct 27 evening (~8:40 PM): Solomon: The Heir of David (10 pts; renamed from \"Solomon: The King Who Almost Was\") 4/10; Solomon — Exit Ticket (4-pt quiz) 2/4; Solomon Bell Ringer (Photo) (practice, not counted) uploaded Mon Oct 26 9:42 AM, graded 2/3 that night. Samuel Test: Write the Review (0 pts) was due Thu Oct 29 8:00 AM — Canvas now omits it from the final grade (no longer marked missing). New Sun Nov 1 ~7:00 PM (formative): The Kingdom Splits: Pattern Chart (10 pts, online text entry) due Thu Nov 5 11:59 PM; The Kingdom Splits: Exit Ticket (4-pt quiz) due Fri Nov 6 11:59 PM; Elijah: Carmel Case File (10 pts, online text entry) due Mon Nov 9 11:59 PM; and (added ~7:15 PM) Psalm 20:7 Memory Verse (100 pts, quiz) due Tue Nov 10 11:59 PM. Mon Nov 2 late morning: The Kingdom Splits: Exit Ticket was taken at 10:49 AM — Canvas shows 0/4 pending teacher review (not counted in the grade yet) — and The Kingdom Splits: Pattern Chart was turned in at 10:59 AM (awaiting grade). Wed Nov 4 10:05 AM: Elijah: Carmel Case File (due Mon Nov 9) turned in — awaiting grade. New Thu Nov 5 ~7:06 AM: Thursday Choice Board: Turn-In (10 pts formative, not counted in the grade, online text entry) was due Fri Nov 6 11:59 PM — not submitted; Canvas auto-graded 0/10 Sat Nov 7 ~12:35 AM CT (still not counted)."
         },
         {
           "name": "Intro to Worship Culture",
@@ -461,7 +509,6 @@ window.RECAP_DATA = {
           "period": "P3",
           "source": "canvas",
           "grade": 96.88,
-          "note": "Fri Nov 20 5 PM CT pull: 96.88% unchanged; no assignments. Earlier: Mon Nov 16 5 PM CT pull: 96.88% (unchanged); no assignments or calendar items. Fri Nov 13 5 PM CT pull: no change. Earlier: 96.88% (was 99.96) — Mon Nov 9 8 AM CT: 11 previously-removed items are back in Canvas, all graded: Sight-Singing Exam 1 85/100, Sight-Singing 10 95/100, Program Run-through 2 98/100, others 100/100 (Sight-Singing 8/9, Program Run-Through 3, Solos/Sm Ens for Program x2, Veteran's Day Medley Pts 1–3). Nothing missing or overdue.",
           "work": [],
           "grades": [
             {
@@ -472,67 +519,11 @@ window.RECAP_DATA = {
               "due": "Aug 24"
             },
             {
-              "title": "Brave Part 2",
+              "title": "Washed part 1",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Sep 22"
-            },
-            {
-              "title": "Brave part 1",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 15"
-            },
-            {
-              "title": "Last Surrender part 1",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 1"
-            },
-            {
-              "title": "Last Surrender part 2",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 8"
-            },
-            {
-              "title": "National Anthem part 1",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Aug 28"
-            },
-            {
-              "title": "National Anthem part 2",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 4"
-            },
-            {
-              "title": "National Anthem part 3",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 10"
-            },
-            {
-              "title": "Program Run-Through 3",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 30"
-            },
-            {
-              "title": "Program Run-through 2",
-              "score": "98/100",
-              "percent": 98,
-              "group": "Formative Assessment",
-              "due": "Oct 23"
+              "due": "Aug 25"
             },
             {
               "title": "Sight-Singing 1",
@@ -542,11 +533,25 @@ window.RECAP_DATA = {
               "due": "Aug 26"
             },
             {
-              "title": "Sight-Singing 10",
-              "score": "95/100",
-              "percent": 95,
+              "title": "National Anthem part 1",
+              "score": "100/100",
+              "percent": 100,
               "group": "Formative Assessment",
-              "due": "Oct 28"
+              "due": "Aug 28"
+            },
+            {
+              "title": "Washed part 2",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Aug 31"
+            },
+            {
+              "title": "Last Surrender part 1",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 1"
             },
             {
               "title": "Sight-Singing 2",
@@ -556,11 +561,39 @@ window.RECAP_DATA = {
               "due": "Sep 2"
             },
             {
+              "title": "National Anthem part 2",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 4"
+            },
+            {
+              "title": "Last Surrender part 2",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 8"
+            },
+            {
               "title": "Sight-Singing 3",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Sep 9"
+            },
+            {
+              "title": "National Anthem part 3",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 10"
+            },
+            {
+              "title": "Brave part 1",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 15"
             },
             {
               "title": "Sight-Singing 4",
@@ -570,11 +603,39 @@ window.RECAP_DATA = {
               "due": "Sep 16"
             },
             {
+              "title": "TAPPS Piece",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 18"
+            },
+            {
+              "title": "Brave Part 2",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 22"
+            },
+            {
               "title": "Sight-Singing 5",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Sep 23"
+            },
+            {
+              "title": "National Anthem Part 4",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Summative Assessment",
+              "due": "Sep 25"
+            },
+            {
+              "title": "You Raise Me Up",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 29"
             },
             {
               "title": "Sight-Singing 6",
@@ -584,6 +645,13 @@ window.RECAP_DATA = {
               "due": "Sep 30"
             },
             {
+              "title": "Run-through of Program",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Summative Assessment",
+              "due": "Oct 6"
+            },
+            {
               "title": "Sight-Singing 7",
               "score": "100/100",
               "percent": 100,
@@ -591,25 +659,11 @@ window.RECAP_DATA = {
               "due": "Oct 7"
             },
             {
-              "title": "Sight-Singing 8",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 14"
-            },
-            {
-              "title": "Sight-Singing 9",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 21"
-            },
-            {
-              "title": "Solos/Sm Ens for Program",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 16"
+              "title": "Sight-Singing Exam 1",
+              "score": "85/100",
+              "percent": 85,
+              "group": "Summative Assessment",
+              "due": "Oct 13"
             },
             {
               "title": "Solos/Sm Ensembles for Program",
@@ -619,11 +673,32 @@ window.RECAP_DATA = {
               "due": "Oct 13"
             },
             {
-              "title": "TAPPS Piece",
+              "title": "Sight-Singing 8",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Sep 18"
+              "due": "Oct 14"
+            },
+            {
+              "title": "Solos/Sm Ens for Program",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 16"
+            },
+            {
+              "title": "Sight-Singing 9",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 21"
+            },
+            {
+              "title": "Program Run-through 2",
+              "score": "98/100",
+              "percent": 98,
+              "group": "Formative Assessment",
+              "due": "Oct 23"
             },
             {
               "title": "Veteran's Day Medley Pt 1",
@@ -631,6 +706,20 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Oct 27"
+            },
+            {
+              "title": "Sight-Singing 10",
+              "score": "95/100",
+              "percent": 95,
+              "group": "Formative Assessment",
+              "due": "Oct 28"
+            },
+            {
+              "title": "Program Run-Through 3",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 30"
             },
             {
               "title": "Veteran's Day Medley Pt 2",
@@ -645,50 +734,9 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Nov 6"
-            },
-            {
-              "title": "Washed part 1",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Aug 25"
-            },
-            {
-              "title": "Washed part 2",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Aug 31"
-            },
-            {
-              "title": "You Raise Me Up",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 29"
-            },
-            {
-              "title": "National Anthem Part 4",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Summative Assessment",
-              "due": "Sep 25"
-            },
-            {
-              "title": "Run-through of Program",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Summative Assessment",
-              "due": "Oct 6"
-            },
-            {
-              "title": "Sight-Singing Exam 1",
-              "score": "85/100",
-              "percent": 85,
-              "group": "Summative Assessment",
-              "due": "Oct 13"
             }
-          ]
+          ],
+          "note": "Mon Nov 30 8 PM CT pull: 96.88% unchanged; no open assignments. Earlier: Fri Nov 20 5 PM CT pull: 96.88% unchanged; no assignments. Earlier: Mon Nov 16 5 PM CT pull: 96.88% (unchanged); no assignments or calendar items. Fri Nov 13 5 PM CT pull: no change. Earlier: 96.88% (was 99.96) — Mon Nov 9 8 AM CT: 11 previously-removed items are back in Canvas, all graded: Sight-Singing Exam 1 85/100, Sight-Singing 10 95/100, Program Run-through 2 98/100, others 100/100 (Sight-Singing 8/9, Program Run-Through 3, Solos/Sm Ens for Program x2, Veteran's Day Medley Pts 1–3). Nothing missing or overdue."
         },
         {
           "name": "Algebra I",
@@ -696,7 +744,6 @@ window.RECAP_DATA = {
           "period": "P4",
           "source": "canvas",
           "grade": 22.56,
-          "note": "Fri Nov 20 5 PM CT pull: 22.56% unchanged; Unit 3 Part 2 Test / Station Rotation Review (due Thu 11 AM) still show no score. Earlier: Mon Nov 16 5 PM CT pull: Algebra I 22.56% (was 22.74). Sun Nov 15 ~9:35 PM CT: Quiz 5 (Lessons 3.6-3.9) released 12/20; ~9:54 PM Point Slope Form Delta HW (20 pts) graded 0 (never submitted). Unit 2 schedule page still ends at Lesson 6; no new Algebra announcements. Earlier: Mon Nov 16 12 AM CT pull: 22.56% (was 22.74). Earlier: Fri Nov 13 5 PM CT pull: no change. Earlier: 22.74% (unchanged) — Mon Nov 9 ~10:57 AM CT: 11/5 Delta Math Classwork (50 pts, due 11:00 AM) submitted and marked graded (no score posted in Canvas yet). Earlier: 22.74% (was 21.44) — Wed Nov 4 ~2:03 PM: Unit 3 Part 1 Test score released: 32/100. Earlier (23.16 → 21.44): Chapter 2 Test 15/100; 2.2/2.3 Delta Math HW 0; 2.5–2.7 HW not submitted. Unit 2 schedule still ends at Lesson 6. Slope Intercept Form Homework (20 pts, due Mon Oct 19 11:00 AM) was never submitted and was graded 0/20 Mon Nov 2 ~11:51 PM, dropping the grade from 23.16% to 21.44%. Quiz 4 (3.1–3.4, 20 pts, in class Wed Oct 21) score released Mon Oct 26 11:57 AM: 0/20. Unit 3 Part 1 Test (100 pts, Lessons 1–4: Slope-Intercept Form) was Thu Oct 29 11:00 AM in class — Mr. Seegers marked it graded Mon Nov 2 ~11:55 PM; score released Wed Nov 4 ~2:03 PM: 32/100. Mr. Seegers posted a Chapter 3 Part 1 Test Review announcement Wed Oct 28 ~11:00 AM CT with a review packet (C3Test1Review.pdf); 4th period took the test Thu Oct 29 in class, 3rd period Fri Oct 30. New Mon Nov 2 ~12:23 PM: Point Slope Form Delta HW (now 20 pts, was 10; formative, Delta Math) was due Wed Nov 4 12:00 PM — not submitted; now overdue. Wed Nov 4 ~2:09 PM: Mr. Seegers sent a Canvas inbox note (\"Scored less than 75 on Unit 3 Part 1 Test\"): Olen scored below 75% on the Slope-Intercept Form summative; students get one Redemption per quarter per class (let him know if Olen wants to pursue it), and Olen can schedule zero-period review by Google Chat. New Thu Nov 5 ~1:34 AM: 11/5 Delta Math Classwork (50 pts formative, Delta Math / external tool) due Mon Nov 9 11:00 AM. Thu Nov 5 ~9:00 AM: Mr. Seegers posted \"Instructions for Class Today\" — watch the Standard Form video playlist, then work 11/5 Delta Math Classwork (50 pts formative, due Mon Nov 9 11:00 AM); unfinished classwork is homework.",
           "work": [
             {
               "title": "2.2 Delta Math HW",
@@ -711,49 +758,90 @@ window.RECAP_DATA = {
               "due": "Sep 28"
             },
             {
-              "title": "2.5-2.7 Delta Math HW",
-              "status": "overdue",
-              "detail": "not submitted",
-              "due": "Oct 5"
-            },
-            {
-              "title": "Chapter 2 Test: 2.1-2.7",
-              "status": "zero",
-              "detail": "15/100",
-              "due": "Oct 7"
-            },
-            {
               "title": "Slope Intercept Form Homework",
               "status": "zero",
-              "detail": "0/20 · was due Mon Oct 19 11:00 AM — never submitted; graded 0 Mon Nov 2 ~11:51 PM",
+              "detail": "0/20",
               "due": "Oct 19"
             },
             {
               "title": "Quiz 4: Quiz 3.1 - 3.4",
               "status": "zero",
-              "detail": "0/20 · in class Wed Oct 21 · score released Mon Oct 26 11:57 AM",
+              "detail": "0/20",
               "due": "Oct 21"
-            },
-            {
-              "title": "Unit 3 Part 1 Test",
-              "status": "zero",
-              "detail": "32/100 · Lessons 1–4: Slope-Intercept Form · taken in class Thu Oct 29 · score released Wed Nov 4 ~2:03 PM · Mr. Seegers' Wed Nov 4 2:09 PM note offers one Redemption per quarter",
-              "due": "Oct 29"
             },
             {
               "title": "Point Slope Form Delta HW",
               "status": "zero",
-              "detail": "0/20 · was due Wed Nov 4 12:00 PM — never submitted; graded 0 Sun Nov 15 ~9:54 PM CT",
+              "detail": "0/20",
               "due": "Nov 4"
             },
             {
-              "title": "Quiz 5: Lessons 3.6-3.9",
-              "status": "zero",
-              "detail": "12/20 (60%) · in class Thu Nov 12 · score released Sun Nov 15 ~9:35 PM CT",
-              "due": "Nov 12"
+              "title": "2.5-2.7 Delta Math HW",
+              "status": "overdue",
+              "detail": "20 pts · online · not submitted",
+              "due": "Oct 5"
+            },
+            {
+              "title": "Linear Inequalities Homework",
+              "status": "overdue",
+              "detail": "20 pts · online · not submitted",
+              "due": "Nov 18"
+            },
+            {
+              "title": "Station Rotation Review",
+              "status": "overdue",
+              "detail": "20 pts · on paper · not submitted",
+              "due": "Nov 19"
+            },
+            {
+              "title": "Unit 3 Part 2 Test",
+              "status": "overdue",
+              "detail": "100 pts summative · due Thu Nov 19 11:00 AM · Canvas marked graded Sun Nov 29 10:24 PM CT but no score has been posted yet",
+              "due": "Nov 19"
+            },
+            {
+              "title": "Direct Variation Homework",
+              "status": "due",
+              "detail": "20 pts formative · online · due Wed Dec 2 11:00 AM — unsubmitted",
+              "due": "Dec 2"
             }
           ],
           "grades": [
+            {
+              "title": "Get More Math Sign Up",
+              "score": "10/10",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Aug 24"
+            },
+            {
+              "title": "Quiz 1: 1.1-1.4",
+              "score": "2/20",
+              "percent": 10,
+              "group": "Summative Assessment",
+              "due": "Aug 27"
+            },
+            {
+              "title": "Chapter 1 Test: 1.1-1.4",
+              "score": "23/100",
+              "percent": 23,
+              "group": "Summative Assessment",
+              "due": "Sep 2"
+            },
+            {
+              "title": "Algebra Karaoke Performance",
+              "score": "25/25",
+              "percent": 100,
+              "group": "Summative Assessment",
+              "due": "Sep 3"
+            },
+            {
+              "title": "Quiz 2: 1.5-1.7",
+              "score": "5.75/20",
+              "percent": 28.8,
+              "group": "Summative Assessment",
+              "due": "Sep 11"
+            },
             {
               "title": "2.2 Delta Math HW",
               "score": "0/20",
@@ -769,32 +857,11 @@ window.RECAP_DATA = {
               "due": "Sep 28"
             },
             {
-              "title": "Get More Math Sign Up",
-              "score": "10/10",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Aug 24"
-            },
-            {
-              "title": "Slope Intercept Form Homework",
-              "score": "0/20",
-              "percent": 0,
-              "group": "Formative Assessment",
-              "due": "Oct 19"
-            },
-            {
-              "title": "Algebra Karaoke Performance",
-              "score": "25/25",
-              "percent": 100,
+              "title": "Quiz 3: 2.1-2.4",
+              "score": "4/20",
+              "percent": 20,
               "group": "Summative Assessment",
-              "due": "Sep 3"
-            },
-            {
-              "title": "Chapter 1 Test: 1.1-1.4",
-              "score": "23/100",
-              "percent": 23,
-              "group": "Summative Assessment",
-              "due": "Sep 2"
+              "due": "Sep 28"
             },
             {
               "title": "Chapter 2 Test: 2.1-2.7",
@@ -804,25 +871,11 @@ window.RECAP_DATA = {
               "due": "Oct 7"
             },
             {
-              "title": "Quiz 1: 1.1-1.4",
-              "score": "2/20",
-              "percent": 10,
-              "group": "Summative Assessment",
-              "due": "Aug 27"
-            },
-            {
-              "title": "Quiz 2: 1.5-1.7",
-              "score": "5.75/20",
-              "percent": 28.7,
-              "group": "Summative Assessment",
-              "due": "Sep 11"
-            },
-            {
-              "title": "Quiz 3: 2.1-2.4",
-              "score": "4/20",
-              "percent": 20,
-              "group": "Summative Assessment",
-              "due": "Sep 28"
+              "title": "Slope Intercept Form Homework",
+              "score": "0/20",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Oct 19"
             },
             {
               "title": "Quiz 4: Quiz 3.1 - 3.4",
@@ -839,20 +892,28 @@ window.RECAP_DATA = {
               "due": "Oct 29"
             },
             {
-              "title": "Quiz 5: Lessons 3.6-3.9",
-              "score": "12/20",
-              "percent": 60,
-              "group": "Formative Assessment",
-              "due": "Nov 12"
-            },
-            {
               "title": "Point Slope Form Delta HW",
               "score": "0/20",
               "percent": 0,
               "group": "Formative Assessment",
               "due": "Nov 4"
+            },
+            {
+              "title": "11/5 Delta Math Classwork",
+              "score": "4/50",
+              "percent": 8,
+              "group": "Formative Assessment",
+              "due": "Nov 9"
+            },
+            {
+              "title": "Quiz 5: Lessons 3.6-3.9",
+              "score": "12/20",
+              "percent": 60,
+              "group": "Summative Assessment",
+              "due": "Nov 12"
             }
-          ]
+          ],
+          "note": "Mon Nov 30 8 PM CT pull: 22.56% unchanged. Direct Variation Homework is due Wed Dec 2 11:00 AM. Unit 3 Part 2 Test (due Thu Nov 19) was marked graded Sun Nov 29 10:24 PM CT but no score has been posted. Station Rotation Review (due Thu Nov 19) and Linear Inequalities Homework (due Wed Nov 18) are still unsubmitted / no score. Algebra modules show Unit 3 Notes (updated Tue Nov 17) and no Unit 3 schedule page; Unit 2 Schedule is unchanged since Sep 24. Earlier: Fri Nov 20 5 PM CT pull: 22.56% unchanged; Unit 3 Part 2 Test / Station Rotation Review (due Thu 11 AM) still show no score. Earlier: Mon Nov 16 5 PM CT pull: Algebra I 22.56% (was 22.74). Sun Nov 15 ~9:35 PM CT: Quiz 5 (Lessons 3.6-3.9) released 12/20; ~9:54 PM Point Slope Form Delta HW (20 pts) graded 0 (never submitted). Unit 2 schedule page still ends at Lesson 6; no new Algebra announcements. Earlier: Mon Nov 16 12 AM CT pull: 22.56% (was 22.74). Earlier: Fri Nov 13 5 PM CT pull: no change. Earlier: 22.74% (unchanged) — Mon Nov 9 ~10:57 AM CT: 11/5 Delta Math Classwork (50 pts, due 11:00 AM) submitted and marked graded (no score posted in Canvas yet). Earlier: 22.74% (was 21.44) — Wed Nov 4 ~2:03 PM: Unit 3 Part 1 Test score released: 32/100. Earlier (23.16 → 21.44): Chapter 2 Test 15/100; 2.2/2.3 Delta Math HW 0; 2.5–2.7 HW not submitted. Unit 2 schedule still ends at Lesson 6. Slope Intercept Form Homework (20 pts, due Mon Oct 19 11:00 AM) was never submitted and was graded 0/20 Mon Nov 2 ~11:51 PM, dropping the grade from 23.16% to 21.44%. Quiz 4 (3.1–3.4, 20 pts, in class Wed Oct 21) score released Mon Oct 26 11:57 AM: 0/20. Unit 3 Part 1 Test (100 pts, Lessons 1–4: Slope-Intercept Form) was Thu Oct 29 11:00 AM in class — Mr. Seegers marked it graded Mon Nov 2 ~11:55 PM; score released Wed Nov 4 ~2:03 PM: 32/100. Mr. Seegers posted a Chapter 3 Part 1 Test Review announcement Wed Oct 28 ~11:00 AM CT with a review packet (C3Test1Review.pdf); 4th period took the test Thu Oct 29 in class, 3rd period Fri Oct 30. New Mon Nov 2 ~12:23 PM: Point Slope Form Delta HW (now 20 pts, was 10; formative, Delta Math) was due Wed Nov 4 12:00 PM — not submitted; now overdue. Wed Nov 4 ~2:09 PM: Mr. Seegers sent a Canvas inbox note (\"Scored less than 75 on Unit 3 Part 1 Test\"): Olen scored below 75% on the Slope-Intercept Form summative; students get one Redemption per quarter per class (let him know if Olen wants to pursue it), and Olen can schedule zero-period review by Google Chat. New Thu Nov 5 ~1:34 AM: 11/5 Delta Math Classwork (50 pts formative, Delta Math / external tool) due Mon Nov 9 11:00 AM. Thu Nov 5 ~9:00 AM: Mr. Seegers posted \"Instructions for Class Today\" — watch the Standard Form video playlist, then work 11/5 Delta Math Classwork (50 pts formative, due Mon Nov 9 11:00 AM); unfinished classwork is homework."
         },
         {
           "name": "German I",
@@ -860,52 +921,67 @@ window.RECAP_DATA = {
           "period": "P5",
           "source": "canvas",
           "grade": 87.47,
-          "note": "Fri Nov 20 5 PM CT pull: 87.47% unchanged; Vocabulary Test #1 still no score. Earlier: Tue Nov 17 5 PM CT pull: German I 87.47% (unchanged since noon). WB Seiten 34-36 graded 0.2/20 (1%) ~11:28 AM CT. Vocabulary Test #1 Wed Nov 18 11 AM. Earlier: Tue Nov 17 noon CT pull: German I 87.47% (was 88.77). Assignment-level detail not re-pulled this run. Mon Nov 16 5 PM CT pull: German I 88.77% (unchanged). WB Seiten 34-36 due Tue Nov 17 10:30 AM; Vocabulary Test #1 Wed Nov 18 11 AM. Earlier: Fri Nov 13 5 PM CT pull: 88.77% (no change since 4 PM; was 86.88 earlier today). Next 10 Verbs 12.75/15. Coming up: WB Seiten 34-36 Tue Nov 17, Vocabulary Test #1 Wed Nov 18. Earlier: 88.77% (was 86.88) — Fri Nov 13 ~4 PM CT pull: Chapter 3 Vocabulary List Part 1 (First 56 words) re-graded 22.5/25 (90%, ~1:12 PM CT; was 0.25/25), Canvas still flags it missing (teacher comment: missing on Tuesday). Next 10 Verbs (due Fri Nov 13 11 AM) and First 28 from Chapter 3 Quiz still ungraded. Earlier: 86.88% (was 86.45) — Tue Nov 10 ~4 PM CT pull: Workbook 11-19 (FA) graded 28.5/30 (95%, ~12:42 PM CT). Chapter 3 Vocabulary List Part 1 stays 0.25/25 but Canvas now flags it missing. New in Canvas: First 28 from Chapter 3 Quiz (Gafallen) and Next 10 Verbs. Earlier: 86.45% (was 87.96) — Tue Nov 10 ~12 PM CT pull: Lord's Prayer (SA) All Parts, Speaking & Writing graded 36/40 (90%, ~8:28 AM CT); Chapter 3 Vocabulary List (105) FA Part 1 (now titled \"First 56 words\", 25 pts, due Tue Nov 10 10:00 AM) graded 0.25/25 (1%, ~11:47 AM CT). Earlier: NEW Fri Nov 6 ~3:47 PM CT Canvas inbox from Herr Porter (unread when pulled): two homework pieces due Tuesday — (1) Chapter 3 vocab list Parts 1 and 2 (words 1–28 and 28–56 / Abend-Nachrichten), (2) Part 1 of the verb conjugation worksheet (PDF attached). He also asks for 15–20 minutes of German daily. Canvas assignment shows Chapter 3 Vocabulary List Part 1 (first 28 words, 25 pts, on paper) due Tue Nov 10 10:00 AM; Workbook 11-19 (FA) due Wed Nov 11 12:00 PM. 87.96% (was 88.51) — Fri Nov 6 ~12:14 PM CT: Workbook 13-16 re-scored again to 19.6/20 (98%; was 24.75/20 / 123.75%). Workbook 11-19 (FA) due date moved to Wed Nov 11 12:00 PM (was Tue Nov 10). Earlier: Wed Nov 4 afternoon: Quizlet for Chapter 2 quiz graded 18.75/25 (75%, ~2:56 PM); Workbook 13-16 re-scored ~3:00 PM to 24.75/20 (now out of 20 pts, was 25/25). New: Workbook 11-19 (FA) (30 pts, on paper) due Tue Nov 10 12:00 PM; Chapter 3 Vocabulary List (105) FA Part 1 – first 28 words from the textbook (25 pts, on paper) due Tue Nov 10 10:00 AM; plus ungraded vocab items Vocabulary Lektion A (71-86), Vocabulary Lektion B (87-99), Wichtige Ausdrücke (73). Earlier (87.78 → 88.3): Workbook 13-16 (25 pts, on paper, due Tue Nov 3 10 AM) graded 25/25 Tue Nov 3 12:22 PM. Earlier: Frau Porter graded a batch of on-paper work Thu Oct 29 late morning: family video summary 20/20, Unit 1 review video + check-up quiz 30/30, Quick Vocabulary Quiz 9/10, Telling Time quiz (summative) 18/20, and new in Canvas: Family Member Vocabulary (taken in class, due Tue Oct 27) 19.6/20. Lord's Prayer — all parts, speaking & writing (40 pts, on paper) was due Mon Oct 26 1 PM — still no grade in Canvas (likely done in class on paper). Quizlet for Chapter 2 quiz (25 pts, on paper, due Wed Nov 4 11:00 AM) graded 18.75/25 Wed Nov 4 ~2:56 PM. Alphabet Part 1 Video and Farben still 0; Vocab Quiz #1 (FA) 20/20; Vorstellen 0.2/20.",
           "work": [
             {
-              "title": "German verb conjugation worksheet (Part 1) — from Porter inbox",
-              "status": "due",
-              "detail": "NEW Fri Nov 6 ~3:47 PM CT inbox from Herr Porter · PDF attached in Canvas message · due Tuesday (with Ch. 3 vocab Parts 1–2)",
-              "due": "Nov 10"
+              "title": "Alphabet Part 1 Video",
+              "status": "zero",
+              "detail": "0/20",
+              "due": "Sep 30"
             },
             {
-              "title": "First 28 from Chapter 3 Quiz (Adend - Gafallen)",
+              "title": "Farben",
+              "status": "zero",
+              "detail": "0/10",
+              "due": "Oct 6"
+            },
+            {
+              "title": "First 28 from Chapter 3 Quiz  Adend - Gafallen",
               "status": "overdue",
-              "detail": "28 pts formative · was due Wed Nov 11 10:00 AM CT — still unsubmitted in Canvas",
+              "detail": "28 pts · on paper · not submitted",
               "due": "Nov 11"
             },
             {
-              "title": "Next 10 Verbs",
-              "status": "due",
-              "detail": "graded 12.75/15 (85%) Fri Nov 13 ~1:13 PM CT · was due Fri Nov 13 11:00 AM",
-              "due": "Nov 13"
-            },
-            {
-              "title": "Chapter 3 Vocabulary List Part 1 (First 56)",
-              "status": "missing",
-              "detail": "22.5/25 (re-graded Fri Nov 13 ~1:12 PM CT) · Canvas still flags it missing (due Tue Nov 10 10 AM)",
-              "due": "Nov 10"
-            },
-            {
-              "title": "WB Seiten 34-36 (FA)",
-              "status": "zero",
-              "detail": "graded 0.2/20 (1%) Tue Nov 17 ~11:28 AM CT",
-              "due": "Nov 17"
-            },
-            {
-              "title": "Vocabulary Test #1 (SA)",
-              "status": "due",
-              "detail": "20 pts · due Wed Nov 18 11:00 AM CT · unsubmitted",
+              "title": "Vocabulary Test #1  (SA)",
+              "status": "overdue",
+              "detail": "20 pts · on paper · not submitted",
               "due": "Nov 18"
             }
           ],
           "grades": [
             {
-              "title": "Alphabet Part 1 Video",
-              "score": "0/20",
-              "percent": 0,
+              "title": "Introductions in German",
+              "score": "5/5",
+              "percent": 100,
               "group": "Formative Assessment",
-              "due": "Sep 30"
+              "due": "Aug 21"
+            },
+            {
+              "title": "Tag Eins (8/25) (done in class)",
+              "score": "5/5",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Aug 27"
+            },
+            {
+              "title": "Introduce self and partner - Speaking",
+              "score": "10/10",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Aug 28"
+            },
+            {
+              "title": "Intro Packet and count to 20",
+              "score": "10/10",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Aug 28"
+            },
+            {
+              "title": "Count 0-20",
+              "score": "10/10",
+              "percent": 100,
+              "group": "Summative Assessment",
+              "due": "Aug 28"
             },
             {
               "title": "Days of the Week (Video practice )",
@@ -915,27 +991,6 @@ window.RECAP_DATA = {
               "due": "Sep 2"
             },
             {
-              "title": "Family Member Vocabulary",
-              "score": "19.6/20",
-              "percent": 98,
-              "group": "Formative Assessment",
-              "due": "Oct 27"
-            },
-            {
-              "title": "Farben",
-              "score": "0/10",
-              "percent": 0,
-              "group": "Formative Assessment",
-              "due": "Oct 6"
-            },
-            {
-              "title": "Follow Up Quiz on Conjugation",
-              "score": "10.5/15",
-              "percent": 70,
-              "group": "Formative Assessment",
-              "due": "Sep 15"
-            },
-            {
               "title": "Grammar Into and Practice",
               "score": "5/5",
               "percent": 100,
@@ -943,18 +998,25 @@ window.RECAP_DATA = {
               "due": "Sep 4"
             },
             {
-              "title": "HW in Workbook sept 16",
-              "score": "9/10",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Sep 16"
+              "title": "The Lords Prayer part 1",
+              "score": "14/15",
+              "percent": 93.3,
+              "group": "Summative Assessment",
+              "due": "Sep 4"
             },
             {
-              "title": "Haben and Sein",
-              "score": "4.5/5",
+              "title": "Vocabulary Quiz #1 Written",
+              "score": "36/40",
               "percent": 90,
+              "group": "Summative Assessment",
+              "due": "Sep 8"
+            },
+            {
+              "title": "Lords Prayer Part 2",
+              "score": "9.5/10",
+              "percent": 95,
               "group": "Formative Assessment",
-              "due": "Sep 21"
+              "due": "Sep 9"
             },
             {
               "title": "Haben und Sein",
@@ -971,32 +1033,18 @@ window.RECAP_DATA = {
               "due": "Sep 11"
             },
             {
-              "title": "Intro Packet and count to 20",
-              "score": "10/10",
-              "percent": 100,
+              "title": "Follow Up Quiz on Conjugation",
+              "score": "10.5/15",
+              "percent": 70,
               "group": "Formative Assessment",
-              "due": "Aug 28"
+              "due": "Sep 15"
             },
             {
-              "title": "Introduce self and partner - Speaking",
-              "score": "10/10",
-              "percent": 100,
+              "title": "HW in Workbook sept 16",
+              "score": "9/10",
+              "percent": 90,
               "group": "Formative Assessment",
-              "due": "Aug 28"
-            },
-            {
-              "title": "Introductions in German",
-              "score": "5/5",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Aug 21"
-            },
-            {
-              "title": "Lords Prayer Part 2",
-              "score": "9.5/10",
-              "percent": 95,
-              "group": "Formative Assessment",
-              "due": "Sep 9"
+              "due": "Sep 16"
             },
             {
               "title": "Lords prayer Part 3",
@@ -1006,44 +1054,65 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             },
             {
-              "title": "Quick Vocabulary Quiz",
-              "score": "9/10",
+              "title": "Haben and Sein",
+              "score": "4.5/5",
               "percent": 90,
               "group": "Formative Assessment",
-              "due": "Oct 27"
+              "due": "Sep 21"
             },
             {
-              "title": "Quizlet for Chapter 2 quiz",
-              "score": "18.75/25",
-              "percent": 75,
-              "group": "Formative Assessment",
-              "due": "Nov 4"
-            },
-            {
-              "title": "Review Packet (FA)",
-              "score": "17/20",
-              "percent": 85,
-              "group": "Formative Assessment",
-              "due": "Oct 6"
-            },
-            {
-              "title": "Tag Eins (8/25) (done in class)",
-              "score": "5/5",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Aug 27"
-            },
-            {
-              "title": "Video for review on Unit 1 for Quiz (FA) on Wednesday (21st) during class. There is a check up quiz attached for you to check your understanding.",
+              "title": "Workbook for the week -",
               "score": "30/30",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Oct 20"
+              "due": "Sep 22"
+            },
+            {
+              "title": "Lord's Pray Final - All Parts",
+              "score": "9.5/10",
+              "percent": 95,
+              "group": "Summative Assessment",
+              "due": "Sep 25"
+            },
+            {
+              "title": "Alphabet Part 1 Video",
+              "score": "0/20",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Sep 30"
+            },
+            {
+              "title": "Workbook Kap 2 pages  13-14 (FA)",
+              "score": "10/10",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 30"
+            },
+            {
+              "title": "Workbook page 15 Ex. 3",
+              "score": "9.5/10",
+              "percent": 95,
+              "group": "Formative Assessment",
+              "due": "Oct 2"
+            },
+            {
+              "title": "Farben",
+              "score": "0/10",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Oct 6"
             },
             {
               "title": "Vocabulary Quiz #1 (FA)",
               "score": "20/20",
               "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 6"
+            },
+            {
+              "title": "Review Packet (FA)",
+              "score": "17/20",
+              "percent": 85,
               "group": "Formative Assessment",
               "due": "Oct 6"
             },
@@ -1062,67 +1131,11 @@ window.RECAP_DATA = {
               "due": "Oct 16"
             },
             {
-              "title": "Workbook 13-16",
-              "score": "19.6/20",
-              "percent": 98,
-              "group": "Formative Assessment",
-              "due": "Nov 3"
-            },
-            {
-              "title": "Workbook Kap 2 pages 13-14 (FA)",
-              "score": "10/10",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 30"
-            },
-            {
-              "title": "Workbook for the week -",
+              "title": "Video for review on Unit 1 for Quiz (FA)  on Wednesday (21st) during class.  There is a check up quiz attached for you to check your understanding.",
               "score": "30/30",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Sep 22"
-            },
-            {
-              "title": "Workbook page 15 Ex. 3",
-              "score": "9.5/10",
-              "percent": 95,
-              "group": "Formative Assessment",
-              "due": "Oct 2"
-            },
-            {
-              "title": "Count 0-20",
-              "score": "10/10",
-              "percent": 100,
-              "group": "Summative Assessment",
-              "due": "Aug 28"
-            },
-            {
-              "title": "Lord's Pray Final - All Parts",
-              "score": "9.5/10",
-              "percent": 95,
-              "group": "Summative Assessment",
-              "due": "Sep 25"
-            },
-            {
-              "title": "Telling Time (SA) Quiz on telling time at beginning of class - Video for reivew",
-              "score": "18/20",
-              "percent": 90,
-              "group": "Summative Assessment",
-              "due": "Oct 27"
-            },
-            {
-              "title": "The Lords Prayer part 1",
-              "score": "14/15",
-              "percent": 93.3,
-              "group": "Summative Assessment",
-              "due": "Sep 4"
-            },
-            {
-              "title": "Vocabulary Quiz #1 Written",
-              "score": "36/40",
-              "percent": 90,
-              "group": "Summative Assessment",
-              "due": "Sep 8"
+              "due": "Oct 20"
             },
             {
               "title": "Lords Prayer (SA) All Parts  Speaking & Writing",
@@ -1132,9 +1145,44 @@ window.RECAP_DATA = {
               "due": "Oct 26"
             },
             {
+              "title": "Quick Vocabulary Quiz",
+              "score": "9/10",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Oct 27"
+            },
+            {
+              "title": "Telling Time (SA)  Quiz on telling time at beginning of class - Video for reivew",
+              "score": "18/20",
+              "percent": 90,
+              "group": "Summative Assessment",
+              "due": "Oct 27"
+            },
+            {
+              "title": "Family Member Vocabulary",
+              "score": "19.6/20",
+              "percent": 98,
+              "group": "Formative Assessment",
+              "due": "Oct 27"
+            },
+            {
+              "title": "Workbook 13-16",
+              "score": "19.6/20",
+              "percent": 98,
+              "group": "Formative Assessment",
+              "due": "Nov 3"
+            },
+            {
+              "title": "Quizlet for Chapter 2 quiz",
+              "score": "18.75/25",
+              "percent": 75,
+              "group": "Formative Assessment",
+              "due": "Nov 4"
+            },
+            {
               "title": "Chapter 3 Vocabulary List (105)  FA Part 1 - First 56 words from text book",
-              "score": "0.25/25",
-              "percent": 1,
+              "score": "22.5/25",
+              "percent": 90,
               "group": "Formative Assessment",
               "due": "Nov 10"
             },
@@ -1144,8 +1192,23 @@ window.RECAP_DATA = {
               "percent": 95,
               "group": "Formative Assessment",
               "due": "Nov 11"
+            },
+            {
+              "title": "Next 10 Verbs",
+              "score": "12.75/15",
+              "percent": 85,
+              "group": "Formative Assessment",
+              "due": "Nov 13"
+            },
+            {
+              "title": "WB Seiten 34-36 (FA)",
+              "score": "0.2/20",
+              "percent": 1,
+              "group": "Formative Assessment",
+              "due": "Nov 17"
             }
-          ]
+          ],
+          "note": "Mon Nov 30 8 PM CT pull: 87.47% unchanged. Vocabulary Test #1 and First 28 from Chapter 3 Quiz (Adend - Gafallen) still show no score. Earlier: Fri Nov 20 5 PM CT pull: 87.47% unchanged; Vocabulary Test #1 still no score. Earlier: Tue Nov 17 5 PM CT pull: German I 87.47% (unchanged since noon). WB Seiten 34-36 graded 0.2/20 (1%) ~11:28 AM CT. Vocabulary Test #1 Wed Nov 18 11 AM. Earlier: Tue Nov 17 noon CT pull: German I 87.47% (was 88.77). Assignment-level detail not re-pulled this run. Mon Nov 16 5 PM CT pull: German I 88.77% (unchanged). WB Seiten 34-36 due Tue Nov 17 10:30 AM; Vocabulary Test #1 Wed Nov 18 11 AM. Earlier: Fri Nov 13 5 PM CT pull: 88.77% (no change since 4 PM; was 86.88 earlier today). Next 10 Verbs 12.75/15. Coming up: WB Seiten 34-36 Tue Nov 17, Vocabulary Test #1 Wed Nov 18. Earlier: 88.77% (was 86.88) — Fri Nov 13 ~4 PM CT pull: Chapter 3 Vocabulary List Part 1 (First 56 words) re-graded 22.5/25 (90%, ~1:12 PM CT; was 0.25/25), Canvas still flags it missing (teacher comment: missing on Tuesday). Next 10 Verbs (due Fri Nov 13 11 AM) and First 28 from Chapter 3 Quiz still ungraded. Earlier: 86.88% (was 86.45) — Tue Nov 10 ~4 PM CT pull: Workbook 11-19 (FA) graded 28.5/30 (95%, ~12:42 PM CT). Chapter 3 Vocabulary List Part 1 stays 0.25/25 but Canvas now flags it missing. New in Canvas: First 28 from Chapter 3 Quiz (Gafallen) and Next 10 Verbs. Earlier: 86.45% (was 87.96) — Tue Nov 10 ~12 PM CT pull: Lord's Prayer (SA) All Parts, Speaking & Writing graded 36/40 (90%, ~8:28 AM CT); Chapter 3 Vocabulary List (105) FA Part 1 (now titled \"First 56 words\", 25 pts, due Tue Nov 10 10:00 AM) graded 0.25/25 (1%, ~11:47 AM CT). Earlier: NEW Fri Nov 6 ~3:47 PM CT Canvas inbox from Herr Porter (unread when pulled): two homework pieces due Tuesday — (1) Chapter 3 vocab list Parts 1 and 2 (words 1–28 and 28–56 / Abend-Nachrichten), (2) Part 1 of the verb conjugation worksheet (PDF attached). He also asks for 15–20 minutes of German daily. Canvas assignment shows Chapter 3 Vocabulary List Part 1 (first 28 words, 25 pts, on paper) due Tue Nov 10 10:00 AM; Workbook 11-19 (FA) due Wed Nov 11 12:00 PM. 87.96% (was 88.51) — Fri Nov 6 ~12:14 PM CT: Workbook 13-16 re-scored again to 19.6/20 (98%; was 24.75/20 / 123.75%). Workbook 11-19 (FA) due date moved to Wed Nov 11 12:00 PM (was Tue Nov 10). Earlier: Wed Nov 4 afternoon: Quizlet for Chapter 2 quiz graded 18.75/25 (75%, ~2:56 PM); Workbook 13-16 re-scored ~3:00 PM to 24.75/20 (now out of 20 pts, was 25/25). New: Workbook 11-19 (FA) (30 pts, on paper) due Tue Nov 10 12:00 PM; Chapter 3 Vocabulary List (105) FA Part 1 – first 28 words from the textbook (25 pts, on paper) due Tue Nov 10 10:00 AM; plus ungraded vocab items Vocabulary Lektion A (71-86), Vocabulary Lektion B (87-99), Wichtige Ausdrücke (73). Earlier (87.78 → 88.3): Workbook 13-16 (25 pts, on paper, due Tue Nov 3 10 AM) graded 25/25 Tue Nov 3 12:22 PM. Earlier: Frau Porter graded a batch of on-paper work Thu Oct 29 late morning: family video summary 20/20, Unit 1 review video + check-up quiz 30/30, Quick Vocabulary Quiz 9/10, Telling Time quiz (summative) 18/20, and new in Canvas: Family Member Vocabulary (taken in class, due Tue Oct 27) 19.6/20. Lord's Prayer — all parts, speaking & writing (40 pts, on paper) was due Mon Oct 26 1 PM — still no grade in Canvas (likely done in class on paper). Quizlet for Chapter 2 quiz (25 pts, on paper, due Wed Nov 4 11:00 AM) graded 18.75/25 Wed Nov 4 ~2:56 PM. Alphabet Part 1 Video and Farben still 0; Vocab Quiz #1 (FA) 20/20; Vorstellen 0.2/20."
         },
         {
           "name": "World Geography",
@@ -1153,92 +1216,63 @@ window.RECAP_DATA = {
           "period": "P6",
           "source": "canvas",
           "grade": 86.85,
-          "note": "Fri Nov 20 5 PM CT pull: 86.85% unchanged; Nov. 18th Current Event Post turned in Fri 10:26 AM, awaiting grade. Earlier: Thu Nov 19 5 PM CT pull: Geography 86.85% (was 85.61 Wed). Unit 3 Vocab Matrix 100/100, Nov 4 Current Event Post 100/100, Unit 3 Vocab Quiz 90/100 graded; STATS Presentation submitted. Open: Nov. 18th Current Event Post due Fri Nov 20 11:59 PM. Earlier: Thu Nov 19 4 PM CT pull: Geography 86.67% → 86.85%. Earlier: Thu Nov 19 12 PM CT pull: Geography 85.61% → 86.67% (a graded item posted, likely the STATS Presentation or a Current Event Post). Earlier: Mon Nov 16 5 PM CT pull: Geography 85.61% (unchanged). New: TURN IN - Developing vs Developed STATS Presentation (100 pts, due Wed Nov 18 11:59 PM). Week 2 page (updated Mon Nov 16): presentation Mon/Tue, Current Event Post in class Wed, Population Explosion Notes + Vocab Quiz Thu(A)/Fri(B). Earlier: Fri Nov 13 5 PM CT pull: 85.61% unchanged. Current Event Post Nov. 11th and Don't Panic Video Questions are turned in, awaiting grades. Next: Nov. 18th Current Event Post due Nov 20. Earlier: 85.61% (unchanged) — Tue Nov 10 ~4 PM CT pull: TURN IN - Our World in Data - Population Growth Activity turned in ~3:24 PM CT, awaiting grade; Don't Panic Video Questions now due Fri Nov 13 11:59 PM CT. Earlier: 85.61% (was 84.95) — Tue Nov 10 ~12 PM CT pull: TURN IN - Conflict Zones Presentation graded 100/100 (~10:45 AM CT; turned in Fri Oct 30). Still awaiting grade: Wednesday November 4th Current Event Post and TURN IN - Unit 3 Vocab Matrix. Earlier: 84.95% (unchanged) — Mon Nov 9 ~4 PM CT pull: TURN IN - Unit 3 Vocab Matrix turned in ~2:04 PM CT, awaiting grade. Earlier: 84.95% (unchanged) — Mon Nov 9 noon CT pull: two new unsubmitted items: TURN IN - Don't Panic Video Questions and TURN IN - Our World in Data - Population Growth Activity (100 pts formative each, no due date). Earlier: 84.95% (was 83.33) — Fri Nov 6 ~6:14 PM CT: Wednesday November 4th Current Event Post turned in (awaiting grade). Earlier: Fri Nov 6 ~11:29 AM: TURN IN - Cluster Borders Presentation (Summative) (100 pts) graded 100/100. Earlier: Thu Nov 5 ~1:18 PM: Unit 2 TEST (100 pts summative) taken and graded 70/100. Earlier: October 7th Current Event Post graded 90/100 Tue Oct 27 2:04 PM; Europe Mapping Activity turned in (awaiting grade; Canvas due date moved to Wed Oct 21); Oct. 21st Current Event Post (100 pts, due Fri Oct 23 11:59 PM) was never submitted and was graded 0/100 Tue Oct 27 10:55 AM (grade dropped from 89.32% to 86.22%); new Tue Oct 20: TURN IN – Cluster Borders Presentation (100 pts, summative) turned in on Canvas Wed Oct 21 9:37 PM; graded 100/100 Fri Nov 6 ~11:29 AM CT; Week 4 page (Oct 19–23, updated Tue): Independence and Sovereignty notes and Cluster Borders Presentation work Mon/Tue, Current Event Post Wed, Cluster Borders Presentation turned in and presented Thu (A day)/Fri (B day). Oct. 21st Current Event Post instructions were updated Wed 3:12 PM (two articles; evidence can be a direct quote from the article OR a Bible quote). Week 5 page (Oct 26–30) posted Mon Oct 26 3:02 PM: Mon (A)/Tue (B) finish presentations, Types of Government notes and activity, European Union video; Wed PSAT; Thu (A)/Fri (B) The Breakup of Yugoslavia and Conflict Zones Poster. New Thu Oct 29 ~3:16 PM: TURN IN - Conflict Zones Presentation (100 pts; moved Fri Oct 30 9:47 AM from Summative to Q1 Formative Assessment; URL or file upload; no due date set in Canvas) — turned in on Canvas Fri Oct 30 1:28 PM, awaiting grade. Fri Nov 6 ~6:14 PM CT: Wednesday November 4th Current Event Post turned in on Canvas (awaiting grade; 100 pts formative). Earlier Mon Nov 2 ~9:53 AM: that Current Event Post was posted (no due date set in Canvas). Also since the 8 AM check, the \"Q1 Formative Assessment\" grade category was renamed \"Formative Assessment\" (grade unchanged). Week 6 page (Nov 2–6, updated Mon Nov 2 ~12:37 PM): Mon (A)/Tue (B) finish and present the Conflict Zones Project, turn in the Conflict Zones Presentation, and test review; Wed Current Event Post; Thu (A)/Fri (B) Unit 2 TEST. New Thu Nov 5 morning: Unit 2 TEST posted in Canvas (100 pts summative, external tool; was schedule-only) — taken and graded 70/100 ~1:18 PM; TURN IN - Unit 3 Vocab Matrix (100 pts formative, URL/upload, no due date) and Current Event Post Nov. 11th (100 pts formative, online text entry, no due date) — not submitted yet.",
           "work": [
             {
               "title": "Oct. 21st Current Event Post",
               "status": "zero",
-              "detail": "0/100 · graded Tue Oct 27 10:55 AM — never submitted (was due Fri Oct 23 11:59 PM)",
+              "detail": "0/100",
               "due": "Oct 23"
-            },
-            {
-              "title": "Wednesday November 4th Current Event Post",
-              "status": "due",
-              "detail": "turned in Fri Nov 6 ~6:14 PM CT — awaiting grade (100 pts formative, online text entry; no due date set in Canvas; title says Wed Nov 4)",
-              "due": "No due date"
-            },
-            {
-              "title": "TURN IN - Unit 3 Vocab Matrix",
-              "status": "due",
-              "detail": "Turned in Mon Nov 9 ~2:04 PM CT — awaiting grade (100 pts formative, URL or file upload, no due date set in Canvas; new Thu Nov 5 ~9:31 AM)",
-              "due": "No due date"
             },
             {
               "title": "Current Event Post Nov. 11th",
               "status": "due",
-              "detail": "turned in Fri Nov 13 ~9:56 AM CT — awaiting grade (100 pts formative; due Fri Nov 13 11:59 PM)",
+              "detail": "100 pts formative · text entry · turned in Fri Nov 13 9:56 AM CT — pending review · due Fri Nov 13 11:59 PM",
               "due": "Nov 13"
             },
             {
               "title": "TURN IN - Don't Panic Video Questions",
               "status": "due",
-              "detail": "turned in Thu Nov 12 ~1:22 PM CT — awaiting grade (100 pts formative; due Fri Nov 13 11:59 PM)",
+              "detail": "100 pts formative · URL or file upload · turned in Thu Nov 12 1:22 PM CT — pending review · due Fri Nov 13 11:59 PM",
               "due": "Nov 13"
-            },
-            {
-              "title": "TURN IN - Our World in Data - Population Growth Activity",
-              "status": "due",
-              "detail": "Turned in Tue Nov 10 ~3:24 PM CT — awaiting grade (100 pts formative, no due date set in Canvas)",
-              "due": "No due date"
-            },
-            {
-              "title": "Nov. 18th Current Event Post",
-              "status": "due",
-              "detail": "turned in Fri Nov 20 10:26 AM CT — awaiting grade (100 pts)",
-              "due": "Nov 20"
             },
             {
               "title": "TURN IN - Developing vs Developed STATS Presentation",
               "status": "due",
-              "detail": "100 pts formative · due Wed Nov 18 11:59 PM CT · unsubmitted · Week 2 page: presentation in class Mon (A day)/Tue (B day), TURN IN same days",
+              "detail": "100 pts formative · URL or file upload · turned in Wed Nov 18 11:59 PM CT — pending review · due Wed Nov 18 11:59 PM",
               "due": "Nov 18"
+            },
+            {
+              "title": "Nov. 18th Current Event Post",
+              "status": "due",
+              "detail": "100 pts formative · text entry · turned in Fri Nov 20 10:26 AM CT — pending review · due Fri Nov 20 11:59 PM",
+              "due": "Nov 20"
+            },
+            {
+              "title": "TURN IN - Our World in Data - Population Growth Activity",
+              "status": "due",
+              "detail": "100 pts formative · URL or file upload · turned in Tue Nov 10 2:24 PM CT — pending review",
+              "due": "No due date"
+            },
+            {
+              "title": "TURN IN - Frisco Analysis Questions",
+              "status": "due",
+              "detail": "100 pts formative · URL or file upload · due Wed Dec 2 11:59 PM — unsubmitted",
+              "due": "Dec 2"
+            },
+            {
+              "title": "Current Event Post (Dec. 2nd)",
+              "status": "due",
+              "detail": "100 pts formative · text entry · due Fri Dec 4 11:59 PM — unsubmitted",
+              "due": "Dec 4"
             }
           ],
           "grades": [
             {
-              "title": "Oct. 21st Current Event Post",
-              "score": "0/100",
-              "percent": 0,
+              "title": "Unit 1 Vocabulary Matrix",
+              "score": "98/100",
+              "percent": 98,
               "group": "Formative Assessment",
-              "due": "Oct 23"
-            },
-            {
-              "title": "October 7th Current Event Post",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Oct 21"
-            },
-            {
-              "title": "Political Organizations Vocab Quiz",
-              "score": "87.5/100",
-              "percent": 87.5,
-              "group": "Formative Assessment",
-              "due": "Oct 9"
-            },
-            {
-              "title": "September 23rd - Current Event Posts",
-              "score": "50/100",
-              "percent": 50,
-              "group": "Formative Assessment",
-              "due": "Sep 25"
-            },
-            {
-              "title": "September 9th - Current Event #1",
-              "score": "35/50",
-              "percent": 70,
-              "group": "Formative Assessment",
-              "due": "Sep 11"
+              "due": "Aug 25"
             },
             {
               "title": "TURN IN - Coffee Activity",
@@ -1248,45 +1282,11 @@ window.RECAP_DATA = {
               "due": "Aug 26"
             },
             {
-              "title": "TURN IN - Political Organizations Vocab Matrix",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment"
-            },
-            {
-              "title": "U.S. Political Map Quiz",
-              "score": "200/200",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 25"
-            },
-            {
-              "title": "Unit 1 Vocabulary Matrix",
-              "score": "98/100",
-              "percent": 98,
-              "group": "Formative Assessment",
-              "due": "Aug 25"
-            },
-            {
               "title": "Unit 1 Vocabulary Quiz",
               "score": "87.5/100",
               "percent": 87.5,
               "group": "Formative Assessment",
               "due": "Aug 28"
-            },
-            {
-              "title": "Wednesday September 9th - Current Event #2",
-              "score": "35/50",
-              "percent": 70,
-              "group": "Formative Assessment",
-              "due": "Sep 11"
-            },
-            {
-              "title": "Wednesday, September 16th Current Event Posts",
-              "score": "70/100",
-              "percent": 70,
-              "group": "Formative Assessment",
-              "due": "Sep 18"
             },
             {
               "title": "Biomes Brochure",
@@ -1296,18 +1296,18 @@ window.RECAP_DATA = {
               "due": "Sep 9"
             },
             {
-              "title": "TURN IN - Cluster Borders Presentation (Summative)",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Summative Assessment",
-              "due": "Oct 28"
+              "title": "September 9th - Current Event #1",
+              "score": "35/50",
+              "percent": 70,
+              "group": "Formative Assessment",
+              "due": "Sep 11"
             },
             {
-              "title": "TURN IN - Physical Geography of Country Presentation",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Summative Assessment",
-              "due": "Sep 25"
+              "title": "Wednesday September 9th - Current Event #2",
+              "score": "35/50",
+              "percent": 70,
+              "group": "Formative Assessment",
+              "due": "Sep 11"
             },
             {
               "title": "Unit 1 Test: Foundations of Geography",
@@ -1317,17 +1317,60 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             },
             {
-              "title": "Unit 2 TEST",
+              "title": "Wednesday, September 16th Current Event Posts",
               "score": "70/100",
               "percent": 70,
-              "group": "Summative Assessment",
-              "due": "Nov 6"
+              "group": "Formative Assessment",
+              "due": "Sep 18"
             },
             {
-              "title": "September 30th - Current Event Post",
-              "score": "Excused",
+              "title": "September 23rd - Current Event Posts",
+              "score": "50/100",
+              "percent": 50,
               "group": "Formative Assessment",
-              "due": "Oct 2"
+              "due": "Sep 25"
+            },
+            {
+              "title": "TURN IN - Physical Geography of Country Presentation",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Summative Assessment",
+              "due": "Sep 25"
+            },
+            {
+              "title": "U.S. Political Map Quiz",
+              "score": "200/200",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 25"
+            },
+            {
+              "title": "Political Organizations Vocab Quiz",
+              "score": "87.5/100",
+              "percent": 87.5,
+              "group": "Formative Assessment",
+              "due": "Oct 9"
+            },
+            {
+              "title": "October 7th Current Event Post",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Oct 21"
+            },
+            {
+              "title": "Oct. 21st Current Event Post",
+              "score": "0/100",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Oct 23"
+            },
+            {
+              "title": "TURN IN - Cluster Borders Presentation (Summative)",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Summative Assessment",
+              "due": "Oct 28"
             },
             {
               "title": "TURN IN - Conflict Zones Presentation",
@@ -1335,8 +1378,43 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Nov 3"
+            },
+            {
+              "title": "Unit 2 TEST",
+              "score": "70/100",
+              "percent": 70,
+              "group": "Summative Assessment",
+              "due": "Nov 6"
+            },
+            {
+              "title": "Wednesday November 4th Current Event Post",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 6"
+            },
+            {
+              "title": "TURN IN - Unit 3 Vocab Matrix",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 10"
+            },
+            {
+              "title": "Unit 3 Vocab Quiz (population/migration)",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Nov 20"
+            },
+            {
+              "title": "TURN IN - Political Organizations Vocab Matrix",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment"
             }
-          ]
+          ],
+          "note": "Mon Nov 30 8 PM CT pull: 86.85% unchanged. New this week (schedule page Week 3 Nov 30–Dec 4, updated today 3:35 PM CT): TURN IN Frisco Analysis Questions due Wed Dec 2; Current Event Post (Dec. 2nd) due Fri Dec 4 11:59 PM. In class Mon/Tue: Population Pyramids and Frisco Analysis; Wed: Current Event Post; Thu/Fri: Why do people migrate? and Migration Activity. Nov. 18th and Nov. 11th Current Event Posts and the STATS Presentation are still submitted, awaiting grades. Earlier: Fri Nov 20 5 PM CT pull: 86.85% unchanged; Nov. 18th Current Event Post turned in Fri 10:26 AM, awaiting grade. Earlier: Thu Nov 19 5 PM CT pull: Geography 86.85% (was 85.61 Wed). Unit 3 Vocab Matrix 100/100, Nov 4 Current Event Post 100/100, Unit 3 Vocab Quiz 90/100 graded; STATS Presentation submitted. Open: Nov. 18th Current Event Post due Fri Nov 20 11:59 PM. Earlier: Thu Nov 19 4 PM CT pull: Geography 86.67% → 86.85%. Earlier: Thu Nov 19 12 PM CT pull: Geography 85.61% → 86.67% (a graded item posted, likely the STATS Presentation or a Current Event Post). Earlier: Mon Nov 16 5 PM CT pull: Geography 85.61% (unchanged). New: TURN IN - Developing vs Developed STATS Presentation (100 pts, due Wed Nov 18 11:59 PM). Week 2 page (updated Mon Nov 16): presentation Mon/Tue, Current Event Post in class Wed, Population Explosion Notes + Vocab Quiz Thu(A)/Fri(B). Earlier: Fri Nov 13 5 PM CT pull: 85.61% unchanged. Current Event Post Nov. 11th and Don't Panic Video Questions are turned in, awaiting grades. Next: Nov. 18th Current Event Post due Nov 20. Earlier: 85.61% (unchanged) — Tue Nov 10 ~4 PM CT pull: TURN IN - Our World in Data - Population Growth Activity turned in ~3:24 PM CT, awaiting grade; Don't Panic Video Questions now due Fri Nov 13 11:59 PM CT. Earlier: 85.61% (was 84.95) — Tue Nov 10 ~12 PM CT pull: TURN IN - Conflict Zones Presentation graded 100/100 (~10:45 AM CT; turned in Fri Oct 30). Still awaiting grade: Wednesday November 4th Current Event Post and TURN IN - Unit 3 Vocab Matrix. Earlier: 84.95% (unchanged) — Mon Nov 9 ~4 PM CT pull: TURN IN - Unit 3 Vocab Matrix turned in ~2:04 PM CT, awaiting grade. Earlier: 84.95% (unchanged) — Mon Nov 9 noon CT pull: two new unsubmitted items: TURN IN - Don't Panic Video Questions and TURN IN - Our World in Data - Population Growth Activity (100 pts formative each, no due date). Earlier: 84.95% (was 83.33) — Fri Nov 6 ~6:14 PM CT: Wednesday November 4th Current Event Post turned in (awaiting grade). Earlier: Fri Nov 6 ~11:29 AM: TURN IN - Cluster Borders Presentation (Summative) (100 pts) graded 100/100. Earlier: Thu Nov 5 ~1:18 PM: Unit 2 TEST (100 pts summative) taken and graded 70/100. Earlier: October 7th Current Event Post graded 90/100 Tue Oct 27 2:04 PM; Europe Mapping Activity turned in (awaiting grade; Canvas due date moved to Wed Oct 21); Oct. 21st Current Event Post (100 pts, due Fri Oct 23 11:59 PM) was never submitted and was graded 0/100 Tue Oct 27 10:55 AM (grade dropped from 89.32% to 86.22%); new Tue Oct 20: TURN IN – Cluster Borders Presentation (100 pts, summative) turned in on Canvas Wed Oct 21 9:37 PM; graded 100/100 Fri Nov 6 ~11:29 AM CT; Week 4 page (Oct 19–23, updated Tue): Independence and Sovereignty notes and Cluster Borders Presentation work Mon/Tue, Current Event Post Wed, Cluster Borders Presentation turned in and presented Thu (A day)/Fri (B day). Oct. 21st Current Event Post instructions were updated Wed 3:12 PM (two articles; evidence can be a direct quote from the article OR a Bible quote). Week 5 page (Oct 26–30) posted Mon Oct 26 3:02 PM: Mon (A)/Tue (B) finish presentations, Types of Government notes and activity, European Union video; Wed PSAT; Thu (A)/Fri (B) The Breakup of Yugoslavia and Conflict Zones Poster. New Thu Oct 29 ~3:16 PM: TURN IN - Conflict Zones Presentation (100 pts; moved Fri Oct 30 9:47 AM from Summative to Q1 Formative Assessment; URL or file upload; no due date set in Canvas) — turned in on Canvas Fri Oct 30 1:28 PM, awaiting grade. Fri Nov 6 ~6:14 PM CT: Wednesday November 4th Current Event Post turned in on Canvas (awaiting grade; 100 pts formative). Earlier Mon Nov 2 ~9:53 AM: that Current Event Post was posted (no due date set in Canvas). Also since the 8 AM check, the \"Q1 Formative Assessment\" grade category was renamed \"Formative Assessment\" (grade unchanged). Week 6 page (Nov 2–6, updated Mon Nov 2 ~12:37 PM): Mon (A)/Tue (B) finish and present the Conflict Zones Project, turn in the Conflict Zones Presentation, and test review; Wed Current Event Post; Thu (A)/Fri (B) Unit 2 TEST. New Thu Nov 5 morning: Unit 2 TEST posted in Canvas (100 pts summative, external tool; was schedule-only) — taken and graded 70/100 ~1:18 PM; TURN IN - Unit 3 Vocab Matrix (100 pts formative, URL/upload, no due date) and Current Event Post Nov. 11th (100 pts formative, online text entry, no due date) — not submitted yet."
         },
         {
           "name": "Biology",
@@ -1344,7 +1422,6 @@ window.RECAP_DATA = {
           "period": "P7",
           "source": "canvas",
           "grade": 77.85,
-          "note": "Fri Nov 20 5 PM CT pull: 77.85% unchanged; Forensics Day #2 announcement Thu Nov 19 (projects due Nov 30 A / Dec 1 B). Earlier: Thu Nov 19 5 PM CT pull: Biology 77.85% (unchanged). Creation Journal #8 5/10; Crime Scene Genetics - Evidence Evaluation graded 100/100 (due Fri 4 PM). Earlier: Wed Nov 18 5 PM CT pull: Biology 77.85% (was 77.64). Lab 07 Genetics due tonight 11:59 PM; Crime Scene Genetics - Evidence Evaluation due Fri Nov 20 4 PM. Earlier: Mon Nov 16 5 PM CT pull: Biology 77.64% (unchanged). Upcoming: Lab 07 Genetics due Wed Nov 18 11:59 PM; Crime Scene Genetics - Evidence Evaluation due Fri Nov 20 4 PM. Earlier: Fri Nov 13 5 PM CT pull: 77.64% unchanged. Sex Linked Case Study turned in this afternoon (awaiting score). Creation Journal #8 (due 4 PM today) not marked in Canvas. Lab 07 Pre-Lab/Procedure/Data Tables due when class starts Wed Nov 18. Earlier: 77.64% (was 78.78) — Wed Nov 11 ~5 PM CT pull: Blood Types: Weathering the Storm quiz scored 25/100 (taken ~2:53 PM CT, due tonight 11:59 PM CT); Non-mendelian Traits WebQuest 100/100. Creation Journal #7 still not in Canvas. Earlier: 78.78% (unchanged) — Tue Nov 10 ~4 PM CT pull: Digital Punnett Squares submitted late ~3:28 PM CT (awaiting grade); Non-mendelian Traits WebQuest completed ~2:45 PM CT (external tool, shows graded with no score yet); Creation Journal #7 still not in Canvas. Earlier: 78.78% (unchanged) — Tue Nov 10 ~12 PM CT pull: Creation Journal #7 (10 pts, on paper) passed its 9:00 AM due time with nothing in Canvas. Earlier: 78.78% (was 78.63) — Fri Nov 6 ~10:30 PM CT: Mitosis & Meiosis Exit Ticket (was due Tue Oct 27) turned in late and auto-graded 90/100. Digital Punnett Squares (100 pts, due Fri Nov 6 11:59 PM) was not submitted — Canvas now marks it missing. Earlier: Thu Nov 5 ~1:27 PM: Lab 05: Cellular Respiration score released 80/100 (formative). Wed Nov 4 morning: Lab 4: Photosynthesis graded 75/100 (graded ~9:20 AM, posted ~9:48 AM CT). Earlier (grade was 78.67 → 78.85): Creation Journals 1–4 discussion 0/20; Lab 4 Photosynthesis write-up (was due Fri Oct 16 8:00 AM) now graded 75/100 (Wed Nov 4); Cellular Respiration Venn (in class) graded 100/100 Tue Oct 27 morning; Cellular Energy Summative Project (100 pts, summative) was due Wed Oct 21 9:00 AM — submitted late Wed Oct 21 2:38 PM; score posted Tue Oct 27 8:43 AM: 63/100 (late). Makeup Lab 04: Lights and Photosynthesis (48 pts) was due Fri Oct 23 11:59 PM and isn't submitted yet. DNA Replication Activity Exit Ticket (100 pts, formative, due Tue Oct 27 4:00 PM) turned in late Fri Oct 30 2:27 PM — scored 90/100 (grade 78.67% to 78.85%). New Mon Oct 26 night: Mitosis & Meiosis Exit Ticket (100 pts, online quiz) was due Tue Oct 27 11:59 PM — turned in late Fri Nov 6 ~10:30 PM CT, 90/100; Lab 06: Mitosis (100 pts, on paper) was due Wed Nov 4 11:59 PM — not submitted in Canvas, now overdue; Digital Punnett Squares (100 pts, file upload) was due Fri Nov 6 11:59 PM — not submitted, now missing; a makeup lab (29 pts, no due date) also appeared — renamed Tue Nov 3 to \"Makeup Lab 05: Cellular Respiration\". Mrs. DeGrenier's Canvas note Tue Oct 27 8:44 AM (below-70 on the Cellular Energy Summative Project): review the rubric feedback; Q2 chances to improve include a summative project the week of Nov 16–19, the summative test Dec 9, and four Unit 3 Creation Journals; she's glad to give feedback anytime. DNA Synthesis - From Gene to Protein Pivot (FA) (55 pts) was due Fri Oct 30 11:59 PM — not submitted in Canvas; now overdue. Mrs. DeGrenier's Thu Oct 29 ~9:00 AM announcement (\"October 29 - 30 Agenda\", sub in class the week of Oct 26, she's back the week of Nov 2): finish the DNA Replication Activity Exit Ticket from Mon Oct 26/Tue Oct 27 if not done (open note), watch two DNA videos, and complete the DNA Synthesis – From Gene to Protein Pivot (was due Fri Oct 30). New in Canvas Tue Nov 3 2:08 PM: Lab 05: Cellular Respiration (100 pts, formative, on paper — completed in class Oct 19–21, post-lab due Oct 26/27), Canvas due Tue Oct 27 8:00 AM — score 80/100 released Thu Nov 5 ~1:27 PM. Mrs. DeGrenier's Tue Nov 3 ~8:27 AM announcement (\"Tuesday, November 3 Agenda\", sub in class that day, she was back Wed Nov 4): watch the Mitosis/Meiosis notes video in modules and do the activity, complete the Mitosis & Meiosis Exit Ticket, and complete the Pre-Lab / Procedure / Data Tables for Lab 06: Mitosis — must be done when walking into class Wed Nov 4. New Wed Nov 4 afternoon: Non-mendelian Traits WebQuest (Codominance and Incomplete Dominance) (100 pts formative, due Tue Nov 10 11:59 PM), Creation Journal #7 (10 pts summative, on paper, due Tue Nov 10 9:00 AM), Creation Journal Entry #8 (10 pts summative, on paper, due Fri Nov 13 4:00 PM); Blood Types: Weathering the Storm (100 pts formative, online quiz, due Wed Nov 11 11:59 PM) now showing in Canvas. New Wed Nov 4 ~4:32 PM: Sex Linked Case Study (100 pts formative, external tool, due Fri Nov 13 11:59 PM).",
           "work": [
             {
               "title": "Creation Journal Discussion (Journals 1 - 4)",
@@ -1353,178 +1430,61 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             },
             {
-              "title": "Makeup Lab 04: Lights and Photosynthesis",
-              "status": "overdue",
-              "detail": "makeup lab · 48 pts · was due Fri Oct 23 11:59 PM — not submitted yet",
-              "due": "Oct 23"
-            },
-            {
-              "title": "Lab 06: Mitosis",
-              "status": "overdue",
-              "detail": "new Mon Oct 26 night · 100 pts formative · on paper · was due Wed Nov 4 11:59 PM — not submitted in Canvas, now overdue · Pre-Lab / Procedure / Data Tables were due before class Wed Nov 4 (Tue Nov 3 agenda)",
-              "due": "Nov 4"
-            },
-            {
-              "title": "Digital Punnett Squares",
-              "status": "due",
-              "detail": "graded 100/100 (submitted late Tue Nov 10; graded Wed Nov 11 ~5:01 PM CT) · 100 pts formative",
-              "due": "Nov 6"
-            },
-            {
               "title": "DNA Synthesis - From Gene to Protein Pivot (FA)",
               "status": "zero",
-              "detail": "0/55 · graded Wed Nov 11 ~4:55 PM CT — never submitted (was due Fri Oct 30)",
+              "detail": "0/55",
               "due": "Oct 30"
             },
             {
-              "title": "Creation Journal #7",
+              "title": "Makeup Lab 04: Lights and Photosynthesis",
               "status": "overdue",
-              "detail": "10 pts summative · on paper · was due Tue Nov 10 9:00 AM — still unsubmitted in Canvas as of ~5 PM CT Wed Nov 11",
-              "due": "Nov 10"
-            },
-            {
-              "title": "Blood Types: Weathering the Storm",
-              "status": "due",
-              "detail": "online quiz · scored 25/100 at ~2:53 PM CT Wed Nov 11 · due tonight 11:59 PM",
-              "due": "Nov 11"
-            },
-            {
-              "title": "Creation Journal Entry #8",
-              "status": "overdue",
-              "detail": "10 pts summative · on paper · was due Fri Nov 13 4:00 PM CT — not marked submitted in Canvas",
-              "due": "Nov 13"
-            },
-            {
-              "title": "Sex Linked Case Study",
-              "status": "due",
-              "detail": "100 pts formative · turned in Fri Nov 13 ~2:56 PM CT — awaiting score (due tonight 11:59 PM)",
-              "due": "Nov 13"
+              "detail": "48 pts · online · not submitted",
+              "due": "Oct 23"
             },
             {
               "title": "Lab 07: Genetics",
-              "status": "due",
-              "detail": "100 pts · due Wed Nov 18 11:59 PM CT · unsubmitted",
+              "status": "overdue",
+              "detail": "100 pts · on paper · not submitted",
               "due": "Nov 18"
             },
             {
-              "title": "Crime Scene Genetics - Evidence Evaluation",
+              "title": "Summative Two: Crime Scene Genetics / Forensics Project",
               "status": "due",
-              "detail": "100 pts · due Fri Nov 20 4:00 PM CT · unsubmitted",
-              "due": "Nov 20"
+              "detail": "100 pts summative · text entry or URL or media or file upload · turned in Mon Nov 30 8:03 PM CT — pending review · due Tue Dec 1 8:00 AM",
+              "due": "Dec 1"
+            },
+            {
+              "title": "Pedigree Practice (FA)",
+              "status": "due",
+              "detail": "100 pts formative · URL or file upload · due Tue Dec 1 11:59 PM — unsubmitted",
+              "due": "Dec 1"
+            },
+            {
+              "title": "Pedigree Escape Room (FA) - In Class",
+              "status": "due",
+              "detail": "100 pts formative · on paper · due Wed Dec 2 3:30 PM — unsubmitted",
+              "due": "Dec 2"
+            },
+            {
+              "title": "Lab 08",
+              "status": "due",
+              "detail": "100 pts formative · text entry · due Mon Dec 7 8:00 AM — unsubmitted",
+              "due": "Dec 7"
+            },
+            {
+              "title": "Unit 3 Test: Continuity of Life",
+              "status": "due",
+              "detail": "100 pts summative · quiz · due Wed Dec 9 4:00 PM — unsubmitted",
+              "due": "Dec 9"
             }
           ],
           "grades": [
-            {
-              "title": "Cell Organelle Crossword Puzzle",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 18"
-            },
-            {
-              "title": "Cell Transport Activity - Amoeba Sisters (FA)",
-              "score": "91/100",
-              "percent": 91,
-              "group": "Formative Assessment",
-              "due": "Sep 25"
-            },
-            {
-              "title": "Cellular Respiration Venn Diagram (in class)",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 16"
-            },
-            {
-              "title": "Creation Journal Discussion (Journals 1 - 4)",
-              "score": "0/20",
-              "percent": 0,
-              "group": "Formative Assessment",
-              "due": "Sep 18"
-            },
-            {
-              "title": "Creation Journals - Unit One",
-              "score": "7/40",
-              "percent": 17.5,
-              "group": "Formative Assessment",
-              "due": "Sep 9"
-            },
-            {
-              "title": "DNA Replication Activity Exit Ticket",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Oct 27"
-            },
-            {
-              "title": "Design a Molecule (in class)",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 1"
-            },
-            {
-              "title": "Enzymatic!",
-              "score": "96/100",
-              "percent": 96,
-              "group": "Formative Assessment",
-              "due": "Sep 13"
-            },
-            {
-              "title": "Enzyme Station Rotation",
-              "score": "79/100",
-              "percent": 79,
-              "group": "Formative Assessment",
-              "due": "Sep 9"
-            },
             {
               "title": "Get to Know You Submission",
               "score": "50/100",
               "percent": 50,
               "group": "Formative Assessment",
               "due": "Aug 21"
-            },
-            {
-              "title": "Lab 01: Safety and Measurement",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Aug 26"
-            },
-            {
-              "title": "Lab 02: Microscopy",
-              "score": "50/100",
-              "percent": 50,
-              "group": "Formative Assessment",
-              "due": "Sep 14"
-            },
-            {
-              "title": "Lab 03 Post Post Lab (FA)",
-              "score": "89.17/100",
-              "percent": 89.2,
-              "group": "Formative Assessment",
-              "due": "Oct 6"
-            },
-            {
-              "title": "Lab 03: Enzymes",
-              "score": "80/100",
-              "percent": 80,
-              "group": "Formative Assessment",
-              "due": "Sep 29"
-            },
-            {
-              "title": "Lab 05: Cellular Respiration",
-              "score": "80/100",
-              "percent": 80,
-              "group": "Formative Assessment",
-              "due": "Oct 27"
-            },
-            {
-              "title": "Lab 4: Photosynthesis",
-              "score": "75/100",
-              "percent": 75,
-              "group": "Formative Assessment",
-              "due": "Oct 16"
             },
             {
               "title": "Lab Safety Agreement",
@@ -1534,25 +1494,11 @@ window.RECAP_DATA = {
               "due": "Aug 25"
             },
             {
-              "title": "Macromolecule Matching",
-              "score": "75/100",
-              "percent": 75,
-              "group": "Formative Assessment",
-              "due": "Sep 8"
-            },
-            {
-              "title": "Mitosis & Meiosis Exit Ticket",
+              "title": "Lab 01: Safety and Measurement",
               "score": "90/100",
               "percent": 90,
               "group": "Formative Assessment",
-              "due": "Oct 27"
-            },
-            {
-              "title": "Osmosis Post-Lab Analysis (FA)",
-              "score": "85.6/100",
-              "percent": 85.6,
-              "group": "Formative Assessment",
-              "due": "Sep 29"
+              "due": "Aug 26"
             },
             {
               "title": "Pogil - Interpreting Data (in class)",
@@ -1569,6 +1515,69 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             },
             {
+              "title": "Design a Molecule (in class)",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 1"
+            },
+            {
+              "title": "Macromolecule Matching",
+              "score": "75/100",
+              "percent": 75,
+              "group": "Formative Assessment",
+              "due": "Sep 8"
+            },
+            {
+              "title": "Creation Journals - Unit One",
+              "score": "7/40",
+              "percent": 17.5,
+              "group": "Formative Assessment",
+              "due": "Sep 9"
+            },
+            {
+              "title": "Enzyme Station Rotation",
+              "score": "79/100",
+              "percent": 79,
+              "group": "Formative Assessment",
+              "due": "Sep 9"
+            },
+            {
+              "title": "Enzymatic!",
+              "score": "96/100",
+              "percent": 96,
+              "group": "Formative Assessment",
+              "due": "Sep 13"
+            },
+            {
+              "title": "Lab 02: Microscopy",
+              "score": "50/100",
+              "percent": 50,
+              "group": "Formative Assessment",
+              "due": "Sep 14"
+            },
+            {
+              "title": "Unit 1 Test: The Nature of Life",
+              "score": "82/100",
+              "percent": 82,
+              "group": "Summative Assessment",
+              "due": "Sep 16"
+            },
+            {
+              "title": "Cell Organelle Crossword Puzzle",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 18"
+            },
+            {
+              "title": "Creation Journal Discussion (Journals 1 - 4)",
+              "score": "0/20",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Sep 18"
+            },
+            {
               "title": "Cell Analogy Project",
               "score": "80/100",
               "percent": 80,
@@ -1576,11 +1585,25 @@ window.RECAP_DATA = {
               "due": "Sep 23"
             },
             {
-              "title": "Cellular Energy Summative Project",
-              "score": "63/100",
-              "percent": 63,
-              "group": "Summative Assessment",
-              "due": "Oct 21"
+              "title": "Cell Transport Activity - Amoeba Sisters (FA)",
+              "score": "91/100",
+              "percent": 91,
+              "group": "Formative Assessment",
+              "due": "Sep 25"
+            },
+            {
+              "title": "Lab 03: Enzymes",
+              "score": "80/100",
+              "percent": 80,
+              "group": "Formative Assessment",
+              "due": "Sep 29"
+            },
+            {
+              "title": "Osmosis Post-Lab Analysis (FA)",
+              "score": "85.6/100",
+              "percent": 85.6,
+              "group": "Formative Assessment",
+              "due": "Sep 29"
             },
             {
               "title": "Creation Journals 5: Cellular Unit",
@@ -1597,74 +1620,179 @@ window.RECAP_DATA = {
               "due": "Sep 30"
             },
             {
-              "title": "Unit 1 Test: The Nature of Life",
-              "score": "82/100",
-              "percent": 82,
-              "group": "Summative Assessment",
-              "due": "Sep 16"
-            },
-            {
               "title": "Unit 2 Test: Cell Structure and Environment (SA)",
               "score": "80/100",
               "percent": 80,
               "group": "Summative Assessment",
               "due": "Oct 2"
+            },
+            {
+              "title": "Lab 03 Post Post Lab (FA)",
+              "score": "89.1667/100",
+              "percent": 89.2,
+              "group": "Formative Assessment",
+              "due": "Oct 6"
+            },
+            {
+              "title": "Lab 4: Photosynthesis",
+              "score": "75/100",
+              "percent": 75,
+              "group": "Formative Assessment",
+              "due": "Oct 16"
+            },
+            {
+              "title": "Cellular Respiration Venn Diagram (in class)",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 16"
+            },
+            {
+              "title": "Cellular Energy Summative Project",
+              "score": "63/100",
+              "percent": 63,
+              "group": "Summative Assessment",
+              "due": "Oct 21"
+            },
+            {
+              "title": "Lab 05: Cellular Respiration",
+              "score": "80/100",
+              "percent": 80,
+              "group": "Formative Assessment",
+              "due": "Oct 27"
+            },
+            {
+              "title": "DNA Replication Activity Exit Ticket",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Oct 27"
+            },
+            {
+              "title": "Mitosis & Meiosis Exit Ticket",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Oct 27"
+            },
+            {
+              "title": "DNA Synthesis - From Gene to Protein Pivot (FA)",
+              "score": "0/55",
+              "percent": 0,
+              "group": "Formative Assessment",
+              "due": "Oct 30"
+            },
+            {
+              "title": "Lab 06: Mitosis",
+              "score": "65/100",
+              "percent": 65,
+              "group": "Formative Assessment",
+              "due": "Nov 4"
+            },
+            {
+              "title": "Digital Punnett Squares",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 6"
+            },
+            {
+              "title": "Creation Journal #7",
+              "score": "9/10",
+              "percent": 90,
+              "group": "Summative Assessment",
+              "due": "Nov 10"
+            },
+            {
+              "title": "Non-mendelian Traits WebQuest (Codominance and Incomplete Dominance)",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 10"
+            },
+            {
+              "title": "Blood Types: Weathering the Storm",
+              "score": "25/100",
+              "percent": 25,
+              "group": "Formative Assessment",
+              "due": "Nov 11"
+            },
+            {
+              "title": "Creation Journal Entry #8",
+              "score": "5/10",
+              "percent": 50,
+              "group": "Summative Assessment",
+              "due": "Nov 13"
+            },
+            {
+              "title": "Sex Linked Case Study",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 13"
+            },
+            {
+              "title": "Crime Scene Genetics - Evidence Evaluation",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 20"
             }
-          ]
+          ],
+          "note": "Mon Nov 30 8 PM CT pull: 77.85% unchanged. Summative Two: Crime Scene Genetics / Forensics Project was turned in tonight at 8:03 PM CT (due Tue Dec 1 8:00 AM) and is pending review. Still open: Pedigree Practice due Tue Dec 1 11:59 PM, Pedigree Escape Room (in class) due Wed Dec 2 3:30 PM, Lab 07: Genetics still unsubmitted (was due Wed Nov 18), and Unit 3 Test: Continuity of Life due Wed Dec 9 4:00 PM. Earlier: Fri Nov 20 5 PM CT pull: 77.85% unchanged; Forensics Day #2 announcement Thu Nov 19 (projects due Nov 30 A / Dec 1 B). Earlier: Thu Nov 19 5 PM CT pull: Biology 77.85% (unchanged). Creation Journal #8 5/10; Crime Scene Genetics - Evidence Evaluation graded 100/100 (due Fri 4 PM). Earlier: Wed Nov 18 5 PM CT pull: Biology 77.85% (was 77.64). Lab 07 Genetics due tonight 11:59 PM; Crime Scene Genetics - Evidence Evaluation due Fri Nov 20 4 PM. Earlier: Mon Nov 16 5 PM CT pull: Biology 77.64% (unchanged). Upcoming: Lab 07 Genetics due Wed Nov 18 11:59 PM; Crime Scene Genetics - Evidence Evaluation due Fri Nov 20 4 PM. Earlier: Fri Nov 13 5 PM CT pull: 77.64% unchanged. Sex Linked Case Study turned in this afternoon (awaiting score). Creation Journal #8 (due 4 PM today) not marked in Canvas. Lab 07 Pre-Lab/Procedure/Data Tables due when class starts Wed Nov 18. Earlier: 77.64% (was 78.78) — Wed Nov 11 ~5 PM CT pull: Blood Types: Weathering the Storm quiz scored 25/100 (taken ~2:53 PM CT, due tonight 11:59 PM CT); Non-mendelian Traits WebQuest 100/100. Creation Journal #7 still not in Canvas. Earlier: 78.78% (unchanged) — Tue Nov 10 ~4 PM CT pull: Digital Punnett Squares submitted late ~3:28 PM CT (awaiting grade); Non-mendelian Traits WebQuest completed ~2:45 PM CT (external tool, shows graded with no score yet); Creation Journal #7 still not in Canvas. Earlier: 78.78% (unchanged) — Tue Nov 10 ~12 PM CT pull: Creation Journal #7 (10 pts, on paper) passed its 9:00 AM due time with nothing in Canvas. Earlier: 78.78% (was 78.63) — Fri Nov 6 ~10:30 PM CT: Mitosis & Meiosis Exit Ticket (was due Tue Oct 27) turned in late and auto-graded 90/100. Digital Punnett Squares (100 pts, due Fri Nov 6 11:59 PM) was not submitted — Canvas now marks it missing. Earlier: Thu Nov 5 ~1:27 PM: Lab 05: Cellular Respiration score released 80/100 (formative). Wed Nov 4 morning: Lab 4: Photosynthesis graded 75/100 (graded ~9:20 AM, posted ~9:48 AM CT). Earlier (grade was 78.67 → 78.85): Creation Journals 1–4 discussion 0/20; Lab 4 Photosynthesis write-up (was due Fri Oct 16 8:00 AM) now graded 75/100 (Wed Nov 4); Cellular Respiration Venn (in class) graded 100/100 Tue Oct 27 morning; Cellular Energy Summative Project (100 pts, summative) was due Wed Oct 21 9:00 AM — submitted late Wed Oct 21 2:38 PM; score posted Tue Oct 27 8:43 AM: 63/100 (late). Makeup Lab 04: Lights and Photosynthesis (48 pts) was due Fri Oct 23 11:59 PM and isn't submitted yet. DNA Replication Activity Exit Ticket (100 pts, formative, due Tue Oct 27 4:00 PM) turned in late Fri Oct 30 2:27 PM — scored 90/100 (grade 78.67% to 78.85%). New Mon Oct 26 night: Mitosis & Meiosis Exit Ticket (100 pts, online quiz) was due Tue Oct 27 11:59 PM — turned in late Fri Nov 6 ~10:30 PM CT, 90/100; Lab 06: Mitosis (100 pts, on paper) was due Wed Nov 4 11:59 PM — not submitted in Canvas, now overdue; Digital Punnett Squares (100 pts, file upload) was due Fri Nov 6 11:59 PM — not submitted, now missing; a makeup lab (29 pts, no due date) also appeared — renamed Tue Nov 3 to \"Makeup Lab 05: Cellular Respiration\". Mrs. DeGrenier's Canvas note Tue Oct 27 8:44 AM (below-70 on the Cellular Energy Summative Project): review the rubric feedback; Q2 chances to improve include a summative project the week of Nov 16–19, the summative test Dec 9, and four Unit 3 Creation Journals; she's glad to give feedback anytime. DNA Synthesis - From Gene to Protein Pivot (FA) (55 pts) was due Fri Oct 30 11:59 PM — not submitted in Canvas; now overdue. Mrs. DeGrenier's Thu Oct 29 ~9:00 AM announcement (\"October 29 - 30 Agenda\", sub in class the week of Oct 26, she's back the week of Nov 2): finish the DNA Replication Activity Exit Ticket from Mon Oct 26/Tue Oct 27 if not done (open note), watch two DNA videos, and complete the DNA Synthesis – From Gene to Protein Pivot (was due Fri Oct 30). New in Canvas Tue Nov 3 2:08 PM: Lab 05: Cellular Respiration (100 pts, formative, on paper — completed in class Oct 19–21, post-lab due Oct 26/27), Canvas due Tue Oct 27 8:00 AM — score 80/100 released Thu Nov 5 ~1:27 PM. Mrs. DeGrenier's Tue Nov 3 ~8:27 AM announcement (\"Tuesday, November 3 Agenda\", sub in class that day, she was back Wed Nov 4): watch the Mitosis/Meiosis notes video in modules and do the activity, complete the Mitosis & Meiosis Exit Ticket, and complete the Pre-Lab / Procedure / Data Tables for Lab 06: Mitosis — must be done when walking into class Wed Nov 4. New Wed Nov 4 afternoon: Non-mendelian Traits WebQuest (Codominance and Incomplete Dominance) (100 pts formative, due Tue Nov 10 11:59 PM), Creation Journal #7 (10 pts summative, on paper, due Tue Nov 10 9:00 AM), Creation Journal Entry #8 (10 pts summative, on paper, due Fri Nov 13 4:00 PM); Blood Types: Weathering the Storm (100 pts formative, online quiz, due Wed Nov 11 11:59 PM) now showing in Canvas. New Wed Nov 4 ~4:32 PM: Sex Linked Case Study (100 pts formative, external tool, due Fri Nov 13 11:59 PM)."
         },
         {
           "name": "English I",
           "teacher": "MacAllister",
           "period": "P8",
           "source": "canvas",
-          "grade": 80.65,
-          "note": "Fri Nov 20 5 PM CT pull: 80.65% unchanged; APA Research Paper pending review. Earlier: Wed Nov 18 8 PM CT pull: English I 80.65% (was 80.91). Assignment-level detail not re-pulled this run. Mon Nov 16 5 PM CT pull: English I 80.91% (unchanged). Research Paper Topic/Sources reminders (0 pts) marked 0 Mon Nov 16 ~8:45 AM — no grade effect. APA Research Paper due Wed Nov 18 8:30 AM. Earlier: Fri Nov 13 5 PM CT pull: 80.91% unchanged. APA Research Paper (summative) due Wed Nov 18 8:30 AM CT; Rough Draft still awaiting grade. Earlier: Grade unchanged — Wed Nov 11 ~12:10 AM CT pull: APA Research Paper Rough Draft submitted Tue Nov 10 ~9:18 PM CT, awaiting grade. Earlier: 80.91% (unchanged) — Tue Nov 10 ~4 PM CT pull: APA Research Paper Rough Draft now has a due date, Tue Nov 10 11:59 PM CT; still unsubmitted. Earlier: 80.91% (unchanged) — Mon Nov 9 ~8 PM CT pull: APA Research Paper (summative, due Wed Nov 18 8:30 AM CT) points 200 → 100 (updated ~6:30 PM CT); still unsubmitted. Earlier: 80.91% (was 80.95) — Mon Nov 9 ~8:59–9:17 AM CT teacher posted scores: APA Research Paper Outline 50/100, Q2 Membean Program 1 50/100, Q2 Membean Program 2 45/50, Q2 Membean Quiz 1 90/100. New: Membean Program 3 (100 pts formative, due Wed Nov 11 11:59 PM CT). Earlier: 80.95% (was 81.14) — Fri Nov 6 ~12:31 PM CT: Act 1, Scenes 1-3 graded 80/100. Earlier: Research Paper Topic (not graded) was due Mon Oct 19 4 PM; Canvas has no online submission for it, so check with Olen that he picked his topic. Q2 Membean Program 1 (100 pts) was due Wed Oct 21 11:59 PM — no score in Canvas yet (it's tracked in Membean); Romeo and Juliet discussion \"Act 1, Scenes 1-3\" (100 pts, due Thu Oct 22 4:00 PM) turned in Thu Oct 22 2:51 PM; graded 80/100 Fri Nov 6 ~12:31 PM CT; APA Research Paper Outline (100 pts) and Sources (reminder) were due Thu Oct 29 8:30 AM — nothing turned in on Canvas yet (per the announcement they're being completed in class Thu Oct 29/Fri Oct 30); Q2 Membean Quiz 1 (due Thu Oct 29 8:30 AM) — no score in Canvas yet; Romeo and Juliet Balcony Scene Comic (100 pts, file upload; due moved from Mon Oct 26 10 PM to Thu Oct 29 8:30 AM) — not submitted, and Canvas marks it missing again; and Q2 Membean Program 2 (50 pts) was due Wed Oct 28 11:59 PM — no score in Canvas yet (tracked in Membean); APA Research Paper due Wed Nov 18 (rough draft now 100 pts, was 200 — changed Sun Nov 1 ~11:27 AM; still no date). SKDM Assessment (70/100) and Q1 Membean Program 1 (95/100), which disappeared from Canvas Mon, are back as of Tue noon, so the grade is 81.14% again; TKAM Novel Test remains 134/200 (67%). Mrs. MacAllister's Sun Oct 25 announcement: sources and outline will be submitted for approval and completed in class Thu Oct 29/Fri Oct 30; other research paper dates unchanged; heavy in-class reading Mon Oct 26/Tue Oct 27.",
+          "grade": 80.84,
           "work": [
             {
-              "title": "Research Paper Topic",
+              "title": "Membean Program 3 - FA",
               "status": "overdue",
-              "detail": "reminder (not graded) · was due Mon Oct 19 4:00 PM — Canvas takes no online submission for it, so nothing shows as turned in",
-              "due": "Oct 19"
-            },
-            {
-              "title": "Romeo and Juliet Balcony Scene Comic",
-              "status": "missing",
-              "detail": "new Mon Oct 26 · 100 pts · file upload · was due Thu Oct 29 8:30 AM (moved from Mon Oct 26 10:00 PM) — not submitted; Canvas marks it missing",
-              "due": "Oct 29"
-            },
-            {
-              "title": "Membean Program 3",
-              "status": "overdue",
-              "detail": "100 pts formative · was due Wed Nov 11 11:59 PM CT — still unsubmitted in Canvas",
+              "detail": "100 pts · not submitted",
               "due": "Nov 11"
             },
             {
-              "title": "APA Research Paper Rough Draft",
-              "status": "due",
-              "detail": "Submitted Tue Nov 10 ~9:18 PM CT (before the 11:59 PM due time) — awaiting grade · 100 pts",
-              "due": "Nov 10"
+              "title": "Q4 Membean Program 4",
+              "status": "overdue",
+              "detail": "50 pts · not submitted",
+              "due": "Nov 18"
             },
             {
-              "title": "APA Research Paper",
+              "title": "Q2 Membean Quiz 2",
+              "status": "overdue",
+              "detail": "100 pts · not submitted",
+              "due": "Nov 19"
+            },
+            {
+              "title": "APA Research Paper - SA",
               "status": "due",
-              "detail": "100 pts summative · due Wed Nov 18 8:30 AM CT · unsubmitted",
+              "detail": "100 pts summative · online · turned in Wed Nov 18 8:42 AM CT — pending review · due Wed Nov 18 4:30 PM",
               "due": "Nov 18"
+            },
+            {
+              "title": "Romeo and Juliet Test - SA",
+              "status": "due",
+              "detail": "200 pts summative · due Thu Dec 3 8:30 AM — unsubmitted",
+              "due": "Dec 3"
             }
           ],
           "grades": [
             {
-              "title": "APA Research Paper Outine",
-              "score": "50/100",
-              "percent": 50,
-              "group": "Formative Assessment",
-              "due": "Oct 29"
+              "title": "SKDM Assessment",
+              "score": "70/100",
+              "percent": 70,
+              "group": "Summative Assessment",
+              "due": "Aug 24"
             },
             {
-              "title": "Act 1, Scenes 1-3",
-              "score": "80/100",
-              "percent": 80,
+              "title": "SKDM Reflection",
+              "score": "100/100",
+              "percent": 100,
               "group": "Formative Assessment",
-              "due": "Oct 22"
+              "due": "Aug 26"
             },
             {
               "title": "Q1 Membean Program 1",
@@ -1681,60 +1809,11 @@ window.RECAP_DATA = {
               "due": "Sep 2"
             },
             {
-              "title": "Q1 Membean Program 3",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 9"
-            },
-            {
-              "title": "Q1 Membean Program 4",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 16"
-            },
-            {
-              "title": "Q1 Membean Program 5",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 23"
-            },
-            {
-              "title": "Q1 Membean Program 6",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Sep 30"
-            },
-            {
-              "title": "Q1 Membean Program 7",
+              "title": "Q1 Membean Quiz 1",
               "score": "80/100",
               "percent": 80,
-              "group": "Formative Assessment",
-              "due": "Oct 7"
-            },
-            {
-              "title": "Q2 Membean Program 1",
-              "score": "50/100",
-              "percent": 50,
-              "group": "Formative Assessment",
-              "due": "Oct 21"
-            },
-            {
-              "title": "Q2 Membean Program 2",
-              "score": "45/50",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Oct 28"
-            },
-            {
-              "title": "SKDM Reflection",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Aug 26"
+              "group": "Summative Assessment",
+              "due": "Sep 3"
             },
             {
               "title": "TKAM Ch. 1-7",
@@ -1744,41 +1823,6 @@ window.RECAP_DATA = {
               "due": "Sep 3"
             },
             {
-              "title": "TKAM Ch. 13-18 due",
-              "score": "55/100",
-              "percent": 55,
-              "group": "Formative Assessment",
-              "due": "Sep 16"
-            },
-            {
-              "title": "TKAM Ch. 19-24 due",
-              "score": "80/100",
-              "percent": 80,
-              "group": "Formative Assessment",
-              "due": "Sep 21"
-            },
-            {
-              "title": "TKAM Ch. 25-31 due",
-              "score": "80/100",
-              "percent": 80,
-              "group": "Formative Assessment",
-              "due": "Sep 30"
-            },
-            {
-              "title": "TKAM Literature Circle",
-              "score": "200/200",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 14"
-            },
-            {
-              "title": "TKAM Post-Reading Reflection",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 7"
-            },
-            {
               "title": "TKAM Shoe Activity",
               "score": "190/200",
               "percent": 95,
@@ -1786,39 +1830,11 @@ window.RECAP_DATA = {
               "due": "Sep 9"
             },
             {
-              "title": "Q1 Membean Quiz 1",
-              "score": "80/100",
-              "percent": 80,
-              "group": "Summative Assessment",
-              "due": "Sep 3"
-            },
-            {
-              "title": "Q1 Membean Quiz 2",
-              "score": "95/100",
-              "percent": 95,
-              "group": "Summative Assessment",
-              "due": "Sep 17"
-            },
-            {
-              "title": "Q1 Membean Quiz 3",
-              "score": "93/100",
-              "percent": 93,
-              "group": "Summative Assessment",
-              "due": "Oct 1"
-            },
-            {
-              "title": "Q2 Membean Quiz 1",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Summative Assessment",
-              "due": "Oct 29"
-            },
-            {
-              "title": "SKDM Assessment",
-              "score": "70/100",
-              "percent": 70,
-              "group": "Summative Assessment",
-              "due": "Aug 24"
+              "title": "Q1 Membean Program 3",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 9"
             },
             {
               "title": "TKAM Ch. 8-12 In-Class Essay",
@@ -1828,19 +1844,147 @@ window.RECAP_DATA = {
               "due": "Sep 10"
             },
             {
+              "title": "TKAM Literature Circle",
+              "score": "200/200",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 14"
+            },
+            {
+              "title": "TKAM Ch. 13-18 due",
+              "score": "55/100",
+              "percent": 55,
+              "group": "Formative Assessment",
+              "due": "Sep 16"
+            },
+            {
+              "title": "Q1 Membean Program 4",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 16"
+            },
+            {
+              "title": "Q1 Membean Quiz 2",
+              "score": "95/100",
+              "percent": 95,
+              "group": "Summative Assessment",
+              "due": "Sep 17"
+            },
+            {
+              "title": "TKAM Ch. 19-24 due",
+              "score": "80/100",
+              "percent": 80,
+              "group": "Formative Assessment",
+              "due": "Sep 21"
+            },
+            {
+              "title": "Q1 Membean Program 5",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 23"
+            },
+            {
+              "title": "TKAM Ch. 25-31 due",
+              "score": "80/100",
+              "percent": 80,
+              "group": "Formative Assessment",
+              "due": "Sep 30"
+            },
+            {
+              "title": "Q1 Membean Program 6",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Sep 30"
+            },
+            {
+              "title": "Q1 Membean Quiz 3",
+              "score": "93/100",
+              "percent": 93,
+              "group": "Summative Assessment",
+              "due": "Oct 1"
+            },
+            {
               "title": "TKAM Novel Test",
               "score": "134/200",
               "percent": 67,
               "group": "Summative Assessment",
               "due": "Oct 5"
+            },
+            {
+              "title": "TKAM Post-Reading Reflection",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 7"
+            },
+            {
+              "title": "Q1 Membean Program 7",
+              "score": "80/100",
+              "percent": 80,
+              "group": "Formative Assessment",
+              "due": "Oct 7"
+            },
+            {
+              "title": "Q2 Membean Program 1 - FA",
+              "score": "50/100",
+              "percent": 50,
+              "group": "Formative Assessment",
+              "due": "Oct 21"
+            },
+            {
+              "title": "Act 1, Scenes 1-3 - FA",
+              "score": "80/100",
+              "percent": 80,
+              "group": "Formative Assessment",
+              "due": "Oct 22"
+            },
+            {
+              "title": "Q2 Membean Program 2 - FA",
+              "score": "45/50",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Oct 28"
+            },
+            {
+              "title": "APA Research Paper Outine - FA",
+              "score": "50/100",
+              "percent": 50,
+              "group": "Formative Assessment",
+              "due": "Oct 29"
+            },
+            {
+              "title": "Q2 Membean Quiz 1 - SA",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Summative Assessment",
+              "due": "Oct 29"
+            },
+            {
+              "title": "Romeo and Juliet Balcony Scene Comic - FA",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 29"
+            },
+            {
+              "title": "APA Research Paper Rough Draft - FA",
+              "score": "68/100",
+              "percent": 68,
+              "group": "Formative Assessment",
+              "due": "Nov 11"
             }
-          ]
+          ],
+          "note": "Mon Nov 30 8 PM CT pull: English I 80.65% → 80.84%. Romeo and Juliet Balcony Scene Comic scored 100/100 (posted Mon 8:14 AM CT). New: Romeo and Juliet Test due Thu Dec 3 8:30 AM. APA Research Paper is still pending review. Still not showing as turned in: Membean Program 3, Q4 Membean Program 4, and Q2 Membean Quiz 2. Earlier: Fri Nov 20 5 PM CT pull: 80.65% unchanged; APA Research Paper pending review. Earlier: Wed Nov 18 8 PM CT pull: English I 80.65% (was 80.91). Assignment-level detail not re-pulled this run. Mon Nov 16 5 PM CT pull: English I 80.91% (unchanged). Research Paper Topic/Sources reminders (0 pts) marked 0 Mon Nov 16 ~8:45 AM — no grade effect. APA Research Paper due Wed Nov 18 8:30 AM. Earlier: Fri Nov 13 5 PM CT pull: 80.91% unchanged. APA Research Paper (summative) due Wed Nov 18 8:30 AM CT; Rough Draft still awaiting grade. Earlier: Grade unchanged — Wed Nov 11 ~12:10 AM CT pull: APA Research Paper Rough Draft submitted Tue Nov 10 ~9:18 PM CT, awaiting grade. Earlier: 80.91% (unchanged) — Tue Nov 10 ~4 PM CT pull: APA Research Paper Rough Draft now has a due date, Tue Nov 10 11:59 PM CT; still unsubmitted. Earlier: 80.91% (unchanged) — Mon Nov 9 ~8 PM CT pull: APA Research Paper (summative, due Wed Nov 18 8:30 AM CT) points 200 → 100 (updated ~6:30 PM CT); still unsubmitted. Earlier: 80.91% (was 80.95) — Mon Nov 9 ~8:59–9:17 AM CT teacher posted scores: APA Research Paper Outline 50/100, Q2 Membean Program 1 50/100, Q2 Membean Program 2 45/50, Q2 Membean Quiz 1 90/100. New: Membean Program 3 (100 pts formative, due Wed Nov 11 11:59 PM CT). Earlier: 80.95% (was 81.14) — Fri Nov 6 ~12:31 PM CT: Act 1, Scenes 1-3 graded 80/100. Earlier: Research Paper Topic (not graded) was due Mon Oct 19 4 PM; Canvas has no online submission for it, so check with Olen that he picked his topic. Q2 Membean Program 1 (100 pts) was due Wed Oct 21 11:59 PM — no score in Canvas yet (it's tracked in Membean); Romeo and Juliet discussion \"Act 1, Scenes 1-3\" (100 pts, due Thu Oct 22 4:00 PM) turned in Thu Oct 22 2:51 PM; graded 80/100 Fri Nov 6 ~12:31 PM CT; APA Research Paper Outline (100 pts) and Sources (reminder) were due Thu Oct 29 8:30 AM — nothing turned in on Canvas yet (per the announcement they're being completed in class Thu Oct 29/Fri Oct 30); Q2 Membean Quiz 1 (due Thu Oct 29 8:30 AM) — no score in Canvas yet; Romeo and Juliet Balcony Scene Comic (100 pts, file upload; due moved from Mon Oct 26 10 PM to Thu Oct 29 8:30 AM) — not submitted, and Canvas marks it missing again; and Q2 Membean Program 2 (50 pts) was due Wed Oct 28 11:59 PM — no score in Canvas yet (tracked in Membean); APA Research Paper due Wed Nov 18 (rough draft now 100 pts, was 200 — changed Sun Nov 1 ~11:27 AM; still no date). SKDM Assessment (70/100) and Q1 Membean Program 1 (95/100), which disappeared from Canvas Mon, are back as of Tue noon, so the grade is 81.14% again; TKAM Novel Test remains 134/200 (67%). Mrs. MacAllister's Sun Oct 25 announcement: sources and outline will be submitted for approval and completed in class Thu Oct 29/Fri Oct 30; other research paper dates unchanged; heavy in-class reading Mon Oct 26/Tue Oct 27."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Mon Nov 30 8 PM CT check: Canvas Apologetics 86.4 → 86.52 (Unit 4 Summative Quiz 80/100, graded Sun Nov 29); Graphic Design 97.3 unchanged (11/17–11/20 classwork posted 100 this morning). Upcoming in Canvas: Apologetics Fine-Tuning Understanding Check due Tue Dec 8, Fine-Tuning video quiz and The Case for Theism exam due Fri Dec 11; Graphic Design 12/1–12/4 classwork (on paper) due Fri Dec 4. Ethos as of 3:49 PM CT today: English 94, Physics 87, Government 87, Precalculus 90, Sociology 86. Physics 84→87 this pull; Circular Motion Lab is now posted 0. English DWS #7 is due today; Macbeth Unit Test due Fri Dec 4. No new Ethos messages or announcements.",
         "Sun Nov 22 8 PM CT check: Canvas unchanged (Apologetics 86.4, Graphic Design 97.3). Ethos grades are from the last capture (Fri Nov 20 3:52 PM CT), not refreshed tonight.",
         "Fri Nov 20 5 PM CT check: Canvas Apologetics 86.4 and Graphic Design 97.3 unchanged; nothing new due Sat-Mon in Canvas. Due today: Apologetics Depth Chart Ladder (Kalam) by 11:59 PM and Graphic Design 11/17-11/20 classwork (on paper). Ethos as of 3:52 PM CT today: English 94, Physics 84, Government 87, Precalculus 90, Sociology 86 (unchanged since earlier check). Still posted 0: Government Civil Liberties (Due Sunday) and Precalculus Quiz 4.1-4.4 (due today). Due this weekend/Monday in Ethos: Physics Circular Motion Lab (Sat Nov 21), Government State and Local Governments and Civil Rights Questions (Sun Nov 22), English Mbn 11/22 (Sun), Government Final Exam Part 1 (Mon Nov 23). English DWS#6 (due Thu) and Sociology DQ5 (due Wed) still show no grade. Apologetics memory verses and Kalam summative are expected next week.",
         "Fri Nov 20 4 PM CT check: Ethos as of 3:52 PM CT: English 12 94, Physics 84, Government 87, Precalculus 90, Sociology 86. Canvas Apologetics 86.4, Graphic Design 97.3. Changes: Government 85->87; Apologetics 86.34->86.4.",
@@ -1910,31 +2054,37 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 94,
-          "note": "94% · Ethos as of 3:52 PM CT Fri Nov 20 · 0 zero(s) · 29 with no grade posted (50 items)",
+          "note": "94% · Ethos as of 3:49 PM CT Mon Nov 30 · 0 zero(s) · 26 with no grade posted (50 items)",
           "work": [
             {
-              "title": "Membean 9/21",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 21",
-              "due": "Sep 21"
+              "title": "DWS #7: Banned Words (+1&2)",
+              "status": "due",
+              "detail": "no grade posted yet · due Nov 30",
+              "due": "Nov 30"
             },
             {
-              "title": "StudySync Act 5, scene 5 Paragraph Response",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 09",
-              "due": "Nov 09"
+              "title": "Macbeth Unit Test",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 4",
+              "due": "Dec 4"
             },
             {
-              "title": "Membean due 11/15!",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 16",
-              "due": "Nov 16"
+              "title": "DWS #8: Transitional Sentences",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 7",
+              "due": "Dec 7"
             },
             {
-              "title": "Membean 8/30",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Aug 30",
-              "due": "Aug 30"
+              "title": "Précis Writing Assessment",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 11",
+              "due": "Dec 11"
+            },
+            {
+              "title": "Fall Final Exam",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 17",
+              "due": "Dec 17"
             },
             {
               "title": "\"Why I Write\" by George Orwell",
@@ -1943,22 +2093,28 @@ window.RECAP_DATA = {
               "due": "Aug 30"
             },
             {
-              "title": "Rhetorical Appeals Presentation and Assignment",
+              "title": "Membean 8/30",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 06",
-              "due": "Sep 06"
+              "detail": "no grade posted in Ethos · due Aug 30",
+              "due": "Aug 30"
             },
             {
               "title": "CHOOSE A TOPIC FOR YOUR PERSUASIVE PAPER",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 06",
-              "due": "Sep 06"
+              "detail": "no grade posted in Ethos · due Sep 6",
+              "due": "Sep 6"
             },
             {
               "title": "Membean 9/7",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 06",
-              "due": "Sep 06"
+              "detail": "no grade posted in Ethos · due Sep 6",
+              "due": "Sep 6"
+            },
+            {
+              "title": "Rhetorical Appeals Presentation and Assignment",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Sep 6",
+              "due": "Sep 6"
             },
             {
               "title": "Membean 9/13",
@@ -1985,13 +2141,13 @@ window.RECAP_DATA = {
               "due": "Sep 30"
             },
             {
-              "title": "Membean Practice 10/19",
+              "title": "Intro to the English Renaissance on StudySync",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Oct 18",
               "due": "Oct 18"
             },
             {
-              "title": "Intro to the English Renaissance on StudySync",
+              "title": "Membean Practice 10/19",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Oct 18",
               "due": "Oct 18"
@@ -2011,14 +2167,14 @@ window.RECAP_DATA = {
             {
               "title": "Macbeth Act 5 Discussion Questions",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 08",
-              "due": "Nov 08"
+              "detail": "no grade posted in Ethos · due Nov 8",
+              "due": "Nov 8"
             },
             {
               "title": "Mbn 11/09",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 08",
-              "due": "Nov 08"
+              "detail": "no grade posted in Ethos · due Nov 8",
+              "due": "Nov 8"
             },
             {
               "title": "DWS #5 NUMBER TWO!",
@@ -2046,45 +2202,15 @@ window.RECAP_DATA = {
             },
             {
               "title": "Mbn 11/22",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 22",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 22",
               "due": "Nov 22"
             },
             {
               "title": "Mbn 11/1",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 23",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 23",
               "due": "Nov 23"
-            },
-            {
-              "title": "DWS #7: Banned Words (+1&2)",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 30",
-              "due": "Nov 30"
-            },
-            {
-              "title": "Macbeth Unit Test",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 04",
-              "due": "Dec 04"
-            },
-            {
-              "title": "DWS #8: Transitional Sentences",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 07",
-              "due": "Dec 07"
-            },
-            {
-              "title": "Précis Writing Assessment",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 11",
-              "due": "Dec 11"
-            },
-            {
-              "title": "Fall Final Exam",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 17",
-              "due": "Dec 17"
             }
           ],
           "grades": [
@@ -2242,15 +2368,9 @@ window.RECAP_DATA = {
           "teacher": "Manley",
           "period": "Ethos",
           "source": "Ethos",
-          "grade": 84,
-          "note": "84% · Ethos as of 3:52 PM CT Fri Nov 20 · 2 zero(s) · 15 with no grade posted (49 items)",
+          "grade": 87,
+          "note": "87% · Ethos as of 3:49 PM CT Mon Nov 30 · 3 zero(s) · 13 with no grade posted (49 items)",
           "work": [
-            {
-              "title": "Motion Graphs Packet & Activity",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Aug 29",
-              "due": "Aug 29"
-            },
             {
               "title": "Practice Lockdown Browser Quiz Monitor",
               "status": "zero",
@@ -2258,10 +2378,40 @@ window.RECAP_DATA = {
               "due": "Aug 20"
             },
             {
+              "title": "Motion Graphs Packet & Activity",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Aug 29",
+              "due": "Aug 29"
+            },
+            {
+              "title": "Circular Motion Lab",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Nov 21",
+              "due": "Nov 21"
+            },
+            {
               "title": "Final Test Review Problems",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Dec 14",
-              "due": "Dec 14"
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 9",
+              "due": "Dec 9"
+            },
+            {
+              "title": "Final Work Submission",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 11",
+              "due": "Dec 11"
+            },
+            {
+              "title": "Semester 1 Final",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 15",
+              "due": "Dec 15"
+            },
+            {
+              "title": "Semester 1 Final -Zoom/GAC Sync-",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 17",
+              "due": "Dec 17"
             },
             {
               "title": "Lockdown Browser Tutorial",
@@ -2272,8 +2422,8 @@ window.RECAP_DATA = {
             {
               "title": "Define 1D Motion Discussion Forum",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 08",
-              "due": "Sep 08"
+              "detail": "no grade posted in Ethos · due Sep 8",
+              "due": "Sep 8"
             },
             {
               "title": "Velocity Teaching Video",
@@ -2302,50 +2452,20 @@ window.RECAP_DATA = {
             {
               "title": "Mass vs Weight",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 03",
-              "due": "Nov 03"
+              "detail": "no grade posted in Ethos · due Nov 3",
+              "due": "Nov 3"
             },
             {
               "title": "Net Force Conceptual Question",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 05",
-              "due": "Nov 05"
+              "detail": "no grade posted in Ethos · due Nov 5",
+              "due": "Nov 5"
             },
             {
               "title": "Friction Conceptual Question",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 09",
-              "due": "Nov 09"
-            },
-            {
-              "title": "Circular Motion and Gravitation Problem Set",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 14",
-              "due": "Nov 14"
-            },
-            {
-              "title": "Circular Motion Lab",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 21",
-              "due": "Nov 21"
-            },
-            {
-              "title": "Semester 1 Final",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 15",
-              "due": "Dec 15"
-            },
-            {
-              "title": "Semester 1 Final -Zoom/GAC Sync-",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 17",
-              "due": "Dec 17"
-            },
-            {
-              "title": "Final Free Response Questions",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 18",
-              "due": "Dec 18"
+              "detail": "no grade posted in Ethos · due Nov 9",
+              "due": "Nov 9"
             }
           ],
           "grades": [
@@ -2567,11 +2687,25 @@ window.RECAP_DATA = {
               "due": "Nov 14, 2026"
             },
             {
+              "title": "Circular Motion and Gravitation Problem Set",
+              "score": "98",
+              "percent": 98,
+              "group": "Ethos",
+              "due": "Nov 14, 2026"
+            },
+            {
               "title": "Free Body Diagrams Quiz",
               "score": "80",
               "percent": 80,
               "group": "Ethos",
               "due": "Nov 17, 2026"
+            },
+            {
+              "title": "Circular Motion Lab",
+              "score": "0",
+              "percent": 0,
+              "group": "Ethos",
+              "due": "Nov 21, 2026"
             },
             {
               "title": "Forces and Newton's Laws Quiz",
@@ -2595,13 +2729,13 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos as of 3:52 PM CT Fri Nov 20 · 1 zero(s) · 17 with no grade posted (47 items)",
+          "note": "87% · Ethos as of 3:49 PM CT Mon Nov 30 · 1 zero(s) · 15 with no grade posted (47 items)",
           "work": [
             {
               "title": "Civil Liberties (Due Sunday)",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 02",
-              "due": "Nov 02"
+              "detail": "posted 0 in Ethos · due Nov 2",
+              "due": "Nov 2"
             },
             {
               "title": "Synch #1 Make Up",
@@ -2630,8 +2764,8 @@ window.RECAP_DATA = {
             {
               "title": "Synch Session #5 Make Up",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Oct 04",
-              "due": "Oct 04"
+              "detail": "no grade posted in Ethos · due Oct 4",
+              "due": "Oct 4"
             },
             {
               "title": "Synch Session #6 Make up",
@@ -2642,8 +2776,8 @@ window.RECAP_DATA = {
             {
               "title": "Synch Session #7 Makeup",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 01",
-              "due": "Nov 01"
+              "detail": "no grade posted in Ethos · due Nov 1",
+              "due": "Nov 1"
             },
             {
               "title": "Civil Liberties and Rights Assessment",
@@ -2676,33 +2810,21 @@ window.RECAP_DATA = {
               "due": "Nov 19"
             },
             {
-              "title": "State and Local Governments",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 22",
-              "due": "Nov 22"
-            },
-            {
-              "title": "Civil Rights Questions",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 22",
-              "due": "Nov 22"
-            },
-            {
               "title": "Final Exam Part 1",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 23",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 23",
               "due": "Nov 23"
             },
             {
               "title": "Make up Synch Session #9",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 24",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 24",
               "due": "Nov 24"
             },
             {
               "title": "Final Exam Part 2",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 25",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 25",
               "due": "Nov 25"
             }
           ],
@@ -2911,6 +3033,20 @@ window.RECAP_DATA = {
               "due": "Nov 15, 2026"
             },
             {
+              "title": "State and Local Governments",
+              "score": "100",
+              "percent": 100,
+              "group": "Ethos",
+              "due": "Nov 22, 2026"
+            },
+            {
+              "title": "Civil Rights Questions",
+              "score": "100",
+              "percent": 100,
+              "group": "Ethos",
+              "due": "Nov 22, 2026"
+            },
+            {
               "title": "Check point Quiz",
               "score": "87",
               "percent": 87,
@@ -2925,67 +3061,25 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 90,
-          "note": "90% · Ethos as of 3:52 PM CT Fri Nov 20 · 14 zero(s) · 6 with no grade posted (41 items)",
+          "note": "90% · Ethos as of 3:49 PM CT Mon Nov 30 · 14 zero(s) · 4 with no grade posted (41 items)",
           "work": [
             {
-              "title": "Test Unit 4",
+              "title": "Quiz 1.1 - 1.3",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Dec 07",
-              "due": "Dec 07"
+              "detail": "posted 0 in Ethos · due Aug 21",
+              "due": "Aug 21"
             },
             {
-              "title": "QUIZ 4.5 - 4.8",
+              "title": "QUIZ 1.4 - 1.7",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Dec 01",
-              "due": "Dec 01"
+              "detail": "posted 0 in Ethos · due Sep 1",
+              "due": "Sep 1"
             },
             {
-              "title": "Quiz 4.1-4.4",
+              "title": "Test Unit 1",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 20",
-              "due": "Nov 20"
-            },
-            {
-              "title": "Unit Circle Quiz",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 13",
-              "due": "Nov 13"
-            },
-            {
-              "title": "Test Unit 3",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 04",
-              "due": "Nov 04"
-            },
-            {
-              "title": "QUIZ 3.4 - 3.6",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 29",
-              "due": "Oct 29"
-            },
-            {
-              "title": "Dropbox Quiz 3.1-3.3",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 15",
-              "due": "Oct 15"
-            },
-            {
-              "title": "Fall Midterm Exam",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 09",
-              "due": "Oct 09"
-            },
-            {
-              "title": "Test Unit 2",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 02",
-              "due": "Oct 02"
-            },
-            {
-              "title": "QUIZ 2.3 - 2.7",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 25",
-              "due": "Sep 25"
+              "detail": "posted 0 in Ethos · due Sep 3",
+              "due": "Sep 3"
             },
             {
               "title": "Quiz 2.1-2.2",
@@ -2994,40 +3088,64 @@ window.RECAP_DATA = {
               "due": "Sep 10"
             },
             {
-              "title": "Test Unit 1",
+              "title": "QUIZ 2.3 - 2.7",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 03",
-              "due": "Sep 03"
+              "detail": "posted 0 in Ethos · due Sep 25",
+              "due": "Sep 25"
             },
             {
-              "title": "QUIZ 1.4 - 1.7",
+              "title": "Test Unit 2",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 01",
-              "due": "Sep 01"
+              "detail": "posted 0 in Ethos · due Oct 2",
+              "due": "Oct 2"
             },
             {
-              "title": "Quiz 1.1 - 1.3",
+              "title": "Fall Midterm Exam",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Aug 21",
-              "due": "Aug 21"
+              "detail": "posted 0 in Ethos · due Oct 9",
+              "due": "Oct 9"
             },
             {
-              "title": "Dropbox Fall Final Exam",
-              "status": "due",
-              "detail": "no grade posted yet · due ",
-              "due": ""
+              "title": "Dropbox Quiz 3.1-3.3",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Oct 15",
+              "due": "Oct 15"
             },
             {
-              "title": "Sync Session Attendance",
-              "status": "due",
-              "detail": "no grade posted yet · due ",
-              "due": ""
+              "title": "QUIZ 3.4 - 3.6",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Oct 29",
+              "due": "Oct 29"
             },
             {
-              "title": "Quiz 3.1-3.3",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Oct 20",
-              "due": "Oct 20"
+              "title": "Test Unit 3",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Nov 4",
+              "due": "Nov 4"
+            },
+            {
+              "title": "Unit Circle Quiz",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Nov 13",
+              "due": "Nov 13"
+            },
+            {
+              "title": "Quiz 4.1-4.4",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Nov 20",
+              "due": "Nov 20"
+            },
+            {
+              "title": "QUIZ 4.5 - 4.8",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Dec 1",
+              "due": "Dec 1"
+            },
+            {
+              "title": "Test Unit 4",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Dec 7",
+              "due": "Dec 7"
             },
             {
               "title": "Fall Final Exam",
@@ -3046,6 +3164,12 @@ window.RECAP_DATA = {
               "status": "due",
               "detail": "no grade posted yet · due Dec 18",
               "due": "Dec 18"
+            },
+            {
+              "title": "Quiz 3.1-3.3",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Oct 20",
+              "due": "Oct 20"
             }
           ],
           "grades": [
@@ -3302,7 +3426,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 86,
-          "note": "86% · Ethos as of 3:52 PM CT Fri Nov 20 · 1 zero(s) · 26 with no grade posted (47 items)",
+          "note": "86% · Ethos as of 3:49 PM CT Mon Nov 30 · 1 zero(s) · 23 with no grade posted (47 items)",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
@@ -3311,16 +3435,58 @@ window.RECAP_DATA = {
               "due": "Aug 18"
             },
             {
+              "title": "Concept Module 1: Demography & Population Statistics",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 3",
+              "due": "Dec 3"
+            },
+            {
+              "title": "Concept Module 2: Social Change",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 7",
+              "due": "Dec 7"
+            },
+            {
+              "title": "DQ6: Social Change",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 9",
+              "due": "Dec 9"
+            },
+            {
+              "title": "Sociology Final Exam (LockDown Browser Enabled)",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 18",
+              "due": "Dec 18"
+            },
+            {
+              "title": "OPT. Assignment #5: Mini-Ethnography",
+              "status": "due",
+              "detail": "no grade posted yet · due Feb 8",
+              "due": "Feb 8"
+            },
+            {
+              "title": "OPT. Assignment #6: Campaign for Social Change",
+              "status": "due",
+              "detail": "no grade posted yet · due Feb 22",
+              "due": "Feb 22"
+            },
+            {
+              "title": "OPT. Assignment #7: Social Issues",
+              "status": "due",
+              "detail": "no grade posted yet · due Feb 22",
+              "due": "Feb 22"
+            },
+            {
+              "title": "Sociological Scavenger Hunt #6",
+              "status": "due",
+              "detail": "no grade posted yet · due Feb 22",
+              "due": "Feb 22"
+            },
+            {
               "title": "Synchro Session Attendance: Units 4-6",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Aug 20",
               "due": "Aug 20"
-            },
-            {
-              "title": "Sociology Unit 4&5 Test (Requires Respondus LockDown Browser)",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Aug 26",
-              "due": "Aug 26"
             },
             {
               "title": "Unit 3 Sociology Quiz (Requires Respondus LockDown Browser)",
@@ -3331,20 +3497,20 @@ window.RECAP_DATA = {
             {
               "title": "Concept Module 1: Perspectives",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 03",
-              "due": "Sep 03"
+              "detail": "no grade posted in Ethos · due Sep 3",
+              "due": "Sep 3"
             },
             {
               "title": "Concept Module 2: Research",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 07",
-              "due": "Sep 07"
+              "detail": "no grade posted in Ethos · due Sep 7",
+              "due": "Sep 7"
             },
             {
               "title": "DQ1: The Sociological Imagination",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 09",
-              "due": "Sep 09"
+              "detail": "no grade posted in Ethos · due Sep 9",
+              "due": "Sep 9"
             },
             {
               "title": "OPT. Assignment #2: Violate a Social Norm",
@@ -3385,26 +3551,14 @@ window.RECAP_DATA = {
             {
               "title": "Concept Module 2: Perspectives on Social Institutions",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 02",
-              "due": "Nov 02"
+              "detail": "no grade posted in Ethos · due Nov 2",
+              "due": "Nov 2"
             },
             {
               "title": "DQ4: Institutions",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 04",
-              "due": "Nov 04"
-            },
-            {
-              "title": "Social Location Map Assignment",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 15",
-              "due": "Nov 15"
-            },
-            {
-              "title": "Sociological Scavenger Hunt #5",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 15",
-              "due": "Nov 15"
+              "detail": "no grade posted in Ethos · due Nov 4",
+              "due": "Nov 4"
             },
             {
               "title": "DQ5: The Status of Women in American Society",
@@ -3414,57 +3568,9 @@ window.RECAP_DATA = {
             },
             {
               "title": "Minimum Wage Budget Assignment",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 29",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 29",
               "due": "Nov 29"
-            },
-            {
-              "title": "Concept Module 1: Demography & Population Statistics",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 03",
-              "due": "Dec 03"
-            },
-            {
-              "title": "Concept Module 2: Social Change",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 07",
-              "due": "Dec 07"
-            },
-            {
-              "title": "DQ6: Social Change",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 09",
-              "due": "Dec 09"
-            },
-            {
-              "title": "Sociology Final Exam (LockDown Browser Enabled)",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 18",
-              "due": "Dec 18"
-            },
-            {
-              "title": "OPT. Assignment #5: Mini-Ethnography",
-              "status": "due",
-              "detail": "no grade posted yet · due Feb 08",
-              "due": "Feb 08"
-            },
-            {
-              "title": "Sociological Scavenger Hunt #6",
-              "status": "due",
-              "detail": "no grade posted yet · due Feb 22",
-              "due": "Feb 22"
-            },
-            {
-              "title": "OPT. Assignment #6: Campaign for Social Change",
-              "status": "due",
-              "detail": "no grade posted yet · due Feb 22",
-              "due": "Feb 22"
-            },
-            {
-              "title": "OPT. Assignment #7: Social Issues",
-              "status": "due",
-              "detail": "no grade posted yet · due Feb 22",
-              "due": "Feb 22"
             }
           ],
           "grades": [
@@ -3481,6 +3587,13 @@ window.RECAP_DATA = {
               "percent": 86,
               "group": "Ethos",
               "due": "Aug 24, 2026"
+            },
+            {
+              "title": "Sociology Unit 4&5 Test (Requires Respondus LockDown Browser)",
+              "score": "93",
+              "percent": 93,
+              "group": "Ethos",
+              "due": "Aug 26, 2026"
             },
             {
               "title": "Sociological Scavenger Hunt #1",
@@ -3595,6 +3708,20 @@ window.RECAP_DATA = {
               "due": "Oct 29, 2026"
             },
             {
+              "title": "Social Location Map Assignment",
+              "score": "100",
+              "percent": 100,
+              "group": "Ethos",
+              "due": "Nov 15, 2026"
+            },
+            {
+              "title": "Sociological Scavenger Hunt #5",
+              "score": "100",
+              "percent": 100,
+              "group": "Ethos",
+              "due": "Nov 15, 2026"
+            },
+            {
               "title": "Concept Module 1: Stratification",
               "score": "100",
               "percent": 100,
@@ -3622,70 +3749,34 @@ window.RECAP_DATA = {
           "teacher": "Dallas",
           "period": "P3",
           "source": "Canvas",
-          "grade": 86.4,
-          "note": "86.4% — Canvas live pull Fri Nov 20 ~5:20 PM CT (unchanged). Depth Chart Ladder: Kalam due Fri Nov 20; announcement (Nov 11) says two memory-verse assessments plus Kalam summative essay are coming. Memory Verse 3 and Unit 4 Summative Quiz showed due Dec 4 earlier.",
+          "grade": 86.52,
           "work": [
             {
-              "title": "Depth Chart Ladder: Kalam Cosmological Argument",
+              "title": "Fine-Tuning Argument: Understanding Check",
               "status": "due",
-              "detail": "100 pts · due Fri Nov 20",
-              "due": "Nov 20"
+              "detail": "100 pts formative · text entry · due Tue Dec 8 11:59 PM — unsubmitted",
+              "due": "Dec 8"
             },
             {
-              "title": "Memory Verse 3 (Formative)",
+              "title": "Summative Exam - The Case for Theism",
               "status": "due",
-              "detail": "100 pts formative · not submitted yet · due Fri Dec 4 11:59 PM",
-              "due": "Dec 4"
+              "detail": "100 pts summative · online · due Fri Dec 11 4:00 PM — unsubmitted",
+              "due": "Dec 11"
             },
             {
-              "title": "Unit 4 Summative Quiz (Memory Section & Essay)",
+              "title": "Video Quiz: The Fine-Tuning of the Universe",
               "status": "due",
-              "detail": "100 pts summative · not submitted yet · due Fri Dec 4 11:59 PM",
-              "due": "Dec 4"
+              "detail": "100 pts formative · online · due Fri Dec 11 11:59 PM — unsubmitted",
+              "due": "Dec 11"
             }
           ],
           "grades": [
             {
-              "title": "Contingency Argument: Understanding Check",
+              "title": "Your Apologetics Starting Point",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Nov 6"
-            },
-            {
-              "title": "Formative - Spider Web of Beliefs Handout Completion",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 9"
-            },
-            {
-              "title": "Formative - Spider Web of Beliefs Presentation Completion",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 9"
-            },
-            {
-              "title": "Handout: What Does It Mean to Believe in Christ?",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 30"
-            },
-            {
-              "title": "Memory Verse 1 (Formative)",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 29"
-            },
-            {
-              "title": "Spider Web of Beliefs Reflection",
-              "score": "90/100",
-              "percent": 90,
-              "group": "Formative Assessment",
-              "due": "Oct 23"
+              "due": "Aug 28"
             },
             {
               "title": "Surrounded Simulation Post-Survey",
@@ -3693,6 +3784,27 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Sep 4"
+            },
+            {
+              "title": "Video Quiz: Is there Meaning to Life?",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 17"
+            },
+            {
+              "title": "Unit 1 Summative Quiz (Essay)",
+              "score": "70/100",
+              "percent": 70,
+              "group": "Summative Assessment",
+              "due": "Sep 28"
+            },
+            {
+              "title": "Memory Verse 1 (Formative)",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 29"
             },
             {
               "title": "Understanding Truth Assignment 1: Self-Defeating Claims",
@@ -3723,25 +3835,18 @@ window.RECAP_DATA = {
               "due": "Oct 2"
             },
             {
-              "title": "Video Quiz: Is there Meaning to Life?",
+              "title": "Formative - Spider Web of Beliefs Handout Completion",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Sep 17"
+              "due": "Oct 9"
             },
             {
-              "title": "Your Apologetics Starting Point",
+              "title": "Formative - Spider Web of Beliefs Presentation Completion",
               "score": "100/100",
               "percent": 100,
               "group": "Formative Assessment",
-              "due": "Aug 28"
-            },
-            {
-              "title": "Summative - Sort and Defend (General vs. Special Revelation)",
-              "score": "80/100",
-              "percent": 80,
-              "group": "Summative Assessment",
-              "due": "Nov 10"
+              "due": "Oct 9"
             },
             {
               "title": "Summative Exam - The Case for Truth",
@@ -3758,11 +3863,39 @@ window.RECAP_DATA = {
               "due": "Oct 9"
             },
             {
-              "title": "Unit 1 Summative Quiz (Essay)",
-              "score": "70/100",
-              "percent": 70,
+              "title": "Spider Web of Beliefs Reflection",
+              "score": "90/100",
+              "percent": 90,
+              "group": "Formative Assessment",
+              "due": "Oct 23"
+            },
+            {
+              "title": "Handout: What Does It Mean to Believe in Christ?",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 30"
+            },
+            {
+              "title": "Contingency Argument: Understanding Check",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 6"
+            },
+            {
+              "title": "Summative - Sort and Defend (General vs. Special Revelation)",
+              "score": "80/100",
+              "percent": 80,
               "group": "Summative Assessment",
-              "due": "Sep 28"
+              "due": "Nov 10"
+            },
+            {
+              "title": "Explain It: The Contingency Argument",
+              "score": "85/100",
+              "percent": 85,
+              "group": "Formative Assessment",
+              "due": "Nov 13"
             },
             {
               "title": "Video Quiz: The Kalam Cosmological Argument - Part 1: Scientific",
@@ -3770,8 +3903,37 @@ window.RECAP_DATA = {
               "percent": 80,
               "group": "Formative Assessment",
               "due": "Nov 17"
+            },
+            {
+              "title": "Depth Chart Ladder: Kalam Cosmological Argument",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 20"
+            },
+            {
+              "title": "Video Quiz: The Moral Argument",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Dec 1"
+            },
+            {
+              "title": "Memory Verse 3 (Formative)",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Dec 4"
+            },
+            {
+              "title": "Unit 4 Summative Quiz (Memory Section & Essay)",
+              "score": "80/100",
+              "percent": 80,
+              "group": "Summative Assessment",
+              "due": "Dec 4"
             }
-          ]
+          ],
+          "note": "86.52% — Canvas live pull Mon Nov 30 ~8 PM CT (was 86.4). Unit 4 Summative Quiz (Memory Section & Essay) scored 80/100 (graded Sun Nov 29 5:56 PM CT). Memory Verse 3 is now 100. New upcoming: Fine-Tuning Argument: Understanding Check due Tue Dec 8; Video Quiz: The Fine-Tuning of the Universe due Fri Dec 11; Summative Exam — The Case for Theism due Fri Dec 11 4:00 PM. Earlier: 86.4% — Canvas live pull Fri Nov 20 ~5:20 PM CT (unchanged). Depth Chart Ladder: Kalam due Fri Nov 20; announcement (Nov 11) says two memory-verse assessments plus Kalam summative essay are coming. Memory Verse 3 and Unit 4 Summative Quiz showed due Dec 4 earlier."
         },
         {
           "name": "Graphic Design",
@@ -3779,44 +3941,15 @@ window.RECAP_DATA = {
           "period": "P5",
           "source": "Canvas",
           "grade": 97.3,
-          "note": "97.3% — Canvas live pull Fri Nov 20 ~5:20 PM CT (unchanged). Weekly 11/17-11/20 classwork (on paper) due Fri Nov 20.",
           "work": [
             {
-              "title": "11/17-11/20 classwork",
+              "title": "12/1-12/4",
               "status": "due",
-              "detail": "100 pts · on paper · due Fri Nov 20",
-              "due": "Nov 20"
+              "detail": "100 pts formative · on paper · due Fri Dec 4 3:59 PM — unsubmitted",
+              "due": "Dec 4"
             }
           ],
           "grades": [
-            {
-              "title": "11/3-11/6",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Nov 6"
-            },
-            {
-              "title": "10/16",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 16"
-            },
-            {
-              "title": "10/20-10/21",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 21"
-            },
-            {
-              "title": "10/27-10/30",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Oct 30"
-            },
             {
               "title": "8/18-8/21",
               "score": "100/100",
@@ -3837,6 +3970,13 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Formative Assessment",
               "due": "Sep 4"
+            },
+            {
+              "title": "9/8-9/11",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Sep 11"
             },
             {
               "title": "9/15-9/18",
@@ -3860,11 +4000,11 @@ window.RECAP_DATA = {
               "due": "Oct 2"
             },
             {
-              "title": "9/8-9/11",
-              "score": "100/100",
-              "percent": 100,
-              "group": "Formative Assessment",
-              "due": "Sep 11"
+              "title": "Quarter1_Proj1",
+              "score": "96/100",
+              "percent": 96,
+              "group": "Summative Assessment",
+              "due": "Oct 6"
             },
             {
               "title": "Quarter 1_Proj2",
@@ -3874,15 +4014,51 @@ window.RECAP_DATA = {
               "due": "Oct 9"
             },
             {
-              "title": "Quarter1_Proj1",
-              "score": "96/100",
-              "percent": 96,
-              "group": "Summative Assessment",
-              "due": "Oct 6"
+              "title": "10/16",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 16"
+            },
+            {
+              "title": "10/20-10/21",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 21"
+            },
+            {
+              "title": "10/27-10/30",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Oct 30"
+            },
+            {
+              "title": "11/3-11/6",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 6"
+            },
+            {
+              "title": "11/10-11/13",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 13"
+            },
+            {
+              "title": "11/17-11/20",
+              "score": "100/100",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Nov 20"
             }
-          ]
+          ],
+          "note": "97.3% — Canvas live pull Mon Nov 30 ~8 PM CT (unchanged). 11/17–11/20 classwork posted 100/100 this morning. Weekly 12/1–12/4 classwork (on paper) due Fri Dec 4. Earlier: 97.3% — Canvas live pull Fri Nov 20 ~5:20 PM CT (unchanged). Weekly 11/17-11/20 classwork (on paper) due Fri Nov 20."
         }
       ]
     }
   }
-};
+}
