@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Wednesday, Dec 2, 2026 · 4:52 PM CT",
+  "updated": "Wednesday, Dec 2, 2026 · 5:13 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2063,6 +2063,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Wed Dec 2 5:13 PM CT recap check (live Canvas + Ethos): no grade changes. Canvas Apologetics 86.57, Graphic Design 97.3. Ethos (live pull 3:52 PM CT Wed): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 — all unchanged vs Tue. Due soon: Sociology Concept Module 1 (Thu Dec 3); English 12 Macbeth Unit Test + Apologetics Unit 4 Summative Quiz/Memory Verse 3 + Graphic Design 12/1-12/4 (Fri Dec 4). Ethos zeros: Physics 3, Government 1, Precalculus 14, Sociology 1.",
         "Wed Dec 2 4:13 PM CT check (live Canvas): no grade changes vs 12 PM Wed. Canvas Apologetics 86.57, Graphic Design 97.3 (live). Ethos not refreshed this run (no browser available); English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
         "Wed Dec 2 12 PM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 (live) — unchanged since 8 AM Wed. Ethos not refreshed this run (no browser available): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 are carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
         "Wed Dec 2 8 AM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 (live) — unchanged since 12 AM Wed. Ethos not refreshed this run (no browser available): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 are carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
@@ -2145,7 +2146,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 94,
-          "note": "94% · Ethos as of 4:03 PM CT Tue Dec 1 (re-checked, grades unchanged) · 0 zero(s) · 26 with no grade posted (50 items)",
+          "note": "94% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 0 zero(s) · 26 with no grade posted (50 items)",
           "work": [
             {
               "title": "DWS #7: Banned Words (+1&2)",
@@ -2460,7 +2461,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos as of 4:03 PM CT Tue Dec 1 (re-checked, grades unchanged) · 3 zero(s) · 13 with no grade posted (49 items)",
+          "note": "87% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 3 zero(s) · 13 with no grade posted (49 items)",
           "work": [
             {
               "title": "Practice Lockdown Browser Quiz Monitor",
@@ -2820,7 +2821,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos as of 4:03 PM CT Tue Dec 1 (re-checked, grades unchanged) · 1 zero(s) · 15 with no grade posted (47 items)",
+          "note": "87% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 1 zero(s) · 15 with no grade posted (47 items)",
           "work": [
             {
               "title": "Civil Liberties (Due Sunday)",
@@ -3152,7 +3153,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 90,
-          "note": "90% · Ethos as of 4:03 PM CT Tue Dec 1 (re-checked, grades unchanged) · 14 zero(s) · 4 with no grade posted (41 items)",
+          "note": "90% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 14 zero(s) · 4 with no grade posted (41 items)",
           "work": [
             {
               "title": "Quiz 1.1 - 1.3",
@@ -3517,7 +3518,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 86,
-          "note": "86% · Ethos as of 4:03 PM CT Tue Dec 1 (re-checked, grades unchanged) · 1 zero(s) · 23 with no grade posted (47 items)",
+          "note": "86% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 1 zero(s) · 23 with no grade posted (47 items)",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
@@ -3570,7 +3571,7 @@ window.RECAP_DATA = {
             {
               "title": "Sociological Scavenger Hunt #6",
               "status": "due",
-              "detail": "no grade posted yet · due Feb 22",
+              "detail": "completed Dec 1 · no grade posted yet · due Feb 22",
               "due": "Feb 22"
             },
             {
@@ -4025,7 +4026,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Wed Dec 2 4:13 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 12 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 8 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 4 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 12 AM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 8 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 5 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 4 PM CT pull: 86.57% (was 86.52) — Fine-Tuning Argument: Understanding Check 100/100 graded ~2:52 PM CT. Earlier: Tue Dec 1 12 PM CT pull: unchanged."
+          "note": "Wed Dec 2 5:13 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 4:13 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 12 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 8 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 4 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 12 AM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 8 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 5 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 4 PM CT pull: 86.57% (was 86.52) — Fine-Tuning Argument: Understanding Check 100/100 graded ~2:52 PM CT. Earlier: Tue Dec 1 12 PM CT pull: unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4148,7 +4149,7 @@ window.RECAP_DATA = {
               "due": "Nov 20"
             }
           ],
-          "note": "Wed Dec 2 4:13 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 12 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 8 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 4 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 12 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 8 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 5 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 4 PM CT pull: unchanged. Earlier: Tue Dec 1 12 PM CT pull: unchanged."
+          "note": "Wed Dec 2 5:13 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 4:13 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 12 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 8 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 4 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 12 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 8 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 5 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 4 PM CT pull: unchanged. Earlier: Tue Dec 1 12 PM CT pull: unchanged."
         }
       ]
     }
