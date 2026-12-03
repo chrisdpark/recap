@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, Dec 3, 2026 · 4:49 PM CT",
+  "updated": "Thursday, Dec 3, 2026 · 5:16 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2082,6 +2082,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Thu Dec 3 live check: Canvas grades unchanged (Apologetics 86.57, Graphic Design 97.3). Due tomorrow Fri Dec 4: Graphic Design 12/1-12/4 (3:59 PM, not yet submitted). Next: Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11). Ethos as of 3:58 PM CT today (fresh pull): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 78 (was 86). Sociology: two items newly posted as 0 (Minimum Wage Budget Assignment, due Nov 29, and Synchro Session Attendance: Units 4-6, due Aug 20); Sociological Scavenger Hunt #6 posted 100; and Concept Module 1: Demography & Population Statistics was due today (Dec 3) with no grade posted yet. English 12: Macbeth Unit Test due Fri Dec 4. Next up: DWS #8 (Dec 7), Physics Final Test Review Problems (Dec 9), Sociology DQ6 (Dec 9). No Ethos messages or announcements.",
         "Thu Dec 3 4:08 PM CT check (live Canvas): no grade changes vs 12:10 PM. Current: Apologetics 86.57, Graphic Design 97.3. Upcoming/pending: Graphic Design 12/1-12/4 (Fri Dec 4 3:59 PM), Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11). Ethos not re-pulled (no browser); last live Ethos pull 3:52 PM CT Wed Dec 2 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86).",
         "Thu Dec 3 12:10 PM CT check (live Canvas): no grade changes vs 8:04 AM. Current: Apologetics 86.57, Graphic Design 97.3. Upcoming/pending: Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11), Graphic Design 12/1-12/4 (Fri Dec 4 3:59 PM). Ethos not re-pulled (no browser); last live Ethos pull 3:52 PM CT Wed Dec 2.",
         "Thu Dec 3 8:04 AM CT check (live Canvas): no grade changes vs 4:05 AM. Current: Apologetics 86.57, Graphic Design 97.3. Upcoming/pending: Summative Exam - The Case for Theism, Video Quiz: The Fine-Tuning of the Universe, 12/1-12/4. Ethos not re-pulled (no browser); last live Ethos pull 3:52 PM CT Wed Dec 2 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86).",
@@ -2171,14 +2172,8 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 94,
-          "note": "94% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 0 zero(s) · 26 with no grade posted (50 items)",
+          "note": "94% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; unchanged vs Wed) · 0 zero(s) · 29 with no grade posted (50 items)",
           "work": [
-            {
-              "title": "DWS #7: Banned Words (+1&2)",
-              "status": "due",
-              "detail": "no grade posted yet · due Nov 30",
-              "due": "Nov 30"
-            },
             {
               "title": "Macbeth Unit Test",
               "status": "due",
@@ -2204,10 +2199,22 @@ window.RECAP_DATA = {
               "due": "Dec 17"
             },
             {
-              "title": "\"Why I Write\" by George Orwell",
+              "title": "Membean 9/21",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Aug 30",
-              "due": "Aug 30"
+              "detail": "no grade posted in Ethos · due Sep 21",
+              "due": "Sep 21"
+            },
+            {
+              "title": "StudySync Act 5, scene 5 Paragraph Response",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 9",
+              "due": "Nov 9"
+            },
+            {
+              "title": "Membean due 11/15!",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 16",
+              "due": "Nov 16"
             },
             {
               "title": "Membean 8/30",
@@ -2216,19 +2223,25 @@ window.RECAP_DATA = {
               "due": "Aug 30"
             },
             {
+              "title": "\"Why I Write\" by George Orwell",
+              "status": "overdue",
+              "detail": "completed Aug 30 · no grade posted in Ethos · due Aug 30",
+              "due": "Aug 30"
+            },
+            {
+              "title": "Rhetorical Appeals Presentation and Assignment",
+              "status": "overdue",
+              "detail": "completed Sep 6 · no grade posted in Ethos · due Sep 6",
+              "due": "Sep 6"
+            },
+            {
               "title": "CHOOSE A TOPIC FOR YOUR PERSUASIVE PAPER",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 6",
+              "detail": "completed Sep 6 · no grade posted in Ethos · due Sep 6",
               "due": "Sep 6"
             },
             {
               "title": "Membean 9/7",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 6",
-              "due": "Sep 6"
-            },
-            {
-              "title": "Rhetorical Appeals Presentation and Assignment",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Sep 6",
               "due": "Sep 6"
@@ -2254,17 +2267,17 @@ window.RECAP_DATA = {
             {
               "title": "Persuasive Paper",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Sep 30",
+              "detail": "completed Sep 30 · no grade posted in Ethos · due Sep 30",
               "due": "Sep 30"
             },
             {
-              "title": "Intro to the English Renaissance on StudySync",
+              "title": "Membean Practice 10/19",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Oct 18",
               "due": "Oct 18"
             },
             {
-              "title": "Membean Practice 10/19",
+              "title": "Intro to the English Renaissance on StudySync",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Oct 18",
               "due": "Oct 18"
@@ -2284,7 +2297,7 @@ window.RECAP_DATA = {
             {
               "title": "Macbeth Act 5 Discussion Questions",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 8",
+              "detail": "completed Nov 8 · no grade posted in Ethos · due Nov 8",
               "due": "Nov 8"
             },
             {
@@ -2328,6 +2341,12 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 23",
               "due": "Nov 23"
+            },
+            {
+              "title": "DWS #7: Banned Words (+1&2)",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 30",
+              "due": "Nov 30"
             }
           ],
           "grades": [
@@ -2486,7 +2505,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 3 zero(s) · 13 with no grade posted (49 items)",
+          "note": "87% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; unchanged vs Wed) · 3 zero(s) · 13 with no grade posted (49 items)",
           "work": [
             {
               "title": "Practice Lockdown Browser Quiz Monitor",
@@ -2846,13 +2865,19 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 1 zero(s) · 15 with no grade posted (47 items)",
+          "note": "87% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; unchanged vs Wed) · 1 zero(s) · 16 with no grade posted (48 items)",
           "work": [
             {
               "title": "Civil Liberties (Due Sunday)",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 2",
-              "due": "Nov 2"
+              "detail": "posted 0 in Ethos · due Oct 30",
+              "due": "Oct 30"
+            },
+            {
+              "title": "Synch Session #10 Make up",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 7",
+              "due": "Dec 7"
             },
             {
               "title": "Synch #1 Make Up",
@@ -2863,7 +2888,7 @@ window.RECAP_DATA = {
             {
               "title": "Synch Session #2 8/24 Make up",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Aug 30",
+              "detail": "completed Aug 30 · no grade posted in Ethos · due Aug 30",
               "due": "Aug 30"
             },
             {
@@ -2887,7 +2912,7 @@ window.RECAP_DATA = {
             {
               "title": "Synch Session #6 Make up",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Oct 19",
+              "detail": "completed Oct 19 · no grade posted in Ethos · due Oct 19",
               "due": "Oct 19"
             },
             {
@@ -2899,11 +2924,17 @@ window.RECAP_DATA = {
             {
               "title": "Civil Liberties and Rights Assessment",
               "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 10",
+              "due": "Nov 10"
+            },
+            {
+              "title": "Final Exam",
+              "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 12",
               "due": "Nov 12"
             },
             {
-              "title": "Final Exam",
+              "title": "Fall Midterm Accommodations Part 1",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 16",
               "due": "Nov 16"
@@ -2915,34 +2946,28 @@ window.RECAP_DATA = {
               "due": "Nov 16"
             },
             {
-              "title": "Fall Midterm Accommodations Part 1",
+              "title": "Fall Midterm Accommodation Part 2",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 18",
               "due": "Nov 18"
             },
             {
-              "title": "Fall Midterm Accommodation Part 2",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 19",
-              "due": "Nov 19"
-            },
-            {
               "title": "Final Exam Part 1",
               "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 23",
-              "due": "Nov 23"
+              "detail": "no grade posted in Ethos · due Nov 20",
+              "due": "Nov 20"
+            },
+            {
+              "title": "Final Exam Part 2",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Nov 24",
+              "due": "Nov 24"
             },
             {
               "title": "Make up Synch Session #9",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 24",
               "due": "Nov 24"
-            },
-            {
-              "title": "Final Exam Part 2",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 25",
-              "due": "Nov 25"
             }
           ],
           "grades": [
@@ -2986,14 +3011,14 @@ window.RECAP_DATA = {
               "score": "80",
               "percent": 80,
               "group": "Ethos",
-              "due": "Sep 09, 2026"
+              "due": "Sep 08, 2026"
             },
             {
               "title": "Checkpoint Quiz",
               "score": "87",
               "percent": 87,
               "group": "Ethos",
-              "due": "Sep 11, 2026"
+              "due": "Sep 10, 2026"
             },
             {
               "title": "Constitutional Scavenger Hunt",
@@ -3049,14 +3074,14 @@ window.RECAP_DATA = {
               "score": "86",
               "percent": 86,
               "group": "Ethos",
-              "due": "Sep 28, 2026"
+              "due": "Sep 25, 2026"
             },
             {
               "title": "President and Bureaucracy Test",
               "score": "88",
               "percent": 88,
               "group": "Ethos",
-              "due": "Oct 12, 2026"
+              "due": "Oct 09, 2026"
             },
             {
               "title": "7 Roles of the President",
@@ -3091,7 +3116,14 @@ window.RECAP_DATA = {
               "score": "95",
               "percent": 95,
               "group": "Ethos",
-              "due": "Oct 27, 2026"
+              "due": "Oct 26, 2026"
+            },
+            {
+              "title": "Civil Liberties (Due Sunday)",
+              "score": "0",
+              "percent": 0,
+              "group": "Ethos",
+              "due": "Oct 30, 2026"
             },
             {
               "title": "Judicial Activism v. Restraint",
@@ -3113,13 +3145,6 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Ethos",
               "due": "Nov 01, 2026"
-            },
-            {
-              "title": "Civil Liberties (Due Sunday)",
-              "score": "0",
-              "percent": 0,
-              "group": "Ethos",
-              "due": "Nov 02, 2026"
             },
             {
               "title": "Due Process Court Case",
@@ -3168,7 +3193,7 @@ window.RECAP_DATA = {
               "score": "87",
               "percent": 87,
               "group": "Ethos",
-              "due": "Dec 01, 2026"
+              "due": "Nov 27, 2026"
             }
           ]
         },
@@ -3178,48 +3203,48 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 90,
-          "note": "90% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 14 zero(s) · 4 with no grade posted (41 items)",
+          "note": "90% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; unchanged vs Wed) · 14 zero(s) · 6 with no grade posted (41 items)",
           "work": [
             {
               "title": "Quiz 1.1 - 1.3",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Aug 21",
+              "detail": "posted 0 in Ethos · due Aug 21 · completed Aug 31",
               "due": "Aug 21"
             },
             {
               "title": "QUIZ 1.4 - 1.7",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 1",
+              "detail": "posted 0 in Ethos · due Sep 1 · completed Aug 31",
               "due": "Sep 1"
             },
             {
               "title": "Test Unit 1",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 3",
+              "detail": "posted 0 in Ethos · due Sep 3 · completed Sep 3",
               "due": "Sep 3"
             },
             {
               "title": "Quiz 2.1-2.2",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 10",
+              "detail": "posted 0 in Ethos · due Sep 10 · completed Sep 10",
               "due": "Sep 10"
             },
             {
               "title": "QUIZ 2.3 - 2.7",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 25",
+              "detail": "posted 0 in Ethos · due Sep 25 · completed Sep 17",
               "due": "Sep 25"
             },
             {
               "title": "Test Unit 2",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 2",
+              "detail": "posted 0 in Ethos · due Oct 2 · completed Sep 24",
               "due": "Oct 2"
             },
             {
               "title": "Fall Midterm Exam",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 9",
+              "detail": "posted 0 in Ethos · due Oct 9 · completed Oct 8",
               "due": "Oct 9"
             },
             {
@@ -3231,37 +3256,37 @@ window.RECAP_DATA = {
             {
               "title": "QUIZ 3.4 - 3.6",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 29",
+              "detail": "posted 0 in Ethos · due Oct 29 · completed Oct 22",
               "due": "Oct 29"
             },
             {
               "title": "Test Unit 3",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 4",
+              "detail": "posted 0 in Ethos · due Nov 4 · completed Oct 30",
               "due": "Nov 4"
             },
             {
               "title": "Unit Circle Quiz",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 13",
+              "detail": "posted 0 in Ethos · due Nov 13 · completed Nov 5",
               "due": "Nov 13"
             },
             {
               "title": "Quiz 4.1-4.4",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 20",
+              "detail": "posted 0 in Ethos · due Nov 20 · completed Nov 5",
               "due": "Nov 20"
             },
             {
               "title": "QUIZ 4.5 - 4.8",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Dec 1",
+              "detail": "posted 0 in Ethos · due Dec 1 · completed Nov 12",
               "due": "Dec 1"
             },
             {
               "title": "Test Unit 4",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Dec 7",
+              "detail": "posted 0 in Ethos · due Dec 7 · completed Nov 19",
               "due": "Dec 7"
             },
             {
@@ -3281,6 +3306,18 @@ window.RECAP_DATA = {
               "status": "due",
               "detail": "no grade posted yet · due Dec 18",
               "due": "Dec 18"
+            },
+            {
+              "title": "Dropbox Fall Final Exam",
+              "status": "due",
+              "detail": "no grade posted yet · no due date",
+              "due": "no date"
+            },
+            {
+              "title": "Sync Session Attendance",
+              "status": "due",
+              "detail": "no grade posted yet · no due date",
+              "due": "no date"
             },
             {
               "title": "Quiz 3.1-3.3",
@@ -3542,14 +3579,26 @@ window.RECAP_DATA = {
           "teacher": "Lane",
           "period": "Ethos",
           "source": "Ethos",
-          "grade": 86,
-          "note": "86% · Ethos as of 3:52 PM CT Wed Dec 2 (live pull, grades unchanged vs Tue) · 1 zero(s) · 23 with no grade posted (47 items)",
+          "grade": 78,
+          "note": "78% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; was 86% Wed) · 3 zero(s) · 20 with no grade posted (47 items)",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
               "status": "zero",
               "detail": "posted 0 in Ethos · due Aug 18",
               "due": "Aug 18"
+            },
+            {
+              "title": "Synchro Session Attendance: Units 4-6",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Aug 20",
+              "due": "Aug 20"
+            },
+            {
+              "title": "Minimum Wage Budget Assignment",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Nov 29",
+              "due": "Nov 29"
             },
             {
               "title": "Concept Module 1: Demography & Population Statistics",
@@ -3592,18 +3641,6 @@ window.RECAP_DATA = {
               "status": "due",
               "detail": "no grade posted yet · due Feb 22",
               "due": "Feb 22"
-            },
-            {
-              "title": "Sociological Scavenger Hunt #6",
-              "status": "due",
-              "detail": "completed Dec 1 · no grade posted yet · due Feb 22",
-              "due": "Feb 22"
-            },
-            {
-              "title": "Synchro Session Attendance: Units 4-6",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Aug 20",
-              "due": "Aug 20"
             },
             {
               "title": "Unit 3 Sociology Quiz (Requires Respondus LockDown Browser)",
@@ -3682,12 +3719,6 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 18",
               "due": "Nov 18"
-            },
-            {
-              "title": "Minimum Wage Budget Assignment",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 29",
-              "due": "Nov 29"
             }
           ],
           "grades": [
@@ -3697,6 +3728,13 @@ window.RECAP_DATA = {
               "percent": 0,
               "group": "Ethos",
               "due": "Aug 18, 2026"
+            },
+            {
+              "title": "Synchro Session Attendance: Units 4-6",
+              "score": "0",
+              "percent": 0,
+              "group": "Ethos",
+              "due": "Aug 20, 2026"
             },
             {
               "title": "Sociology Unit 1&2 Test (Requires Respondus LockDown Browser)",
@@ -3858,6 +3896,20 @@ window.RECAP_DATA = {
               "percent": 100,
               "group": "Ethos",
               "due": "Nov 25, 2026"
+            },
+            {
+              "title": "Minimum Wage Budget Assignment",
+              "score": "0",
+              "percent": 0,
+              "group": "Ethos",
+              "due": "Nov 29, 2026"
+            },
+            {
+              "title": "Sociological Scavenger Hunt #6",
+              "score": "100",
+              "percent": 100,
+              "group": "Ethos",
+              "due": "Feb 22, 2027"
             }
           ]
         },
@@ -4051,7 +4103,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 3 4:08 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 4:05 AM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 12:08 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 8:05 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 5:13 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 4:13 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 12 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 8 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 4 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 12 AM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 8 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 5 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 4 PM CT pull: 86.57% (was 86.52) — Fine-Tuning Argument: Understanding Check 100/100 graded ~2:52 PM CT. Earlier: Tue Dec 1 12 PM CT pull: unchanged."
+          "note": "Thu Dec 3 5:16 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 4:05 AM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 12:08 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 8:05 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 5:13 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 4:13 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 12 PM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 8 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 4 AM CT pull: 86.57% unchanged. Earlier: Wed Dec 2 12 AM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 8 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 5 PM CT pull: 86.57% unchanged. Earlier: Tue Dec 1 4 PM CT pull: 86.57% (was 86.52) — Fine-Tuning Argument: Understanding Check 100/100 graded ~2:52 PM CT. Earlier: Tue Dec 1 12 PM CT pull: unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4174,7 +4226,7 @@ window.RECAP_DATA = {
               "due": "Nov 20"
             }
           ],
-          "note": "Thu Dec 3 4:08 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 4:05 AM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 12:08 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 8:05 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 5:13 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 4:13 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 12 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 8 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 4 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 12 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 8 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 5 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 4 PM CT pull: unchanged. Earlier: Tue Dec 1 12 PM CT pull: unchanged."
+          "note": "Thu Dec 3 5:16 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 4:05 AM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 12:08 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 8:05 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 5:13 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 4:13 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 12 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 8 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 4 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 2 12 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 8 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 5 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 1 4 PM CT pull: unchanged. Earlier: Tue Dec 1 12 PM CT pull: unchanged."
         }
       ]
     }
