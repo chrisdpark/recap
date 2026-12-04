@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, Dec 3, 2026 \u00b7 8:12 PM CT",
+  "updated": "Friday, Dec 4, 2026 \u00b7 12:12 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Fri Dec 4 12:12 AM CT check (live Canvas): Bible 86.65 \u2192 86.57 (Scene Card 1: Beginning graded 8/10; Scene Card 2: Judges shows 5/10 on record but was resubmitted late Thu Dec 3 10:09 PM CT and is pending re-review). Unchanged: Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.24, Biology 75.5, English I 82.39. Due today (Fri Dec 4): Bible Scene Card 3: Samuel and Scene Card 4: Kings (3:35 PM), German Erntedankfest (10 PM), Geography Current Event Post (Dec. 2nd) and Migration Activity (11:59 PM). Still past due and unsubmitted: English Romeo and Juliet Test and Membean Program 5; Geography Frisco Analysis Questions; Algebra Direct Variation Homework; Biology Lab 07. Pending review: Bible Scene Card 2; Algebra Delta Classwork 12/3-12/4. (Grades computed from category weights; Canvas did not return a total.)",
         "Thu Dec 3 8:12 PM CT check (live Canvas): Bible 86.27 \u2192 86.65 (Scene Card 2: Judges turned in late 5:11 PM CT, pending review, no longer a missing zero); Biology 77.85 \u2192 75.5 (Summative Two: Crime Scene Genetics / Forensics Project graded 50/100; Pedigree Practice 100/100 and Pedigree Escape Room 100/100 graded). Unchanged: Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.24, English I 82.39. Due tomorrow (Fri Dec 4): Bible Scene Card 3: Samuel and Scene Card 4: Kings (3:35 PM), German Erntedankfest (10 PM), Geography Current Event Post (Dec 2nd) and Migration Activity (11:59 PM). Still past due and unsubmitted: English Romeo and Juliet Note Packet and Test, Membean Program 5; Geography Frisco Analysis Questions; Algebra Direct Variation Homework; Biology Lab 07. Pending review: Bible Scene Card 1 and 2, Waiting Exit Ticket; Algebra Delta Classwork 12/3-12/4. (Grades computed from category weights; Canvas did not return a total.)",
         "Thu Dec 3 4:49 PM CT check (live Canvas): no grade changes vs 4:08 PM. Current: Bible 86.27, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.24, Biology 77.85, English I 82.39. Due tomorrow (Fri Dec 4): Bible Scene Card 3: Samuel and Scene Card 4: Kings (3:35 PM), German Erntedankfest (10 PM), Geography Current Event Post (Dec 2nd) and Migration Activity (11:59 PM). Still past due and unsubmitted: English Romeo and Juliet Note Packet and Test, Membean Program 5; Geography Frisco Analysis Questions; Algebra Direct Variation Homework; Biology Pedigree Escape Room. Pending review: Bible Scene Card 1 and Waiting Exit Ticket, Algebra Delta Classwork 12/3-12/4. Announcement: Algebra (Coach Seegers) - class 12/3 and 12/4 is on your own (DeltaMath + parallel-lines videos). Inbox: nothing new.",
         "Thu Dec 3 4:08 PM CT check (live Canvas): no grade changes vs 12:10 PM. Current: Bible 86.27, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.24, Biology 77.85, English I 82.39. New in Geography: TURN IN - Migration Activity (due Fri Dec 4 11:59 PM). Still past due and unsubmitted: English Romeo and Juliet Note Packet - FA and Romeo and Juliet Test - SA (due 8:30 AM today), Membean Program 5 - FA, Geography Frisco Analysis Questions. Next up: Bible Scene Card 3: Samuel and Scene Card 4: Kings (Fri Dec 4 3:35 PM), Graphic Design 12/1-12/4 (Sky, Fri Dec 4 3:59 PM), German Erntedankfest (Fri Dec 4 10 PM), Geography Current Event Post and Migration Activity (Fri Dec 4 11:59 PM).",
@@ -97,7 +98,7 @@ window.RECAP_DATA = {
           "teacher": "Arredondo",
           "period": "P2",
           "source": "canvas",
-          "grade": 86.65,
+          "grade": 86.57,
           "work": [
             {
               "title": "Jerusalem Falls",
@@ -142,22 +143,10 @@ window.RECAP_DATA = {
               "due": "Nov 30"
             },
             {
-              "title": "Scene Card 1: Beginning",
-              "status": "due",
-              "detail": "10 pts formative \u00b7 online text entry or online upload \u00b7 turned in LATE Thu Dec 3 10:17 AM CT \u2014 pending review \u00b7 due Wed Dec 2 3:35 PM",
-              "due": "Dec 2"
-            },
-            {
               "title": "Scene Card 2: Judges",
               "status": "due",
-              "detail": "10 pts formative \u00b7 online text entry or online upload \u00b7 turned in LATE Thu Dec 3 5:11 PM CT \u2014 pending review \u00b7 due Wed Dec 2 3:35 PM",
+              "detail": "10 pts formative \u00b7 online text entry or online upload \u00b7 turned in LATE Thu Dec 3 10:09 PM CT \u2014 pending review \u00b7 due Wed Dec 2 3:35 PM",
               "due": "Dec 2"
-            },
-            {
-              "title": "Waiting: Exit Ticket",
-              "status": "due",
-              "detail": "4 pts formative \u00b7 online quiz \u00b7 turned in Thu Dec 3 10:51 AM CT \u2014 pending review \u00b7 due Thu Dec 3 10:55 AM",
-              "due": "Dec 3"
             },
             {
               "title": "Scene Card 3: Samuel",
@@ -518,9 +507,30 @@ window.RECAP_DATA = {
               "percent": 0,
               "group": "Formative Assessment",
               "due": "Nov 30"
+            },
+            {
+              "title": "Scene Card 1: Beginning",
+              "score": "8/10",
+              "percent": 80,
+              "group": "Formative Assessment",
+              "due": "Dec 2"
+            },
+            {
+              "title": "Scene Card 2: Judges",
+              "score": "5/10",
+              "percent": 50,
+              "group": "Formative Assessment",
+              "due": "Dec 2"
+            },
+            {
+              "title": "Waiting: Exit Ticket",
+              "score": "4/4",
+              "percent": 100,
+              "group": "Formative Assessment",
+              "due": "Dec 3"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 86.27% \u2192 86.65% (computed) \u2014 Scene Card 2: Judges (previously missing 0/10) was turned in late at 5:11 PM CT and is now pending review, so it no longer counts as a zero. Earlier: Thu Dec 3 4:49 PM CT pull: 86.27% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 86.27% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 86.27% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 86.27% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 86.65% \u2192 86.57% (computed). Scene Card 1: Beginning graded 8/10 (previously pending review); Scene Card 2: Judges now shows 5/10 on record but was resubmitted late Thu Dec 3 10:09 PM CT and is pending re-review. Earlier: Thu Dec 3 8:12 PM CT pull: 86.27% \u2192 86.65% (computed) \u2014 Scene Card 2: Judges (previously missing 0/10) was turned in late at 5:11 PM CT and is now pending review, so it no longer counts as a zero. Earlier: Thu Dec 3 4:49 PM CT pull: 86.27% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 86.27% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 86.27% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -755,7 +765,7 @@ window.RECAP_DATA = {
               "due": "Nov 6"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 96.88% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 96.88% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 96.88% unchanged."
         },
         {
           "name": "Algebra I",
@@ -764,6 +774,12 @@ window.RECAP_DATA = {
           "source": "canvas",
           "grade": 25.37,
           "work": [
+            {
+              "title": "Delta Classwork 12/3 and 12/4",
+              "status": "due",
+              "detail": "50 pts formative \u00b7 external tool \u00b7 turned in Thu Dec 3 11:21 AM CT \u2014 pending review",
+              "due": ""
+            },
             {
               "title": "2.2 Delta Math HW",
               "status": "zero",
@@ -817,12 +833,6 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "20 pts \u00b7 external tool \u00b7 not submitted",
               "due": "Dec 2"
-            },
-            {
-              "title": "Delta Classwork 12/3 and 12/4",
-              "status": "due",
-              "detail": "50 pts formative \u00b7 external tool \u00b7 turned in Thu Dec 3 11:21 AM CT \u2014 pending review",
-              "due": "Dec 3"
             }
           ],
           "grades": [
@@ -939,7 +949,7 @@ window.RECAP_DATA = {
               "due": "Nov 19"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 25.37% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 25.37% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 25.37% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 25.37% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 25.37% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 25.37% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 25.37% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 25.37% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 25.37% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 25.37% unchanged."
         },
         {
           "name": "German I",
@@ -1193,14 +1203,14 @@ window.RECAP_DATA = {
             {
               "title": "Family Member Vocabulary",
               "score": "19.6/20",
-              "percent": 98,
+              "percent": 98.0,
               "group": "Formative Assessment",
               "due": "Oct 27"
             },
             {
               "title": "Workbook 13-16",
               "score": "19.6/20",
-              "percent": 98,
+              "percent": 98.0,
               "group": "Formative Assessment",
               "due": "Nov 3"
             },
@@ -1240,7 +1250,7 @@ window.RECAP_DATA = {
               "due": "Nov 17"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 87.47% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 87.47% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 87.47% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 87.47% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 87.47% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 87.47% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 87.47% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 87.47% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 87.47% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 87.47% unchanged."
         },
         {
           "name": "World Geography",
@@ -1250,33 +1260,33 @@ window.RECAP_DATA = {
           "grade": 87.24,
           "work": [
             {
+              "title": "TURN IN - Our World in Data - Population Growth Activity",
+              "status": "due",
+              "detail": "100 pts formative \u00b7 online url or online upload \u00b7 turned in Tue Nov 10 2:24 PM CT \u2014 pending review",
+              "due": ""
+            },
+            {
               "title": "Oct. 21st Current Event Post",
               "status": "zero",
               "detail": "0/100",
               "due": "Oct 23"
             },
             {
-              "title": "TURN IN - Our World in Data - Population Growth Activity",
-              "status": "due",
-              "detail": "100 pts formative \u00b7 online url or online upload \u00b7 turned in Tue Nov 10 2:24 PM CT \u2014 pending review",
-              "due": "Nov 10"
-            },
-            {
               "title": "Current Event Post Nov. 11th",
               "status": "due",
-              "detail": "100 pts formative \u00b7 online text entry \u00b7 turned in Fri Nov 13 9:56 AM CT \u2014 pending review \u00b7 due Fri Nov 13 11:59 PM",
+              "detail": "100 pts formative \u00b7 online text entry \u00b7 turned in Fri Nov 13 9:56 AM CT \u2014 pending review",
               "due": "Nov 13"
             },
             {
               "title": "TURN IN - Don't Panic Video Questions",
               "status": "due",
-              "detail": "100 pts formative \u00b7 online url or online upload \u00b7 turned in Thu Nov 12 1:22 PM CT \u2014 pending review \u00b7 due Fri Nov 13 11:59 PM",
+              "detail": "100 pts formative \u00b7 online url or online upload \u00b7 turned in Thu Nov 12 1:22 PM CT \u2014 pending review",
               "due": "Nov 13"
             },
             {
               "title": "TURN IN - Developing vs Developed STATS Presentation",
               "status": "due",
-              "detail": "100 pts formative \u00b7 online url or online upload \u00b7 turned in Wed Nov 18 11:59 PM CT \u2014 pending review \u00b7 due Wed Nov 18 11:59 PM",
+              "detail": "100 pts formative \u00b7 online url or online upload \u00b7 turned in Wed Nov 18 11:59 PM CT \u2014 pending review",
               "due": "Nov 18"
             },
             {
@@ -1454,7 +1464,7 @@ window.RECAP_DATA = {
               "due": "Nov 20"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 87.24% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 87.24% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 87.24% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 87.24% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 87.24% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 87.24% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 87.24% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 87.24% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 87.24% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 87.24% unchanged."
         },
         {
           "name": "Biology",
@@ -1782,7 +1792,7 @@ window.RECAP_DATA = {
               "due": "Dec 2"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 77.85% \u2192 75.5% (computed) \u2014 Summative Two: Crime Scene Genetics / Forensics Project graded 50/100; Pedigree Practice (FA) 100/100 and Pedigree Escape Room (FA) 100/100 also graded. Earlier: Thu Dec 3 4:49 PM CT pull: 77.85% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 77.85% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 77.85% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 77.85% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 75.5% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 77.85% \u2192 75.5% (computed) \u2014 Summative Two: Crime Scene Genetics / Forensics Project graded 50/100; Pedigree Practice (FA) 100/100 and Pedigree Escape Room (FA) 100/100 also graded. Earlier: Thu Dec 3 4:49 PM CT pull: 77.85% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 77.85% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 77.85% unchanged."
         },
         {
           "name": "English I",
@@ -1812,7 +1822,7 @@ window.RECAP_DATA = {
             {
               "title": "APA Research Paper - SA",
               "status": "due",
-              "detail": "100 pts summative \u00b7 external tool \u00b7 turned in Wed Nov 18 8:42 AM CT \u2014 pending review \u00b7 due Wed Nov 18 4:30 PM",
+              "detail": "100 pts summative \u00b7 external tool \u00b7 turned in Wed Nov 18 8:42 AM CT \u2014 pending review",
               "due": "Nov 18"
             },
             {
@@ -1920,7 +1930,7 @@ window.RECAP_DATA = {
             {
               "title": "TKAM Ch. 13-18 due",
               "score": "55/100",
-              "percent": 55,
+              "percent": 55.0,
               "group": "Formative Assessment",
               "due": "Sep 16"
             },
@@ -2072,13 +2082,14 @@ window.RECAP_DATA = {
               "due": "Dec 2"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 82.39% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 82.39% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 82.39% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 82.35% \u2192 82.39% \u2014 Romeo and Juliet Acts 4&5 Reading Check graded 90/100. Earlier: Thu Dec 3 8:04 AM CT pull: 82.35% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 82.39% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 82.39% unchanged. Earlier: Thu Dec 3 4:49 PM CT pull: 82.39% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 82.39% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 82.35% \u2192 82.39% \u2014 Romeo and Juliet Acts 4&5 Reading Check graded 90/100."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Fri Dec 4 12:12 AM CT check (live Canvas): no grade changes vs 8:12 PM (Apologetics 86.57, Graphic Design 97.3). Due today Fri Dec 4: Graphic Design 12/1-12/4 (3:59 PM, not yet submitted). Next: Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11). Ethos not refreshed this run; English 12, Physics, Government, Precalculus and Sociology show the last good Ethos pull (Thu Dec 3 3:58 PM CT).",
         "Thu Dec 3 8:12 PM CT check (live Canvas): no grade changes vs 5:16 PM (Apologetics 86.57, Graphic Design 97.3). Due tomorrow Fri Dec 4: Graphic Design 12/1-12/4 (3:59 PM, not yet submitted). Next: Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11). Ethos not re-pulled (no browser); last live Ethos pull 3:58 PM CT today kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 78).",
         "Thu Dec 3 live check: Canvas grades unchanged (Apologetics 86.57, Graphic Design 97.3). Due tomorrow Fri Dec 4: Graphic Design 12/1-12/4 (3:59 PM, not yet submitted). Next: Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11). Ethos as of 3:58 PM CT today (fresh pull): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 78 (was 86). Sociology: two items newly posted as 0 (Minimum Wage Budget Assignment, due Nov 29, and Synchro Session Attendance: Units 4-6, due Aug 20); Sociological Scavenger Hunt #6 posted 100; and Concept Module 1: Demography & Population Statistics was due today (Dec 3) with no grade posted yet. English 12: Macbeth Unit Test due Fri Dec 4. Next up: DWS #8 (Dec 7), Physics Final Test Review Problems (Dec 9), Sociology DQ6 (Dec 9). No Ethos messages or announcements.",
         "Thu Dec 3 4:08 PM CT check (live Canvas): no grade changes vs 12:10 PM. Current: Apologetics 86.57, Graphic Design 97.3. Upcoming/pending: Graphic Design 12/1-12/4 (Fri Dec 4 3:59 PM), Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11). Ethos not re-pulled (no browser); last live Ethos pull 3:52 PM CT Wed Dec 2 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86).",
@@ -4101,7 +4112,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 5:16 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 86.57% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 5:16 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 86.57% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4224,7 +4235,7 @@ window.RECAP_DATA = {
               "due": "Nov 20"
             }
           ],
-          "note": "Thu Dec 3 8:12 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 5:16 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 8:04 AM CT pull: 97.3% unchanged."
+          "note": "Fri Dec 4 12:12 AM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 5:16 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 12:10 PM CT pull: 97.3% unchanged."
         }
       ]
     }
