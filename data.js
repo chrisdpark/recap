@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Friday, Dec 4, 2026 · 4:48 PM CT",
+  "updated": "Friday, Dec 4, 2026 · 5:18 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2099,6 +2099,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Fri Dec 4 5:15 PM CT recap (live Canvas + fresh Ethos 3:51 PM CT today): Canvas unchanged (Apologetics 86.62, Graphic Design 97.3); Graphic Design 12/1-12/4 was due 3:59 PM today (last seen unsubmitted at 4:09 PM). Apologetics due tonight 11:59 PM: Unit 4 Summative Quiz and Memory Verse 3. Ethos grades unchanged: English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 78. Sociology: Concept Module 1 posted 100 and Concept Module 2 posted 88 (no longer pending). English 12 Macbeth Unit Test due today; next DWS #8 (Dec 7), Physics Final Test Review Problems (Dec 9), Sociology DQ6 (Dec 9). No new Canvas announcements or messages; no Ethos messages.",
         "Fri Dec 4 4:09 PM CT check (live Canvas): no Canvas grade changes vs 12:07 PM. Current: Apologetics 86.62, Graphic Design 97.3. Graphic Design 12/1-12/4 (on paper) due today 3:59 PM, still shows unsubmitted. Upcoming: Summative Exam - The Case for Theism (Fri Dec 11). Ethos data unchanged from last good pull (Thu Dec 3 3:58 PM CT; no browser this run).",
         "Fri Dec 4 12:07 PM CT check (live Canvas): grade changes vs 8:11 AM: Apologetics 86.57→86.62. Current: Apologetics 86.62, Graphic Design 97.3. Upcoming/pending: Summative Exam - The Case for Theism, 12/1-12/4. Ethos not re-pulled (no browser); last live Ethos pull 3:58 PM CT Thu Dec 3 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 78).",
         "Fri Dec 4 8:11 AM CT check (live Canvas): no grade changes vs 4:11 AM CT (Apologetics 86.57, Graphic Design 97.3). Due today Fri Dec 4: Graphic Design 12/1-12/4 (3:59 PM, not yet submitted). Next: Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11). Ethos not refreshed this run; English 12, Physics, Government, Precalculus and Sociology show the last good Ethos pull (Thu Dec 3 3:58 PM CT).",
@@ -2109,84 +2110,7 @@ window.RECAP_DATA = {
         "Thu Dec 3 4:08 PM CT check (live Canvas): no grade changes vs 12:10 PM. Current: Apologetics 86.57, Graphic Design 97.3. Upcoming/pending: Graphic Design 12/1-12/4 (Fri Dec 4 3:59 PM), Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11). Ethos not re-pulled (no browser); last live Ethos pull 3:52 PM CT Wed Dec 2 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86).",
         "Thu Dec 3 12:10 PM CT check (live Canvas): no grade changes vs 8:04 AM. Current: Apologetics 86.57, Graphic Design 97.3. Upcoming/pending: Summative Exam - The Case for Theism and Video Quiz: The Fine-Tuning of the Universe (both Fri Dec 11), Graphic Design 12/1-12/4 (Fri Dec 4 3:59 PM). Ethos not re-pulled (no browser); last live Ethos pull 3:52 PM CT Wed Dec 2.",
         "Thu Dec 3 8:04 AM CT check (live Canvas): no grade changes vs 4:05 AM. Current: Apologetics 86.57, Graphic Design 97.3. Upcoming/pending: Summative Exam - The Case for Theism, Video Quiz: The Fine-Tuning of the Universe, 12/1-12/4. Ethos not re-pulled (no browser); last live Ethos pull 3:52 PM CT Wed Dec 2 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86).",
-        "Thu Dec 3 4:05 AM CT check (live Canvas): no grade changes vs 12:08 AM. Current: Apologetics 86.57, Graphic Design 97.3. Ethos not re-pulled (no browser this run); last live Ethos pull 3:52 PM CT Wed Dec 2 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86).",
-        "Thu Dec 3 12:08 AM CT check (live Canvas): no grade changes vs 8:05 PM Wed. Current: Apologetics 86.57, Graphic Design 97.3. Upcoming/pending: Summative Exam - The Case for Theism, Video Quiz: The Fine-Tuning of the Universe, 12/1-12/4. Ethos not re-pulled (no browser); last live Ethos pull 3:52 PM CT Wed Dec 2 kept.",
-        "Wed Dec 2 8:05 PM CT check (live Canvas; Ethos not re-pulled, last live Ethos pull 3:52 PM CT Wed — English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86): no grade changes vs 4:52 PM Wed. Current: Apologetics 86.57, Graphic Design 97.3. Due soon/unsubmitted: Summative Exam - The Case for Theism, Video Quiz: The Fine-Tuning of the Universe, 12/1-12/4. Overdue/zero/missing: .",
-        "Wed Dec 2 5:13 PM CT recap check (live Canvas + Ethos): no grade changes. Canvas Apologetics 86.57, Graphic Design 97.3. Ethos (live pull 3:52 PM CT Wed): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 — all unchanged vs Tue. Due soon: Sociology Concept Module 1 (Thu Dec 3); English 12 Macbeth Unit Test + Apologetics Unit 4 Summative Quiz/Memory Verse 3 + Graphic Design 12/1-12/4 (Fri Dec 4). Ethos zeros: Physics 3, Government 1, Precalculus 14, Sociology 1.",
-        "Wed Dec 2 4:13 PM CT check (live Canvas): no grade changes vs 12 PM Wed. Canvas Apologetics 86.57, Graphic Design 97.3 (live). Ethos not refreshed this run (no browser available); English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
-        "Wed Dec 2 12 PM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 (live) — unchanged since 8 AM Wed. Ethos not refreshed this run (no browser available): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 are carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
-        "Wed Dec 2 8 AM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 (live) — unchanged since 12 AM Wed. Ethos not refreshed this run (no browser available): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 are carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
-        "Wed Dec 2 4 AM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 (live) — unchanged since 12 AM Wed. Ethos not refreshed this run (no browser available): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 are carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
-        "Wed Dec 2 12 AM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 (live) — unchanged since 8 PM Tue. Ethos not refreshed this run (no browser available): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 are carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
-        "Tue Dec 1 8 PM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 (live) — unchanged since 5 PM. Ethos not refreshed this run (no browser available): English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 are carried over from the last good Ethos pull, 4:03 PM CT Tue Dec 1.",
-        "Tue Dec 1 5 PM CT check: Canvas Apologetics 86.57 and Graphic Design 97.3 unchanged (live). Apologetics Moral Argument Video Quiz (due tonight) already done 100/100. Next: Memory Verse 3 and Unit 4 Summative Quiz due Fri Dec 4 11:59 PM; Graphic Design weekly 12/1-12/4 due Fri 3:59 PM. Ethos as of 3:58 PM CT today (grades 94/87/87/90/86): Precalculus Quiz 4.5-4.8 shows 0 (due Dec 1) and Test Unit 4 due Dec 7; English Macbeth Unit Test due Fri Dec 4; Sociology Concept Module 1 due Thu Dec 3. No new Canvas inbox mail, announcements, or Ethos messages.",
-        "Tue Dec 1 4 PM CT check: Apologetics 86.57% (was 86.52) after Fine-Tuning Argument Understanding Check 100/100; Graphic Design 97.3% unchanged. Ethos re-checked live 4:03 PM CT: English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86 — unchanged.",
-        "Tue Dec 1 12 PM CT check: Canvas Apologetics 86.52 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (Mon Nov 30 3:49 PM CT; not refreshed this run — the 4 PM check refreshes it).",
-        "Tue Dec 1 8 AM CT check: Canvas Apologetics 86.52 and Graphic Design 97.3 unchanged (live Canvas). Ethos grades carried over from the last good pull (Mon Nov 30 3:49 PM CT; not refreshed this run — no browser available).",
-        "Tue Dec 1 4 AM CT check: Canvas Apologetics 86.52 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (Mon Nov 30 3:49 PM CT; not refreshed this run).",
-        "Tue Dec 1 12 AM CT check: Canvas Apologetics 86.52 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (Mon Nov 30 3:49 PM CT; not refreshed this run).",
-        "Mon Nov 30 8 PM CT check: Canvas Apologetics 86.4 → 86.52 (Unit 4 Summative Quiz 80/100, graded Sun Nov 29); Graphic Design 97.3 unchanged (11/17–11/20 classwork posted 100 this morning). Upcoming in Canvas: Apologetics Fine-Tuning Understanding Check due Tue Dec 8, Fine-Tuning video quiz and The Case for Theism exam due Fri Dec 11; Graphic Design 12/1–12/4 classwork (on paper) due Fri Dec 4. Ethos as of 3:49 PM CT today: English 94, Physics 87, Government 87, Precalculus 90, Sociology 86. Physics 84→87 this pull; Circular Motion Lab is now posted 0. English DWS #7 is due today; Macbeth Unit Test due Fri Dec 4. No new Ethos messages or announcements.",
-        "Sun Nov 22 8 PM CT check: Canvas unchanged (Apologetics 86.4, Graphic Design 97.3). Ethos grades are from the last capture (Fri Nov 20 3:52 PM CT), not refreshed tonight.",
-        "Fri Nov 20 5 PM CT check: Canvas Apologetics 86.4 and Graphic Design 97.3 unchanged; nothing new due Sat-Mon in Canvas. Due today: Apologetics Depth Chart Ladder (Kalam) by 11:59 PM and Graphic Design 11/17-11/20 classwork (on paper). Ethos as of 3:52 PM CT today: English 94, Physics 84, Government 87, Precalculus 90, Sociology 86 (unchanged since earlier check). Still posted 0: Government Civil Liberties (Due Sunday) and Precalculus Quiz 4.1-4.4 (due today). Due this weekend/Monday in Ethos: Physics Circular Motion Lab (Sat Nov 21), Government State and Local Governments and Civil Rights Questions (Sun Nov 22), English Mbn 11/22 (Sun), Government Final Exam Part 1 (Mon Nov 23). English DWS#6 (due Thu) and Sociology DQ5 (due Wed) still show no grade. Apologetics memory verses and Kalam summative are expected next week.",
-        "Fri Nov 20 4 PM CT check: Ethos as of 3:52 PM CT: English 12 94, Physics 84, Government 87, Precalculus 90, Sociology 86. Canvas Apologetics 86.4, Graphic Design 97.3. Changes: Government 85->87; Apologetics 86.34->86.4.",
-        "Thu Nov 19 5 PM CT check: Canvas Apologetics 86.65 and Graphic Design 97.3 unchanged; due Fri Nov 20: Apologetics Depth Chart Ladder (Kalam) and Graphic Design 11/17-11/20 classwork. Ethos as of 3:54 PM CT today: English 94, Physics 84, Government 85, Precalculus 90, Sociology 86 (unchanged). Government Civil Liberties (Due Sunday) and Court Case Comparison still posted 0 (Court Case Comparison shows completed Nov 17); Judicial Branch Test posted 95. Due today and still ungraded: English DWS#6, Government Midterm Accommodation Part 2, Precalculus Dropbox Test Unit 4. Precalculus Quiz 4.1-4.4 shows 0 (due Fri). Physics Circular Motion Lab due Sat Nov 21; Government Final Exam Part 1 shows due Mon Nov 23.",
-        "Thu Nov 19 4 PM CT check: Canvas Apologetics 86.65 and Graphic Design 97.3 unchanged. Ethos live read at 3:53 PM CT Thu Nov 19 shows grades unchanged (English 94, Physics 84, Government 85, Precalculus 90, Sociology 86); assignment rows below are from the Nov 18 3:54 PM CT capture.",
-        "Thu Nov 19 12 PM CT check: Canvas Apologetics 86.65 and Graphic Design 97.3 unchanged. Ethos not refreshed this run; showing the Wed Nov 18 3:54 PM CT capture (English 94, Physics 84, Government 85, Precalculus 90, Sociology 86).",
-        "Wed Nov 18 5 PM CT check: Canvas Apologetics 86.65 and Graphic Design 97.3 unchanged; due Fri Nov 20: Apologetics Depth Chart Ladder (Kalam) and Graphic Design 11/17-11/20 classwork. Ethos as of 3:54 PM CT today: English 94, Physics 84, Government 85, Precalculus 90, Sociology 86 (unchanged). Government Civil Liberties (Due Sunday) and Court Case Comparison are posted 0; Government Fall Midterm Accommodations Part 1 shows due today and Part 2 Thu; Precalculus Dropbox Test Unit 4 due Thu Nov 19, Quiz 4.1-4.4 shows 0 and due Fri; Sociology DQ5 due today; English DWS #6 due Thu, Physics Circular Motion Lab due Sat Nov 21.",
-        "Wed Nov 18 8 AM CT check: Canvas Apologetics 86.65 (86.6 rounded, unchanged), Graphic Design 97.3 unchanged. Ethos not refreshed this run — still the Tue Nov 17 3:50 PM CT live pull (English 94, Physics 84, Government 85, Precalculus 90, Sociology 86).",
-        "Tue Nov 17 5 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos from the 3:50 PM CT live pull today (English 94, Physics 84, Government 85, Precalculus 90, Sociology 86). Due tonight: Apologetics Video Quiz Kalam Part 1 (11:59 PM); due today in Ethos: English Macbeth Act 4 Reading Guide Questions, Government Final Exam; Sociology DQ5 due Wed.",
-        "Tue Nov 17 4 PM CT check: Ethos refreshed live at 3:50 PM CT (Government 87→85: Civil Liberties (Due Sunday) and Court Case Comparison posted 0; Sociology 85→86: Concept Modules 1–3 posted 100; English 94, Physics 84, Precalculus 90 unchanged); Apologetics 86.6 and Graphic Design 97.3 unchanged in Canvas.",
-        "Tue Nov 17 12 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos grades kept from Mon Nov 16 3:51 PM CT pull.",
-        "Mon Nov 16 5 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); nothing due in Canvas tomorrow — Graphic Design 11/17-11/20 and Apologetics Depth Chart Ladder (Kalam) are due Fri Nov 20, and the Apologetics memory verses and Unit 4 summative are coming this week/next. Ethos from the 3:51 PM CT live pull today (English 94, Physics 84, Government 87, Precalculus 90, Sociology 85); still not completed in Ethos: English Annotated Bibliography (due Nov 16), Government Court Case Comparison and Synch Session #8 Make up, Sociology Social Location Map and Scavenger Hunt #5, Physics Circular Motion Problem Set.",
-        "Mon Nov 16 4 PM CT check: Ethos refreshed live at 3:51 PM CT (Precalculus 89→90); newly posted: Government First Amendment Civil Liberties Exploration 100, Precalculus Dropbox Week 13 Homework 100, Precalculus Dropbox Quiz 4.5-4.8 90; Apologetics 86.6 and Graphic Design 97.3 unchanged in Canvas.",
-        "Mon Nov 16 12 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Mon Nov 16 8 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Mon Nov 16 4 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Mon Nov 16 12 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Sun Nov 15 8 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Sun Nov 15 4 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Sun Nov 15 12 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Sun Nov 15 8 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Sun Nov 15 4 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture (Ethos not reachable this run).",
-        "Sun Nov 15 12 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture.",
-        "Sat Nov 14 8 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture.",
-        "Sat Nov 14 4 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture.",
-        "Sat Nov 14 12 PM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture.",
-        "Sat Nov 14 8 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture.",
-        "Sat Nov 14 4 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture.",
-        "Sat Nov 14 12 AM CT check: Canvas unchanged (Apologetics 86.6, Graphic Design 97.3); Ethos data kept from the Fri Nov 13 3:55 PM CT capture.",
-        "Fri Nov 13 8:06 PM CT check (live Canvas): no grade changes since the 5 PM recap. Ethos data is from the 3:55 PM CT capture.",
-        "Fri Nov 13 5:15 PM CT check (live Canvas): Apologetics 86.6 and Graphic Design 97.3 unchanged. Explain It: The Contingency Argument (due tonight) already submitted; Video Quiz: Kalam Part 1 due Tue Nov 17. Apologetics memory-verse and summative assessments are Thu-Fri Nov 19-20. Ethos from the 3:55 PM CT live pull today (English 94, Physics 84, Government 87, Precalculus 89, Sociology 85); due today in Ethos: Government Civil Liberties and Rights Assessment; due Sat/Sun: Physics Circular Motion Problem Set, Government First Amendment Exploration and Court Case Comparison, Sociology Social Location Map and Scavenger Hunt #5.",
-        "Fri Nov 13 4 PM CT check: Ethos refreshed live at 3:55 PM CT (no grade changes; Precalculus time spent 440 min, QUIZ 4.5-4.8 posted as 0); Apologetics 86.6 and Graphic Design 97.3 unchanged in Canvas.",
-        "Fri Nov 13 noon CT check: Apologetics 86.6 (was 86.54), Graphic Design 97.3 unchanged in Canvas; Ethos grades kept from the Nov 12 3:57 PM CT capture.",
-        "Fri Nov 13 8 AM CT check: Apologetics 86.54 and Graphic Design 97.3 unchanged in Canvas; Ethos grades kept from the Nov 12 3:57 PM CT capture.",
-        "Fri Nov 13 4 AM CT check: Apologetics 86.54 and Graphic Design 97.3 unchanged in Canvas; Ethos grades kept from the Nov 12 3:57 PM CT capture.",
-        "Fri Nov 13 12 AM CT check: Apologetics 86.54 and Graphic Design 97.3 unchanged in Canvas; Ethos grades kept from the Nov 12 3:57 PM CT capture.",
-        "Thu Nov 12 8 PM CT check: Apologetics 86.54 and Graphic Design 97.3 unchanged in Canvas; Ethos grades kept from the 3:57 PM CT capture.",
-        "Thu Nov 12 5:15 PM CT check: Canvas Apologetics 86.54 and Graphic Design 97.3 unchanged, nothing new graded or overdue in Canvas. Ethos from the 3:57 PM CT live pull today (English 94, Physics 84, Government 87, Precalculus 89, Sociology 85). Due tomorrow Fri Nov 13: Apologetics Explain It (already submitted, awaiting grade), Government Civil Liberties and Rights Assessment. Due Thu Nov 12 and not yet completed in Ethos: Precalculus Dropbox Week 13 Homework and Dropbox Quiz 4.5-4.8; English DWS #5 NUMBER TWO! (due Wed Nov 11).",
-        "Thu Nov 12 4:05 PM CT check: Ethos refreshed live at 3:57 PM CT (Physics 83→84); Apologetics 86.54 and Graphic Design 97.3 unchanged in Canvas.",
-        "Thu Nov 12 8:06 AM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Thu Nov 12 4:05 AM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Thu Nov 12 12:01 AM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Wed Nov 11 8:03 PM CT check (Canvas only; Ethos not refreshed): Apologetics 86.54, Graphic Design 97.3, unchanged.",
-        "Wed Nov 11 5:20 PM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. New Apologetics announcement: memory verses are due next week; formative (one verse) and summative (other verse, exact Kalam argument wording, essay) assessments are Thu-Fri Nov 19-20. Explain It: The Contingency Argument still due Fri Nov 13. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Wed Nov 11 4:10 PM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Wed Nov 11 12:10 PM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Wed Nov 11 8:10 AM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Wed Nov 11 4:05 AM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Wed Nov 11 12:10 AM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Tue Nov 10 5 PM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Apologetics: Explain It: The Contingency Argument submitted Sat Nov 7, awaiting grade (due Fri Nov 13); Kalam Video Quiz Part 1 graded 80/100; Memory Verse 3 and Unit 4 Summative Quiz due Fri Dec 4. Graphic Design: nothing due. Ethos could not be refreshed this run, so Ethos grades and work lists are carried over from the last good pull.",
-        "Tue Nov 10 4 PM CT check (live Canvas): Apologetics 86.54 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Tue Nov 10 12 PM CT check (live Canvas): Apologetics 87.09 → 86.54 (Kalam Video Quiz Part 1 graded 80/100); Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Tue Nov 10 8 AM CT check (live Canvas): Apologetics 87.09 and Graphic Design 97.3 unchanged. Graphic Design 11/3-11/6 classwork graded 100/100 ~7:55 AM CT (no longer overdue). Apologetics: new Memory Verse 3 and Unit 4 Summative Quiz (Memory Section & Essay), both due Fri Dec 4 11:59 PM. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Tue Nov 10 4 AM CT check (live Canvas): Apologetics 87.09 and Graphic Design 97.3 unchanged. Ethos grades carried over from the last good pull (not refreshed this run).",
-        "Tue Nov 10 12 AM CT check (live Canvas): Apologetics 87.09 and Graphic Design 97.3 unchanged. Ethos classes carried over from the last good pull (no new Ethos login this run).",
-        "Posted 0 and not marked completed: Physics: Practice Lockdown Browser Quiz Monitor; Physics: Motion Graphs Packet & Activity; Precalculus: Dropbox Quiz 3.1-3.3; Sociology: Synchro Session Attendance: Units 1-3.",
-        "The Precalculus QUIZ 3.4 - 3.6 entry still shows 0 even though Ethos has it completed Oct 22, 2026 (worth checking with Pinson).",
-        "Overdue from the last week, still not completed in Ethos: English 12: DWS #5 Quiz: Passive Voice and Passive Verbs (Mon Nov 2); English 12: Macbeth Act 3 (Fri Nov 6); English 12: Macbeth Act 5 Discussion Questions (Sun Nov 8); English 12: Mbn 11/09 (Sun Nov 8); Physics: Mass vs Weight (Tue Nov 3); Physics: Net Force Conceptual Question (Thu Nov 5); Government: Civil Liberties (Due Sunday) (Wed Nov 4); Government: Due Process Court Case (Sun Nov 8); Sociology: Concept Module 2: Perspectives on Social Institutions (Mon Nov 2); Sociology: DQ4: Institutions (Wed Nov 4).",
-        "Due today (Mon Nov 9) through Sun Nov 16 and not marked completed in Ethos: Physics: Friction Conceptual Question (Mon Nov 9); English 12: DWS #5 NUMBER TWO! (Wed Nov 11); Precalculus: Dropbox Week 13 Homework (Thu Nov 12); Precalculus: Dropbox Quiz 4.5-4.8 (Thu Nov 12); Physics: Circular Motion & Gravitation Notes (Sat Nov 14); Physics: Circular Motion and Gravitation Problem Set (Sat Nov 14); Government: First Amendment Civil Liberties Exploration (Sun Nov 15); Government: Court Case Comparison (Sun Nov 15); Sociology: Social Location Map Assignment (Sun Nov 15); Sociology: Sociological Scavenger Hunt #5 (Sun Nov 15); English 12: Annotated Bibliography (Mon Nov 16); Government: Civil Liberties and Rights Assessment (Mon Nov 16).",
-        "Canvas Apologetics: 87.09% (no change since Friday). Explain It: The Contingency Argument (100 pts) was submitted Sat Nov 7 and is awaiting a grade (due Fri Nov 13). Video Quiz: The Kalam Cosmological Argument - Part 1: Scientific (100 pts) due Tue Nov 17 11:59 PM — not submitted yet.",
-        "Ethos overall grade changes since Friday's recap: English 12 96 → 94 (dashboard read ~4:20 PM CT; detail tables last pulled 8:10 AM CT — not refreshed for this run)."
+        "Thu Dec 3 4:05 AM CT check (live Canvas): no grade changes vs 12:08 AM. Current: Apologetics 86.57, Graphic Design 97.3. Ethos not re-pulled (no browser this run); last live Ethos pull 3:52 PM CT Wed Dec 2 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 86)."
       ],
       "courses": [
         {
@@ -2195,7 +2119,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 94,
-          "note": "94% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; unchanged vs Wed) · 0 zero(s) · 29 with no grade posted (50 items)",
+          "note": "94% · Ethos as of 3:51 PM CT Fri Dec 4 (live pull) · 0 zero(s) · 29 with no grade posted (50 items)",
           "work": [
             {
               "title": "Macbeth Unit Test",
@@ -2528,7 +2452,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; unchanged vs Wed) · 3 zero(s) · 13 with no grade posted (49 items)",
+          "note": "87% · Ethos as of 3:51 PM CT Fri Dec 4 (live pull) · 3 zero(s) · 13 with no grade posted (49 items)",
           "work": [
             {
               "title": "Practice Lockdown Browser Quiz Monitor",
@@ -2888,7 +2812,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; unchanged vs Wed) · 1 zero(s) · 16 with no grade posted (48 items)",
+          "note": "87% · Ethos as of 3:51 PM CT Fri Dec 4 (live pull) · 1 zero(s) · 16 with no grade posted (48 items)",
           "work": [
             {
               "title": "Civil Liberties (Due Sunday)",
@@ -3226,7 +3150,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 90,
-          "note": "90% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; unchanged vs Wed) · 14 zero(s) · 6 with no grade posted (41 items)",
+          "note": "90% · Ethos as of 3:51 PM CT Fri Dec 4 (live pull) · 14 zero(s) · 6 with no grade posted (41 items)",
           "work": [
             {
               "title": "Quiz 1.1 - 1.3",
@@ -3603,7 +3527,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 78,
-          "note": "78% · Ethos as of 3:58 PM CT Thu Dec 3 (live pull; was 86% Wed) · 3 zero(s) · 20 with no grade posted (47 items)",
+          "note": "78% · Ethos as of 3:51 PM CT Fri Dec 4 (live pull); unchanged vs Thu · 3 zero(s) · 18 with no grade posted (47 items)",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
@@ -3622,18 +3546,6 @@ window.RECAP_DATA = {
               "status": "zero",
               "detail": "posted 0 in Ethos · due Nov 29",
               "due": "Nov 29"
-            },
-            {
-              "title": "Concept Module 1: Demography & Population Statistics",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 3",
-              "due": "Dec 3"
-            },
-            {
-              "title": "Concept Module 2: Social Change",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 7",
-              "due": "Dec 7"
             },
             {
               "title": "DQ6: Social Change",
@@ -3948,6 +3860,24 @@ window.RECAP_DATA = {
               "status": "due",
               "detail": "100 pts summative · external tool · due Fri Dec 11 4:00 PM — unsubmitted",
               "due": "Dec 11"
+            },
+            {
+              "title": "Unit 4 Summative Quiz (Memory Section & Essay)",
+              "status": "due",
+              "detail": "100 pts · external tool · due tonight Fri Dec 4 11:59 PM — submission status not visible in parent view",
+              "due": "Dec 4"
+            },
+            {
+              "title": "Memory Verse 3 (Formative)",
+              "status": "due",
+              "detail": "100 pts · due tonight Fri Dec 4 11:59 PM — submission status not visible in parent view",
+              "due": "Dec 4"
+            },
+            {
+              "title": "Fine-Tuning Argument: Understanding Check",
+              "status": "due",
+              "detail": "100 pts · due Wed Dec 9 11:59 PM",
+              "due": "Dec 9"
             }
           ],
           "grades": [
@@ -4127,7 +4057,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Fri Dec 4 4:09 PM CT pull: 86.62% unchanged. Earlier: Fri Dec 4 12:07 PM CT pull: 86.57% → 86.62%. Earlier: Fri Dec 4 8:11 AM CT pull: 86.57% unchanged. Earlier: Fri Dec 4 12:12 AM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 5:16 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 86.57% unchanged."
+          "note": "Fri Dec 4 5:15 PM CT pull: 86.62% unchanged. Earlier: Fri Dec 4 4:09 PM CT pull: 86.62% unchanged. Earlier: Fri Dec 4 12:07 PM CT pull: 86.57% → 86.62%. Earlier: Fri Dec 4 8:11 AM CT pull: 86.57% unchanged. Earlier: Fri Dec 4 12:12 AM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 5:16 PM CT pull: 86.57% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 86.57% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4250,7 +4180,7 @@ window.RECAP_DATA = {
               "due": "Nov 20"
             }
           ],
-          "note": "Fri Dec 4 4:09 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 12:07 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 8:11 AM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 12:12 AM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 5:16 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 97.3% unchanged."
+          "note": "Fri Dec 4 5:15 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 4:09 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 12:07 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 8:11 AM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 12:12 AM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 8:12 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 5:16 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 3 4:08 PM CT pull: 97.3% unchanged."
         }
       ]
     }
