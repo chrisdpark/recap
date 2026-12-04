@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Friday, Dec 4, 2026 · 4:09 PM CT",
+  "updated": "Friday, Dec 4, 2026 · 4:48 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Fri Dec 4 4:48 PM CT check (live Canvas): no grade changes vs 4:09 PM. Current: Bible 86.57, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.59, Biology 75.5, English I 82.39. Change: German Erntedankfest due date moved from tonight (Fri Dec 4, 10 PM) to Mon Dec 7 9:00 AM CT (still unsubmitted). No new inbox messages or announcements since the last check. Still due Mon Dec 7: Bible Exhibit Check-In (10:55 AM), Biology Lab 08 (8:00 AM). Still past due: English Romeo and Juliet Test, Note Packet and Membean Program 5; Geography Frisco Analysis Questions; Algebra Direct Variation Homework; Biology Lab 07.",
         "Fri Dec 4 4:09 PM CT check (live Canvas): no grade changes vs 12:07 PM. Current: Bible 86.57, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.59, Biology 75.5, English I 82.39. Updates: Geography Migration Activity (12:56 PM) and Current Event Post (Dec. 2nd) (1:27 PM) turned in, pending review; Biology Creation Journal #9 excused by teacher (3:05 PM). Still due today: Bible Scene Cards 3-4 turned in (pending review), German Erntedankfest (10 PM, unsubmitted). Still past due: English Romeo and Juliet Test and Membean Program 5; Geography Frisco Analysis Questions; Algebra Direct Variation Homework; Biology Lab 07.",
         "Fri Dec 4 12:07 PM CT check (live Canvas): grade changes vs 8:11 AM: World Geography 87.24→87.59. Current: Bible 86.57, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.59, Biology 75.5, English I 82.39. Upcoming/pending: Scene Card 1: Beginning, Scene Card 2: Judges, Scene Card 3: Samuel, Scene Card 4: Kings, Exhibit Check-In (Before Part 2), Scene Card 5: Exile and Return, Capstone Part 1: Your Story Exhibit, Capstone Part 2: Your Statement, Delta Classwork 12/3 and 12/4, Erntedankfest, Current Event Post Nov. 11th, TURN IN - Don't Panic Video Questions.",
         "Fri Dec 4 8:11 AM CT check (live Canvas): no grade changes vs 4:11 AM CT. Current: Bible 86.57, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.24, Biology 75.5, English I 82.39. Due today (Fri Dec 4): Bible Scene Card 3: Samuel and Scene Card 4: Kings (3:35 PM), German Erntedankfest (10 PM), Geography Current Event Post (Dec. 2nd) and Migration Activity (11:59 PM). Still past due and unsubmitted: English Romeo and Juliet Test and Membean Program 5; Geography Frisco Analysis Questions; Algebra Direct Variation Homework; Biology Lab 07. Pending review: Bible Scene Card 2; Algebra Delta Classwork 12/3-12/4. (Grades computed from category weights.)",
@@ -981,8 +982,8 @@ window.RECAP_DATA = {
             {
               "title": "Erntedankfest",
               "status": "due",
-              "detail": "20 pts formative · online text entry or media recording or online upload · due Fri Dec 4 10:00 PM — unsubmitted",
-              "due": "Dec 4"
+              "detail": "20 pts formative · online text entry or media recording or online upload · due Mon Dec 7 9:00 AM — unsubmitted",
+              "due": "Dec 7"
             }
           ],
           "grades": [
