@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Saturday, Dec 5, 2026 · 4:12 PM CT",
+  "updated": "Saturday, Dec 5, 2026 · 8:20 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Sat Dec 5 8:20 PM CT check (live Canvas): no grade changes vs Sat Dec 5 4:12 PM. Current: Bible 86.7, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.59, Biology 75.5, English I 82.39. Pending lists unchanged.",
         "Sat Dec 5 4:12 PM CT check (live Canvas): no grade changes vs Sat Dec 5 12:07 PM. Current: Bible 86.7, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.59, Biology 75.5, English I 82.39. Pending lists unchanged.",
         "Sat Dec 5 12:07 PM CT check (live Canvas): Bible 86.57 -> 86.7 (Scene Cards 1-5 now graded: 9, 8, 9, 10, 8 of 10). All other grades unchanged: Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.59, Biology 75.5, English I 82.39. Pending lists otherwise unchanged: Exhibit Check-In and Biology Lab 08 due Mon Dec 7; German Erntedankfest due Mon Dec 7 9:00 AM CT; Bible Capstone Part 1 due Tue Dec 8, Part 2 due Wed Dec 9.",
         "Sat Dec 5 8:03 AM CT check (live Canvas): no grade changes vs Sat Dec 5 4:10 AM. Current: Bible 86.57, Intro to Worship Culture 96.88, Algebra I 25.37, German I 87.47, World Geography 87.59, Biology 75.5, English I 82.39. Pending/past-due lists unchanged (only due-date/late-flag display wording shifted on turned-in Bible Scene Cards, Geography and English items): Bible Scene Cards 1-4 turned in; Exhibit Check-In and Biology Lab 08 due Mon Dec 7; German Erntedankfest due Mon Dec 7 9:00 AM CT.",
@@ -2134,6 +2135,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Sat Dec 5 8:20 PM CT check (live Canvas): Apologetics 86.62 and Graphic Design 97.3, unchanged; no assignment changes. Ethos not re-pulled (no browser); last good Ethos data kept (as of 3:51 PM CT Fri Dec 4).",
         "Sat Dec 5 4:12 PM CT check (live Canvas): Apologetics 86.62 and Graphic Design 97.3, unchanged; no assignment changes. Ethos not re-pulled (no browser); last good Ethos data kept (as of 3:51 PM CT Fri Dec 4).",
         "Sat Dec 5 12:07 PM CT check (live Canvas): Apologetics 86.62 and Graphic Design 97.3, unchanged; no assignment changes. Ethos not re-pulled (no browser); last good Ethos data kept (as of 3:51 PM CT Fri Dec 4).",
         "Sat Dec 5 8:03 AM CT check (live Canvas): Apologetics 86.62 and Graphic Design 97.3, unchanged; no assignment changes. Ethos not re-pulled (no browser); last good Ethos data kept (as of 3:51 PM CT Fri Dec 4).",
