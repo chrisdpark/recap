@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Monday, Dec 7, 2026 · 5:01 PM CT",
+  "updated": "Monday, Dec 7, 2026 · 5:31 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2193,6 +2193,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Mon Dec 7 5:31 PM CT 5 PM recap (live Canvas + Ethos as of 3:52 PM CT Mon Dec 7 live pull): Canvas unchanged (Apologetics 86.62, Graphic Design 97.3). Due Fri Dec 11: Apologetics Summative Exam - The Case for Theism (4:00 PM) and Handout - Case File: Identifying the Creator (11:59 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper); all unsubmitted. Ethos grades unchanged vs the 4:15 PM check: English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 87 (Sociology was 78 Fri Dec 4). English 12 Macbeth Unit Test (due Dec 4) still has no grade posted. Due today Mon Dec 7 with no grade posted: English 12 DWS #8: Transitional Sentences; Government Synch Session #10 Make up. No new Canvas announcements or inbox messages for Sky; no Ethos messages.",
         "Mon Dec 7 4:15 PM CT check (live Canvas + Ethos from the 3:52 PM CT Mon Dec 7 live pull): Canvas unchanged (Apologetics 86.62, Graphic Design 97.3). Apologetics Summative Exam + Case File and Graphic Design 12/8-12/11 + 2nd Quarter Project due Fri Dec 11. Ethos: Sociology 78 -> 87 (Concept Module 2: Perspectives on Social Institutions posted 83, Minimum Wage Budget Assignment 0 -> 100, DQ6: Social Change posted 100); other Ethos grades unchanged: English 12 94, Physics 87, Government 87, Precalculus 90. English 12 Macbeth Unit Test (due Dec 4) still has no grade posted, now listed as overdue.",
         "Mon Dec 7 12:10 PM CT check (live Canvas): no course-grade changes vs Mon Dec 7 8:05 AM. Current: Apologetics 86.62, Graphic Design 97.3. Apologetics Summative Exam + Case File and Graphic Design 12/8-12/11 + 2nd Quarter Project due Fri Dec 11. Ethos not re-pulled this refresh (no browser); last live Ethos pull 3:51 PM CT Fri Dec 4 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 78).",
         "Mon Dec 7 8:05 AM CT check (live Canvas): no course-grade changes vs Mon Dec 7 4:05 AM. Current: Apologetics 86.62, Graphic Design 97.3. Graphic Design 12/1-12/4 now graded 100/100 (no longer overdue). Apologetics Summative Exam + Case File due Fri Dec 11. Ethos not re-pulled this refresh; last live Ethos pull 3:51 PM CT Fri Dec 4 kept (English 12 94, Physics 87, Government 87, Precalculus 90, Sociology 78).",
@@ -4167,7 +4168,7 @@ window.RECAP_DATA = {
               "due": "Dec 4"
             }
           ],
-          "note": "Mon Dec 7 4:15 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 8:10 AM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 12:07 AM CT pull: 86.62% unchanged. Earlier: Sat Dec 5 4:12 PM CT pull: 86.62% unchanged. Earlier: Sat Dec 5 8:03 AM CT pull: 86.62% unchanged. Earlier: Sat Dec 5 4:10 AM CT pull: 86.62% unchanged. Earlier: Sat Dec 5 12:10 AM CT pull: 86.62% unchanged. Earlier: Fri Dec 4 5:15 PM CT pull: 86.62% unchanged. Earlier: Fri Dec 4 4:09 PM CT pull: 86.62% unchanged."
+          "note": "Mon Dec 7 5:31 PM CT 5 PM recap pull: 86.62% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 8:10 AM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 12:07 AM CT pull: 86.62% unchanged. Earlier: Sat Dec 5 4:12 PM CT pull: 86.62% unchanged. Earlier: Sat Dec 5 8:03 AM CT pull: 86.62% unchanged. Earlier: Sat Dec 5 4:10 AM CT pull: 86.62% unchanged. Earlier: Sat Dec 5 12:10 AM CT pull: 86.62% unchanged. Earlier: Fri Dec 4 5:15 PM CT pull: 86.62% unchanged. Earlier: Fri Dec 4 4:09 PM CT pull: 86.62% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4303,7 +4304,7 @@ window.RECAP_DATA = {
               "due": "Oct 9"
             }
           ],
-          "note": "Mon Dec 7 4:15 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 8:10 AM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 12:07 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 5 4:12 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 5 8:03 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 5 4:10 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 5 12:10 AM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 5:15 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 4:09 PM CT pull: 97.3% unchanged."
+          "note": "Mon Dec 7 5:31 PM CT 5 PM recap pull: 97.3% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 8:10 AM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 12:07 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 5 4:12 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 5 8:03 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 5 4:10 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 5 12:10 AM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 5:15 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 4 4:09 PM CT pull: 97.3% unchanged."
         }
       ]
     }
