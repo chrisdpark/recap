@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, Dec 10, 2026 · 4:49 PM CT",
+  "updated": "Thursday, Dec 10, 2026 · 5:25 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2263,6 +2263,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Thu Dec 10 5:25 PM CT 5 PM recap (live Canvas + Ethos live pull 3:55 PM CT today): Canvas Apologetics 86.66 and Graphic Design 97.3, both unchanged. Due Fri Dec 11: Apologetics Summative Exam (4:00 PM), Video Quiz and Case File handout (11:59 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper). Ethos: English 12 94 (Precis Writing Assessment due Fri Dec 11; Fall Final Dec 17), Physics 81 (Final Work Submission due Fri Dec 11; Semester 1 Final Dec 15), Government 87 -> 82 (Civil Liberties and Rights Assessment posted 0; Final Exam posted 94), Precalculus 90 (Fall Final Dec 14), Sociology 87 (Final Dec 18). No Canvas inbox or announcement news; no Ethos messages.",
         "Thu Dec 10 4:07 PM CT check: Canvas unchanged (Apologetics 86.66, Graphic Design 97.3). Ethos live pull Thu Dec 10 3:55 PM CT: English 12 94, Physics 81, Government 87 -> 82 (Final Exam posted 94; Civil Liberties and Rights Assessment posted 0), Precalculus 90, Sociology 87. Due Fri Dec 11: Apologetics Summative Exam (4:00 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper).",
         "Thu Dec 10 12:06 PM CT check (live Canvas; Ethos not re-pulled, no browser available, last good Ethos data kept): Canvas unchanged (Apologetics 86.66, Graphic Design 97.3). Due Fri Dec 11: Apologetics Summative Exam - The Case for Theism (4:00 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper); all unsubmitted. Ethos (as of last good pull): English 12 94, Physics 81, Government 87, Precalculus 90, Sociology 87.",
         "Thu Dec 10 8:05 AM CT check (live Canvas; Ethos not re-pulled, no browser available, last good Ethos data kept from the 3:51 PM CT Wed Dec 9 pull): Canvas unchanged vs the 4:15 AM CT check (Apologetics 86.66, Graphic Design 97.3). Due Fri Dec 11: Apologetics Summative Exam - The Case for Theism (4:00 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper); all unsubmitted. Ethos (as of 3:51 PM CT): English 12 94, Physics 81, Government 87, Precalculus 90, Sociology 87.",
