@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, Dec 10, 2026 · 12:06 PM CT",
+  "updated": "Thursday, Dec 10, 2026 · 4:07 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Thu Dec 10 4:07 PM CT check (live Canvas, observer data filtered to Olen): Bible 87.9, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89, World Geography 86.58 (was 87.9), Biology 75.85, English I 81.97 (was 82.71). Due-date items are listed per class below.",
         "Thu Dec 10 12:06 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged vs the 8:05 AM CT check (Bible 87.9, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89, World Geography 87.9, Biology 75.85, English I 82.71). New in English I: Q2 Membean Program 6 (50 pts, due Wed Dec 9 11:59 PM) now shows not submitted. Due today (Thu Dec 10): English TOTC Book 1 ch. 1-6 and Fall Membean Final (8:30 AM), Algebra I Unit 4 Test, Chapter 4 Test Review and optional self-checking review (11:00 AM), Bible Exhibit Check-In and Videos 1-3 (11:59 PM). Due Fri Dec 11: German Speaking - Test and Geography Current Event Post (Dec. 9th). Biology Midterm due Tue Dec 15.",
         "Thu Dec 10 8:05 AM CT check (live Canvas, observer data filtered to Olen): one grade change. Bible 86.7 -> 87.9: Capstone Part 1: Your Story Exhibit graded 60/60 and Capstone Part 2: Your Statement graded 40/40 (both posted this morning). All other grades unchanged (Intro to Worship Culture 96.88, Algebra I 30.71, German I 89, World Geography 87.9, Biology 75.85, English I 82.71). Still pending review in Bible: Videos 1-3. Due today (Thu Dec 10): English TOTC Book 1 ch. 1-6 and Fall Membean Final (8:30 AM), Algebra I Unit 4 Test, Chapter 4 Test Review and optional self-checking review (11:00 AM), Bible Exhibit Check-In (11:59 PM, unsubmitted, not graded). Due Fri Dec 11: German Speaking - Test and Geography Current Event Post (Dec. 9th). Biology Midterm due Tue Dec 15.",
         "Thu Dec 10 4:15 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged vs the 12:06 AM CT check (Bible 86.7, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89, World Geography 87.9, Biology 75.85, English I 82.71). No new grades and no new/changed assignments or submissions. Due today (Thu Dec 10): English TOTC Book 1 ch. 1-6 and Fall Membean Final (8:30 AM), Algebra I Unit 4 Test, Chapter 4 Test Review and optional self-checking review (11:00 AM), Bible Exhibit Check-In (11:59 PM, unsubmitted). Due Fri Dec 11: German Speaking - Test and Geography Current Event Post (Dec. 9th). Biology Midterm due Tue Dec 15.",
@@ -604,7 +605,7 @@ window.RECAP_DATA = {
               "due": "Nov 18"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 87.9% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 86.7% -> 87.9%. Capstone Part 1: Your Story Exhibit graded 60/60 (posted Thu Dec 10 6:58 AM CT) and Capstone Part 2: Your Statement graded 40/40 (posted 6:54 AM CT). Earlier: Thu Dec 10 12:06 AM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 86.7% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 86.7% unchanged. Capstone Part 2: Your Statement turned in Wed Dec 9 10:04 AM CT, pending review (was unsubmitted at 8:09 AM CT). Exhibit Check-In (Before Part 2) is now not graded (points removed; still unsubmitted, due Thu Dec 10 11:59 PM). Earlier: Wed Dec 9 8:09 AM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 86.7% unchanged. Capstone Part 1: Your Story Exhibit turned in Tue Dec 8 10:59 PM CT, pending review (was unsubmitted at 8:11 PM CT). Capstone Part 2 due Wed Dec 9 10:15 AM, unsubmitted. Earlier: Tue Dec 8 8:11 PM CT pull: 86.7% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 86.7% unchanged vs 4:10 PM CT. Since Monday 5 PM: 86.51% -> 86.7% (Exhibit Check-In 0/missing cleared; due moved to Thu Dec 10 11:59 PM). Capstone Part 1 due tonight 11:59 PM, unsubmitted. Capstone Part 2 due Wed Dec 9 10:15 AM, unsubmitted. Earlier: Tue Dec 8 4:10 PM CT pull: 86.51% -> 86.7%. Exhibit Check-In (Before Part 2) no longer has a posted 0 (earlier 0/missing cleared; now unsubmitted) and its due date moved from Mon Dec 7 10:55 AM to Thu Dec 10 11:59 PM CT. Videos 1-3 due dates also moved "
+          "note": "Thu Dec 10 4:07 PM CT pull: 87.9% unchanged. Earlier: Thu Dec 10 12:06 PM CT pull: 87.9% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 86.7% -> 87.9%. Capstone Part 1: Your Story Exhibit graded 60/60 (posted Thu Dec 10 6:58 AM CT) and Capstone Part 2: Your Statement graded 40/40 (posted 6:54 AM CT). Earlier: Thu Dec 10 12:06 AM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 86.7% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 86.7% unchanged. Capstone Part 2: Your Statement turned in Wed Dec 9 10:04 AM CT, pending review (was unsubmitted at 8:09 AM CT). Exhibit Check-In (Before Part 2) is now not graded (points removed; still unsubmitted, due Thu Dec 10 11:59 PM). Earlier: Wed Dec 9 8:09 AM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 86.7% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 86.7% unchanged. Capstone Part 1: Your Story Exhibit turned in Tue Dec 8 10:59 PM CT, pending review (was unsubmitted at 8:11 PM CT). Capstone Part 2 due Wed Dec 9 10:15 AM, unsubmitted. Earlier: Tue Dec 8 8:11 PM CT pull: 86.7% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 86.7% unchanged vs 4:10 PM CT. Since Monday 5 PM: 86.51% -> 86.7% (Exhibit Check-In 0/missing cleared; due moved to Thu Dec 10 11:59 PM). Capstone Part 1 due tonight 11:59 PM, unsubmitted. Capstone Part 2 due Wed Dec 9 10:15 AM, unsubmitted. Earlier: Tue Dec 8 4:10 PM CT pull: 86.51% -> 86.7%. Exhibit Check-In (Before Part 2) no longer has a posted 0 (earlier 0/missing cleared; now unsubmitted) and its due date moved from Mon Dec 7 10:55 AM to Thu Dec 10 11:59 PM CT. Videos 1-3 due dates also moved "
         },
         {
           "name": "Intro to Worship Culture",
@@ -839,7 +840,7 @@ window.RECAP_DATA = {
               "due": "Oct 13"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 96.88% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 96.88% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 96.88% unchanged. Earlier: Tue Dec 8 4:10 PM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 5:01 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 4:05 AM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 96.88% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 96.88% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 96.88% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull"
+          "note": "Thu Dec 10 4:07 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 10 12:06 PM CT pull: 96.88% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 96.88% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 96.88% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 96.88% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 96.88% unchanged. Earlier: Tue Dec 8 4:10 PM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 96.88% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 5:01 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 4:05 AM CT pull: 96.88% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 96.88% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 96.88% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 96.88% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull"
         },
         {
           "name": "Algebra I",
@@ -1056,7 +1057,7 @@ window.RECAP_DATA = {
               "due": "Nov 19"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 30.71% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 30.71% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 30.71% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 30.71% unchanged. Unit 4 Test due Thu Dec 10 11:00 AM, unsubmitted. Earlier: Tue Dec 8 4:10 PM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 30.71% unchanged. New upcoming: Unit 4 Test: Applying Linear Relationships due Thu Dec 10 11:00 AM, unsubmitted. Earlier: Mon Dec 7 5:01 PM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 4:05 AM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 30.71% (was 25.3"
+          "note": "Thu Dec 10 4:07 PM CT pull: 30.71% unchanged. Earlier: Thu Dec 10 12:06 PM CT pull: 30.71% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 30.71% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 30.71% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 30.71% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 30.71% unchanged. Unit 4 Test due Thu Dec 10 11:00 AM, unsubmitted. Earlier: Tue Dec 8 4:10 PM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 30.71% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 30.71% unchanged. New upcoming: Unit 4 Test: Applying Linear Relationships due Thu Dec 10 11:00 AM, unsubmitted. Earlier: Mon Dec 7 5:01 PM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 4:05 AM CT pull: 30.71% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 30.71% (was 25.3"
         },
         {
           "name": "German I",
@@ -1371,14 +1372,14 @@ window.RECAP_DATA = {
               "due": "Oct 27"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 89% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 89% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 89% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 89% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 89% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 89% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 89% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 89% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 89% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 89% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 89% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 89% unchanged vs 4:10 PM CT. Since Monday 5 PM: 87.47% -> 89% (Chapter 3 quiz 25.2/28, WB Seiten 34-36 18/20, Vocabulary Test #1 17/20, graded Tue morning). Christmas Vocab still unsubmitted (due Fri Dec 4). Speaking - Test due Fri Dec 11 11:59 PM. Earlier: Tue Dec 8 4:10 PM CT pull: 89% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 89% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 89% (was 87.47%). Graded Tue Dec 8 ~7:43 AM CT: First 28 from Chapter 3 Quiz 25.2/28, WB Seiten 34-36 0.2/20 -> 18/20, Vocabulary Test #1 (SA) 17/20. New assignments: Christmas Vocab (10 pts, due Fri Dec 4, unsubmitted), Speaking - Test (200 pts, due Fri Dec 11 11:59 PM). Earlier: Tue Dec 8 4:11 AM CT pull: 87.47% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 87.47% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 87.47% unc"
+          "note": "Thu Dec 10 4:07 PM CT pull: 89% unchanged. Earlier: Thu Dec 10 12:06 PM CT pull: 89% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 89% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 89% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 89% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 89% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 89% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 89% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 89% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 89% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 89% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 89% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 89% unchanged vs 4:10 PM CT. Since Monday 5 PM: 87.47% -> 89% (Chapter 3 quiz 25.2/28, WB Seiten 34-36 18/20, Vocabulary Test #1 17/20, graded Tue morning). Christmas Vocab still unsubmitted (due Fri Dec 4). Speaking - Test due Fri Dec 11 11:59 PM. Earlier: Tue Dec 8 4:10 PM CT pull: 89% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 89% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 89% (was 87.47%). Graded Tue Dec 8 ~7:43 AM CT: First 28 from Chapter 3 Quiz 25.2/28, WB Seiten 34-36 0.2/20 -> 18/20, Vocabulary Test #1 (SA) 17/20. New assignments: Christmas Vocab (10 pts, due Fri Dec 4, unsubmitted), Speaking - Test (200 pts, due Fri Dec 11 11:59 PM). Earlier: Tue Dec 8 4:11 AM CT pull: 87.47% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 87.47% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 87.47% unc"
         },
         {
           "name": "World Geography",
           "teacher": "Callahan",
           "period": "P6",
           "source": "canvas",
-          "grade": 87.9,
+          "grade": 86.58,
           "work": [
             {
               "title": "TURN IN - Europe Mapping Activity",
@@ -1597,9 +1598,16 @@ window.RECAP_DATA = {
               "percent": 70.0,
               "group": "Summative Assessment",
               "due": "Nov 6"
+            },
+            {
+              "title": "Unit 3 (Population) TEST",
+              "score": "76/100",
+              "percent": 76.0,
+              "group": "Summative Assessment",
+              "due": "Dec 11"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 87.9% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 87.9% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 87.9% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 87.9% unchanged. Week 4 schedule (Dec 7-11): Wednesday in class Current Event Post (Dec. 9th); Thursday/Friday in class Unit 3 TEST. Earlier: Tue Dec 8 4:10 PM CT pull: 87.9% unchanged. New assignment: Current Event Post (Dec. 9th) (100 pts, due Fri Dec 11 11:59 PM, unsubmitted). Weekly schedule page (Week 4, Dec 7-11) updated Tue Dec 8 12:17 PM CT: Wed Dec 9 now lists Current Event Post (Dec. 9th) in class, and the Unit 3 TEST moved to Thu Dec 10 / Fri Dec 11 in class. Earlier: Tue Dec 8 12:07 PM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 87.9% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 87.9% unchanged. Earlier: Mon Dec 7 5:01 PM CT pull: 87.9% unchanged. Earlier: Mon Dec 7 "
+          "note": "Thu Dec 10 4:07 PM CT pull: 87.9% -> 86.58%. Earlier: Thu Dec 10 12:06 PM CT pull: 87.9% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 87.9% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 87.9% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 87.9% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 87.9% unchanged. Week 4 schedule (Dec 7-11): Wednesday in class Current Event Post (Dec. 9th); Thursday/Friday in class Unit 3 TEST. Earlier: Tue Dec 8 4:10 PM CT pull: 87.9% unchanged. New assignment: Current Event Post (Dec. 9th) (100 pts, due Fri Dec 11 11:59 PM, unsubmitted). Weekly schedule page (Week 4, Dec 7-11) updated Tue Dec 8 12:17 PM CT: Wed Dec 9 now lists Current Event Post (Dec. 9th) in class, and the Unit 3 TEST moved to Thu Dec 10 / Fri Dec 11 in class. Earlier: Tue Dec 8 12:07 PM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 87.9% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 87.9% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 87.9% unchanged. Earlier: Mon Dec 7 5:01 PM CT pull: 87.9% unchanged. Earlier: Mon Dec 7 "
         },
         {
           "name": "Biology",
@@ -1941,14 +1949,14 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 75.85% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 75.85% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 75.85% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 75.85% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 75.82% -> 75.85%. Unit 3 Test: Continuity of Life graded 72/100 (posted 4:33 PM CT). Lab 08 still missing. Biology Midterm due Tue Dec 15 11:59 PM. Earlier: Wed Dec 9 4:12 PM CT pull: 75.82% unchanged. Unit 3 Test: Continuity of Life turned in Wed Dec 9 2:36 PM CT (before 4:00 PM due), marked graded 2:38 PM CT, score not yet posted. Earlier: Wed Dec 9 12:12 PM CT pull: 75.82% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 75.82% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 75.82% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 75.82% unchanged vs 4:10 PM CT. Since Monday 5 PM: 75.5% -> 75.82% (Creation Journal 10 graded 10/10, posted Mon Dec 7 8:24 PM). Lab 08 still missing. Unit 3 Test due Wed Dec 9 4:00 PM. Earlier: Tue Dec 8 4:10 PM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 75.82% (was 75.5%). Creation Journal 10 graded 10/10. Earlier: Mon Dec 7 8:24 PM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 5:01 PM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 4:05 AM CT pull: 75.5% unchanged. "
+          "note": "Thu Dec 10 4:07 PM CT pull: 75.85% unchanged. Earlier: Thu Dec 10 12:06 PM CT pull: 75.85% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 75.85% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 75.85% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 75.85% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 75.82% -> 75.85%. Unit 3 Test: Continuity of Life graded 72/100 (posted 4:33 PM CT). Lab 08 still missing. Biology Midterm due Tue Dec 15 11:59 PM. Earlier: Wed Dec 9 4:12 PM CT pull: 75.82% unchanged. Unit 3 Test: Continuity of Life turned in Wed Dec 9 2:36 PM CT (before 4:00 PM due), marked graded 2:38 PM CT, score not yet posted. Earlier: Wed Dec 9 12:12 PM CT pull: 75.82% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 75.82% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 75.82% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 75.82% unchanged vs 4:10 PM CT. Since Monday 5 PM: 75.5% -> 75.82% (Creation Journal 10 graded 10/10, posted Mon Dec 7 8:24 PM). Lab 08 still missing. Unit 3 Test due Wed Dec 9 4:00 PM. Earlier: Tue Dec 8 4:10 PM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 75.82% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 75.82% (was 75.5%). Creation Journal 10 graded 10/10. Earlier: Mon Dec 7 8:24 PM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 5:01 PM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 75.5% unchanged. Earlier: Mon Dec 7 4:05 AM CT pull: 75.5% unchanged. "
         },
         {
           "name": "English I",
           "teacher": "MacAllister",
           "period": "P8",
           "source": "canvas",
-          "grade": 82.71,
+          "grade": 81.97,
           "work": [
             {
               "title": "Membean Program 5 - FA",
@@ -1964,9 +1972,9 @@ window.RECAP_DATA = {
             },
             {
               "title": "TOTC Book 1 ch. 1-6 due - FA",
-              "status": "overdue",
-              "detail": "100 pts · online_upload · not submitted",
-              "due": "Dec 10"
+              "status": "due",
+              "detail": "100 pts · online_upload · turned in Thu Dec 10 2:26 PM CT — pending review",
+              "due": ""
             },
             {
               "title": "Q2 Membean Program 6",
@@ -1985,12 +1993,6 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "100 pts · external_tool · not submitted",
               "due": "Dec 9"
-            },
-            {
-              "title": "APA Research Paper - SA",
-              "status": "due",
-              "detail": "200 pts · external_tool · turned in Wed Nov 18 8:42 AM CT — pending review",
-              "due": ""
             },
             {
               "title": "Fall Membean Final - SA",
@@ -2225,6 +2227,13 @@ window.RECAP_DATA = {
               "due": "Oct 5"
             },
             {
+              "title": "APA Research Paper - SA",
+              "score": "148/200",
+              "percent": 74.0,
+              "group": "Summative Assessment",
+              "due": "Nov 18"
+            },
+            {
               "title": "Q2 Membean Quiz 1 - SA",
               "score": "90/100",
               "percent": 90.0,
@@ -2246,13 +2255,14 @@ window.RECAP_DATA = {
               "due": "Dec 3"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 82.71% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 82.71% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 82.71% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 82.71% unchanged. Quarter 2 Extra Credit due Wed Dec 9 4:00 PM. TOTC Book 1 ch. 1-6 and Fall Membean Final due Thu Dec 10 8:30 AM. Earlier: Tue Dec 8 4:10 PM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 5:01 PM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 4:05 AM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 82.71% unchanged. Earlier: Sun Dec 6 8:07 PM CT "
+          "note": "Thu Dec 10 4:07 PM CT pull: 82.71% -> 81.97%. Earlier: Thu Dec 10 12:06 PM CT pull: 82.71% unchanged. Earlier: Thu Dec 10 8:05 AM CT pull: 82.71% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 4:57 PM CT 5 PM recap: 82.71% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 82.71% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 4:55 PM CT 5 PM recap: 82.71% unchanged. Quarter 2 Extra Credit due Wed Dec 9 4:00 PM. TOTC Book 1 ch. 1-6 and Fall Membean Final due Thu Dec 10 8:30 AM. Earlier: Tue Dec 8 4:10 PM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 82.71% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 5:01 PM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 4:05 AM CT pull: 82.71% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 82.71% unchanged. Earlier: Sun Dec 6 8:07 PM CT "
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Thu Dec 10 4:07 PM CT check: Canvas unchanged (Apologetics 86.66, Graphic Design 97.3). Ethos live pull Thu Dec 10 3:55 PM CT: English 12 94, Physics 81, Government 87 -> 82 (Final Exam posted 94; Civil Liberties and Rights Assessment posted 0), Precalculus 90, Sociology 87. Due Fri Dec 11: Apologetics Summative Exam (4:00 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper).",
         "Thu Dec 10 12:06 PM CT check (live Canvas; Ethos not re-pulled, no browser available, last good Ethos data kept): Canvas unchanged (Apologetics 86.66, Graphic Design 97.3). Due Fri Dec 11: Apologetics Summative Exam - The Case for Theism (4:00 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper); all unsubmitted. Ethos (as of last good pull): English 12 94, Physics 81, Government 87, Precalculus 90, Sociology 87.",
         "Thu Dec 10 8:05 AM CT check (live Canvas; Ethos not re-pulled, no browser available, last good Ethos data kept from the 3:51 PM CT Wed Dec 9 pull): Canvas unchanged vs the 4:15 AM CT check (Apologetics 86.66, Graphic Design 97.3). Due Fri Dec 11: Apologetics Summative Exam - The Case for Theism (4:00 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper); all unsubmitted. Ethos (as of 3:51 PM CT): English 12 94, Physics 81, Government 87, Precalculus 90, Sociology 87.",
         "Thu Dec 10 4:15 AM CT check (live Canvas; Ethos not re-pulled, no browser available, last good Ethos data kept from the 3:51 PM CT Wed Dec 9 pull): Canvas unchanged vs the 12:06 AM CT check (Apologetics 86.66, Graphic Design 97.3). Due Fri Dec 11: Apologetics Summative Exam - The Case for Theism (4:00 PM); Graphic Design 12/8-12/11 and 2nd Quarter Project (3:59 PM, on paper); all unsubmitted. Ethos (as of 3:51 PM CT): English 12 94, Physics 81, Government 87, Precalculus 90, Sociology 87.",
@@ -2276,32 +2286,8 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 94,
-          "note": "94% · Ethos as of 12:16 AM CT Wed Dec 9 (last good live pull; Wed Dec 9 12:12 PM CT refresh did not re-pull — login form blank) · 0 zero(s) · 29 with no grade posted (50 items)",
+          "note": "94% · Ethos live pull Thu Dec 10 3:55 PM CT (Assignments 21 of 50) · 0 zero(s) · 29 with no grade posted (50 items)",
           "work": [
-            {
-              "title": "Macbeth Unit Test",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Dec 4",
-              "due": "Dec 4"
-            },
-            {
-              "title": "DWS #8: Transitional Sentences",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 7",
-              "due": "Dec 7"
-            },
-            {
-              "title": "Précis Writing Assessment",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 11",
-              "due": "Dec 11"
-            },
-            {
-              "title": "Fall Final Exam",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 17",
-              "due": "Dec 17"
-            },
             {
               "title": "Membean 9/21",
               "status": "overdue",
@@ -2451,155 +2437,179 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 30",
               "due": "Nov 30"
+            },
+            {
+              "title": "Macbeth Unit Test",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Dec 4",
+              "due": "Dec 4"
+            },
+            {
+              "title": "DWS #8: Transitional Sentences",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Dec 7",
+              "due": "Dec 7"
+            },
+            {
+              "title": "Précis Writing Assessment",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 11",
+              "due": "Dec 11"
+            },
+            {
+              "title": "Fall Final Exam",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 17",
+              "due": "Dec 17"
             }
           ],
           "grades": [
             {
               "title": "Poetic Elements and Structure (StudySync)",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 21, 2025"
             },
             {
               "title": "Ben Jonson's \"On My First Son\" assignment",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 21, 2025"
             },
             {
               "title": "First draft of Intro, first two body paragraphs and Works Cited page",
               "score": "90",
-              "percent": 90,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 21, 2025"
             },
             {
               "title": "Brave New World Summer Reading Assignment",
               "score": "98",
-              "percent": 98,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 18, 2026"
             },
             {
               "title": "Brave New World Summer Reading Essay Test",
               "score": "96",
-              "percent": 96,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 20, 2026"
             },
             {
               "title": "\"Death of a Moth\" by Virginia Woolf",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 24, 2026"
             },
             {
               "title": "First Draft of Personal Narrative",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 24, 2026"
             },
             {
               "title": "Daily Writing Skills (DWS) Quiz 1 (Parts of Speech)",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 26, 2026"
             },
             {
               "title": "\"Shooting an Elephant\" by George Orwell",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 30, 2026"
             },
             {
               "title": "Final Narrative Essay Writing Assignment",
               "score": "92",
-              "percent": 92,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 30, 2026"
             },
             {
               "title": "Beowulf Questions",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 06, 2026"
+              "due": "Sep 6, 2026"
             },
             {
               "title": "DWS #2 Quiz--Combining Independent Claues",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 08, 2026"
+              "due": "Sep 8, 2026"
             },
             {
               "title": "Five Sources and Persuasive Paper Thesis Statement",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 13, 2026"
             },
             {
               "title": "Prologue to the Canterbury Tales",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 13, 2026"
             },
             {
               "title": "Daily Writing Skills Quiz #3: Identifying Independent and Dependent Clauses",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 21, 2026"
             },
             {
               "title": "John Donne's \"Death Be Not Proud\" assignment",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 27, 2026"
             },
             {
               "title": "Macbeth Act 3 Scene Study in StudySync",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 25, 2026"
             },
             {
               "title": "Fall Mid-term Exam",
               "score": "96",
-              "percent": 96,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 26, 2026"
             },
             {
               "title": "Macbeth Acts 1 and 2",
               "score": "50",
-              "percent": 50,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 29, 2026"
             },
             {
               "title": "DWS #5 Quiz: Passive Voice and Passive Verbs",
               "score": "50",
-              "percent": 50,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 02, 2026"
+              "due": "Nov 2, 2026"
             },
             {
               "title": "Macbeth Act 3",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 06, 2026"
+              "due": "Nov 6, 2026"
             }
           ]
         },
@@ -2609,8 +2619,14 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 81,
-          "note": "81% · Ethos as of 12:16 AM CT Wed Dec 9 (last good live pull; Wed Dec 9 12:12 PM CT refresh did not re-pull — login form blank) · 3 zero(s) · 13 with no grade posted (49 items)",
+          "note": "81% · Ethos live pull Thu Dec 10 3:55 PM CT (Assignments 36 of 49) · 3 zero(s) · 13 with no grade posted (49 items)",
           "work": [
+            {
+              "title": "Lockdown Browser Tutorial",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Aug 18",
+              "due": "Aug 18"
+            },
             {
               "title": "Practice Lockdown Browser Quiz Monitor",
               "status": "zero",
@@ -2622,42 +2638,6 @@ window.RECAP_DATA = {
               "status": "zero",
               "detail": "posted 0 in Ethos · due Aug 29",
               "due": "Aug 29"
-            },
-            {
-              "title": "Circular Motion Lab",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 21",
-              "due": "Nov 21"
-            },
-            {
-              "title": "Final Test Review Problems",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 9",
-              "due": "Dec 9"
-            },
-            {
-              "title": "Final Work Submission",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 11",
-              "due": "Dec 11"
-            },
-            {
-              "title": "Semester 1 Final",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 15",
-              "due": "Dec 15"
-            },
-            {
-              "title": "Semester 1 Final -Zoom/GAC Sync-",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 17",
-              "due": "Dec 17"
-            },
-            {
-              "title": "Lockdown Browser Tutorial",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Aug 18",
-              "due": "Aug 18"
             },
             {
               "title": "Define 1D Motion Discussion Forum",
@@ -2706,260 +2686,290 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 9",
               "due": "Nov 9"
+            },
+            {
+              "title": "Circular Motion Lab",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Nov 21",
+              "due": "Nov 21"
+            },
+            {
+              "title": "Final Test Review Problems",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Dec 9",
+              "due": "Dec 9"
+            },
+            {
+              "title": "Final Work Submission",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 11",
+              "due": "Dec 11"
+            },
+            {
+              "title": "Semester 1 Final",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 15",
+              "due": "Dec 15"
+            },
+            {
+              "title": "Semester 1 Final -Zoom/GAC Sync-",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 17",
+              "due": "Dec 17"
             }
           ],
           "grades": [
             {
               "title": "Practice Lockdown Browser Quiz Monitor",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 20, 2026"
             },
             {
               "title": "Prereq Skills: Part 1 Teaching Video",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 24, 2026"
             },
             {
               "title": "Prereq Skills: Part 2 Teaching Video",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 26, 2026"
             },
             {
               "title": "Prerequisite Skills Packet",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 29, 2026"
             },
             {
               "title": "Significant Figures Lab",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 29, 2026"
             },
             {
               "title": "1D Motion Part 1 Notes",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 29, 2026"
             },
             {
               "title": "Motion Graphs Packet & Activity",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 29, 2026"
             },
             {
               "title": "Significant Figure Lab Explanation",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 01, 2026"
+              "due": "Sep 1, 2026"
             },
             {
               "title": "Prerequisite Skills Test",
               "score": "69",
-              "percent": 69,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 04, 2026"
+              "due": "Sep 4, 2026"
             },
             {
               "title": "1D Motion Part 2 Notes",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 05, 2026"
+              "due": "Sep 5, 2026"
             },
             {
               "title": "1D Kinematics Homework Set",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 05, 2026"
+              "due": "Sep 5, 2026"
             },
             {
               "title": "Free Fall Lab",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 05, 2026"
+              "due": "Sep 5, 2026"
             },
             {
               "title": "1D Motion Test Review",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 19, 2026"
             },
             {
               "title": "2D Motion Notes",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 23, 2026"
             },
             {
               "title": "2D Kinematics Homework Set",
               "score": "85",
-              "percent": 85,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 23, 2026"
             },
             {
               "title": "2D Motion Digital Lab",
               "score": "75",
-              "percent": 75,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 26, 2026"
             },
             {
               "title": "1D Motion Quiz",
               "score": "80",
-              "percent": 80,
+              "percent": null,
               "group": "Ethos",
-              "due": "Oct 01, 2026"
+              "due": "Oct 1, 2026"
             },
             {
               "title": "2D Motion Test Review",
               "score": "50",
-              "percent": 50,
+              "percent": null,
               "group": "Ethos",
-              "due": "Oct 03, 2026"
+              "due": "Oct 3, 2026"
             },
             {
               "title": "1D Motion Test",
               "score": "95",
-              "percent": 95,
+              "percent": null,
               "group": "Ethos",
-              "due": "Oct 06, 2026"
+              "due": "Oct 6, 2026"
             },
             {
               "title": "Midterm Test Review Problems",
               "score": "50",
-              "percent": 50,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 17, 2026"
             },
             {
               "title": "Forces and Newton's Laws Notes",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 17, 2026"
             },
             {
               "title": "2D Motion Quiz",
               "score": "90",
-              "percent": 90,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 19, 2026"
             },
             {
               "title": "2D Motion Test",
               "score": "82",
-              "percent": 82,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 23, 2026"
             },
             {
               "title": "Free Body Diagram Worksheet",
               "score": "50",
-              "percent": 50,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 28, 2026"
             },
             {
               "title": "Newton's 2nd Law Problem Set (No Friction)",
               "score": "95",
-              "percent": 95,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 28, 2026"
             },
             {
               "title": "Semester 1 Midterm",
               "score": "75",
-              "percent": 75,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 29, 2026"
             },
             {
               "title": "Midterm Free Response Questions",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 02, 2026"
+              "due": "Nov 2, 2026"
             },
             {
               "title": "Newton's 2nd Law Problem Set #2 (Friction & Inclines)",
               "score": "89",
-              "percent": 89,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 04, 2026"
+              "due": "Nov 4, 2026"
             },
             {
               "title": "Cart on Incline Lab",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 04, 2026"
+              "due": "Nov 4, 2026"
             },
             {
               "title": "Forces & Newton's Laws Test Review",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 07, 2026"
+              "due": "Nov 7, 2026"
             },
             {
               "title": "Circular Motion & Gravitation Notes",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 14, 2026"
             },
             {
               "title": "Circular Motion and Gravitation Problem Set",
               "score": "98",
-              "percent": 98,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 14, 2026"
             },
             {
               "title": "Free Body Diagrams Quiz",
               "score": "80",
-              "percent": 80,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 17, 2026"
             },
             {
               "title": "Circular Motion Lab",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 21, 2026"
             },
             {
               "title": "Forces and Newton's Laws Quiz",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 26, 2026"
             },
             {
               "title": "Forces & Newton's Laws Test",
               "score": "85",
-              "percent": 85,
+              "percent": null,
               "group": "Ethos",
-              "due": "Dec 02, 2026"
+              "due": "Dec 2, 2026"
             }
           ]
         },
@@ -2968,21 +2978,9 @@ window.RECAP_DATA = {
           "teacher": "Daniels",
           "period": "Ethos",
           "source": "Ethos",
-          "grade": 87,
-          "note": "87% · Ethos as of 12:16 AM CT Wed Dec 9 (last good live pull; Wed Dec 9 12:12 PM CT refresh did not re-pull — login form blank) · 1 zero(s) · 16 with no grade posted (48 items)",
+          "grade": 82,
+          "note": "82% · Ethos live pull Thu Dec 10 3:55 PM CT (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items)",
           "work": [
-            {
-              "title": "Civil Liberties (Due Sunday)",
-              "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 30",
-              "due": "Oct 30"
-            },
-            {
-              "title": "Synch Session #10 Make up",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 7",
-              "due": "Dec 7"
-            },
             {
               "title": "Synch #1 Make Up",
               "status": "overdue",
@@ -3020,6 +3018,12 @@ window.RECAP_DATA = {
               "due": "Oct 19"
             },
             {
+              "title": "Civil Liberties (Due Sunday)",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Oct 30",
+              "due": "Oct 30"
+            },
+            {
               "title": "Synch Session #7 Makeup",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 1",
@@ -3027,15 +3031,9 @@ window.RECAP_DATA = {
             },
             {
               "title": "Civil Liberties and Rights Assessment",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 10",
+              "status": "zero",
+              "detail": "posted 0 in Ethos · due Nov 10",
               "due": "Nov 10"
-            },
-            {
-              "title": "Final Exam",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Nov 12",
-              "due": "Nov 12"
             },
             {
               "title": "Fall Midterm Accommodations Part 1",
@@ -3072,230 +3070,250 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 24",
               "due": "Nov 24"
+            },
+            {
+              "title": "Synch Session #10 Make up",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Dec 7",
+              "due": "Dec 7"
             }
           ],
           "grades": [
             {
               "title": "Systems of Government Comparison",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 23, 2026"
             },
             {
               "title": "Enlightened Philosophers",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 23, 2026"
             },
             {
               "title": "Understanding the Weaknesses of the Articles of Confederation",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 30, 2026"
             },
             {
               "title": "Federalists v. Anti Federalists",
               "score": "80",
-              "percent": 80,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 01, 2026"
+              "due": "Sep 1, 2026"
             },
             {
               "title": "Constitutional Convention Compromises",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 06, 2026"
+              "due": "Sep 6, 2026"
             },
             {
               "title": "Bill of Rights",
               "score": "80",
-              "percent": 80,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 08, 2026"
+              "due": "Sep 8, 2026"
             },
             {
               "title": "Checkpoint Quiz",
               "score": "87",
-              "percent": 87,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 10, 2026"
             },
             {
               "title": "Constitutional Scavenger Hunt",
               "score": "95",
-              "percent": 95,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 13, 2026"
             },
             {
               "title": "Constitutional Principles and Clauses",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 13, 2026"
             },
             {
               "title": "Comparing the House and the Senate",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 20, 2026"
             },
             {
               "title": "How a Bill Becomes a Law Game Board",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 20, 2026"
             },
             {
               "title": "Congresspeople research",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 20, 2026"
             },
             {
               "title": "Political Participation",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 22, 2026"
             },
             {
               "title": "Civic Participation",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 24, 2026"
             },
             {
               "title": "Midterm",
               "score": "86",
-              "percent": 86,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 25, 2026"
             },
             {
               "title": "President and Bureaucracy Test",
               "score": "88",
-              "percent": 88,
+              "percent": null,
               "group": "Ethos",
-              "due": "Oct 09, 2026"
+              "due": "Oct 9, 2026"
             },
             {
               "title": "7 Roles of the President",
               "score": "80",
-              "percent": 80,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 18, 2026"
             },
             {
               "title": "Foreign Policy Practice",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 18, 2026"
             },
             {
               "title": "Build Your Own Cabinet",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 25, 2026"
             },
             {
               "title": "Save My Agency",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 25, 2026"
             },
             {
               "title": "Judicial Branch Test",
               "score": "95",
-              "percent": 95,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 26, 2026"
             },
             {
               "title": "Civil Liberties (Due Sunday)",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 30, 2026"
             },
             {
               "title": "Judicial Activism v. Restraint",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 01, 2026"
+              "due": "Nov 1, 2026"
             },
             {
               "title": "Jurisdiction",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 01, 2026"
+              "due": "Nov 1, 2026"
             },
             {
               "title": "The Judiciary",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 01, 2026"
+              "due": "Nov 1, 2026"
             },
             {
               "title": "Due Process Court Case",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 08, 2026"
+              "due": "Nov 8, 2026"
             },
             {
               "title": "Criminal Justice",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 08, 2026"
+              "due": "Nov 8, 2026"
+            },
+            {
+              "title": "Civil Liberties and Rights Assessment",
+              "score": "0",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Nov 10, 2026"
+            },
+            {
+              "title": "Final Exam",
+              "score": "94",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Nov 12, 2026"
             },
             {
               "title": "First Amendment Civil Liberties Exploration",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 15, 2026"
             },
             {
               "title": "Court Case Comparison",
               "score": "95",
-              "percent": 95,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 15, 2026"
             },
             {
               "title": "State and Local Governments",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 22, 2026"
             },
             {
               "title": "Civil Rights Questions",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 22, 2026"
             },
             {
               "title": "Check point Quiz",
               "score": "87",
-              "percent": 87,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 27, 2026"
             }
@@ -3307,48 +3325,60 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 90,
-          "note": "90% · Ethos as of 12:16 AM CT Wed Dec 9 (last good live pull; Wed Dec 9 12:12 PM CT refresh did not re-pull — login form blank) · 14 zero(s) · 6 with no grade posted (41 items)",
+          "note": "90% · Ethos live pull Thu Dec 10 3:55 PM CT (Assignments 35 of 41) · 14 zero(s) · 6 with no grade posted (41 items)",
           "work": [
+            {
+              "title": "Dropbox Fall Final Exam",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due ",
+              "due": ""
+            },
+            {
+              "title": "Sync Session Attendance",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due ",
+              "due": ""
+            },
             {
               "title": "Quiz 1.1 - 1.3",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Aug 21 · completed Aug 31",
+              "detail": "posted 0 in Ethos · due Aug 21",
               "due": "Aug 21"
             },
             {
               "title": "QUIZ 1.4 - 1.7",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 1 · completed Aug 31",
+              "detail": "posted 0 in Ethos · due Sep 1",
               "due": "Sep 1"
             },
             {
               "title": "Test Unit 1",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 3 · completed Sep 3",
+              "detail": "posted 0 in Ethos · due Sep 3",
               "due": "Sep 3"
             },
             {
               "title": "Quiz 2.1-2.2",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 10 · completed Sep 10",
+              "detail": "posted 0 in Ethos · due Sep 10",
               "due": "Sep 10"
             },
             {
               "title": "QUIZ 2.3 - 2.7",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Sep 25 · completed Sep 17",
+              "detail": "posted 0 in Ethos · due Sep 25",
               "due": "Sep 25"
             },
             {
               "title": "Test Unit 2",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 2 · completed Sep 24",
+              "detail": "posted 0 in Ethos · due Oct 2",
               "due": "Oct 2"
             },
             {
               "title": "Fall Midterm Exam",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 9 · completed Oct 8",
+              "detail": "posted 0 in Ethos · due Oct 9",
               "due": "Oct 9"
             },
             {
@@ -3358,39 +3388,45 @@ window.RECAP_DATA = {
               "due": "Oct 15"
             },
             {
+              "title": "Quiz 3.1-3.3",
+              "status": "overdue",
+              "detail": "no grade posted in Ethos · due Oct 20",
+              "due": "Oct 20"
+            },
+            {
               "title": "QUIZ 3.4 - 3.6",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Oct 29 · completed Oct 22",
+              "detail": "posted 0 in Ethos · due Oct 29",
               "due": "Oct 29"
             },
             {
               "title": "Test Unit 3",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 4 · completed Oct 30",
+              "detail": "posted 0 in Ethos · due Nov 4",
               "due": "Nov 4"
             },
             {
               "title": "Unit Circle Quiz",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 13 · completed Nov 5",
+              "detail": "posted 0 in Ethos · due Nov 13",
               "due": "Nov 13"
             },
             {
               "title": "Quiz 4.1-4.4",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Nov 20 · completed Nov 5",
+              "detail": "posted 0 in Ethos · due Nov 20",
               "due": "Nov 20"
             },
             {
               "title": "QUIZ 4.5 - 4.8",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Dec 1 · completed Nov 12",
+              "detail": "posted 0 in Ethos · due Dec 1",
               "due": "Dec 1"
             },
             {
               "title": "Test Unit 4",
               "status": "zero",
-              "detail": "posted 0 in Ethos · due Dec 7 · completed Nov 19",
+              "detail": "posted 0 in Ethos · due Dec 7",
               "due": "Dec 7"
             },
             {
@@ -3410,271 +3446,253 @@ window.RECAP_DATA = {
               "status": "due",
               "detail": "no grade posted yet · due Dec 18",
               "due": "Dec 18"
-            },
-            {
-              "title": "Dropbox Fall Final Exam",
-              "status": "due",
-              "detail": "no grade posted yet · no due date",
-              "due": "no date"
-            },
-            {
-              "title": "Sync Session Attendance",
-              "status": "due",
-              "detail": "no grade posted yet · no due date",
-              "due": "no date"
-            },
-            {
-              "title": "Quiz 3.1-3.3",
-              "status": "overdue",
-              "detail": "no grade posted in Ethos · due Oct 20",
-              "due": "Oct 20"
             }
           ],
           "grades": [
             {
               "title": "Dropbox Week 1 Homework",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 20, 2026"
             },
             {
               "title": "Dropbox Quiz 1.1- 1.3",
               "score": "95",
-              "percent": 95,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 20, 2026"
             },
             {
               "title": "Quiz 1.1 - 1.3",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 21, 2026"
             },
             {
               "title": "Dropbox Week 2 Homework",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 27, 2026"
             },
             {
               "title": "Dropbox Quiz 1.4 - 1.7",
               "score": "95",
-              "percent": 95,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 27, 2026"
             },
             {
               "title": "QUIZ 1.4 - 1.7",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 01, 2026"
+              "due": "Sep 1, 2026"
             },
             {
               "title": "Test Unit 1",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
-              "due": "Sep 03, 2026"
+              "due": "Sep 3, 2026"
             },
             {
               "title": "Test Unit 1",
               "score": "83",
-              "percent": 83,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 10, 2026"
             },
             {
               "title": "Dropbox Week 4 Homework",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 10, 2026"
             },
             {
               "title": "Quiz 2.1-2.2",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 10, 2026"
             },
             {
               "title": "Dropbox Week 5 Homework",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 17, 2026"
             },
             {
               "title": "Dropbox QUIZ 2.3 - 2.7",
               "score": "94",
-              "percent": 94,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 17, 2026"
             },
             {
               "title": "Quiz 2.1-2.2",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 21, 2026"
             },
             {
               "title": "Dropbox Test Unit 2",
               "score": "84",
-              "percent": 84,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 24, 2026"
             },
             {
               "title": "QUIZ 2.3 - 2.7",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 25, 2026"
             },
             {
               "title": "Test Unit 2",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
-              "due": "Oct 02, 2026"
+              "due": "Oct 2, 2026"
             },
             {
               "title": "Fall Midterm Exam",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
-              "due": "Oct 09, 2026"
+              "due": "Oct 9, 2026"
             },
             {
               "title": "Dropbox Fall Midterm Exam",
               "score": "94",
-              "percent": 94,
+              "percent": null,
               "group": "Ethos",
-              "due": "Oct 09, 2026"
+              "due": "Oct 9, 2026"
             },
             {
               "title": "Dropbox Week 9 Homework",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 15, 2026"
             },
             {
               "title": "Dropbox Quiz 3.1-3.3",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 15, 2026"
             },
             {
               "title": "Dropbox Week 10 Homework",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 22, 2026"
             },
             {
               "title": "Dropbox Quiz 3.4-3.6",
               "score": "98",
-              "percent": 98,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 22, 2026"
             },
             {
               "title": "QUIZ 3.4 - 3.6",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 29, 2026"
             },
             {
               "title": "Dropbox Test Unit 3",
               "score": "97",
-              "percent": 97,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 29, 2026"
             },
             {
               "title": "Test Unit 3",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 04, 2026"
+              "due": "Nov 4, 2026"
             },
             {
               "title": "Dropbox Week 12 Homework",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 05, 2026"
+              "due": "Nov 5, 2026"
             },
             {
               "title": "Dropbox Unit Circle Quiz",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 05, 2026"
+              "due": "Nov 5, 2026"
             },
             {
               "title": "Drop box Quiz 4.1-4.4",
               "score": "96",
-              "percent": 96,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 05, 2026"
+              "due": "Nov 5, 2026"
             },
             {
               "title": "Dropbox Week 13 Homework",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 12, 2026"
             },
             {
               "title": "Dropbox Quiz 4.5-4.8",
               "score": "90",
-              "percent": 90,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 12, 2026"
             },
             {
               "title": "Unit Circle Quiz",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 13, 2026"
             },
             {
               "title": "Dropbox Test Unit 4",
               "score": "88",
-              "percent": 88,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 19, 2026"
             },
             {
               "title": "Quiz 4.1-4.4",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 20, 2026"
             },
             {
               "title": "QUIZ 4.5 - 4.8",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
-              "due": "Dec 01, 2026"
+              "due": "Dec 1, 2026"
             },
             {
               "title": "Test Unit 4",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
-              "due": "Dec 07, 2026"
+              "due": "Dec 7, 2026"
             }
           ]
         },
@@ -3684,7 +3702,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos as of 12:16 AM CT Wed Dec 9 (last good live pull; Wed Dec 9 12:12 PM CT refresh did not re-pull — login form blank) · 2 zero(s) · 16 with no grade posted (47 items)",
+          "note": "87% · Ethos live pull Thu Dec 10 3:55 PM CT (Assignments 31 of 47) · 2 zero(s) · 16 with no grade posted (47 items)",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
@@ -3697,30 +3715,6 @@ window.RECAP_DATA = {
               "status": "zero",
               "detail": "posted 0 in Ethos · due Aug 20",
               "due": "Aug 20"
-            },
-            {
-              "title": "Sociology Final Exam (LockDown Browser Enabled)",
-              "status": "due",
-              "detail": "no grade posted yet · due Dec 18",
-              "due": "Dec 18"
-            },
-            {
-              "title": "OPT. Assignment #5: Mini-Ethnography",
-              "status": "due",
-              "detail": "no grade posted yet · due Feb 8",
-              "due": "Feb 8"
-            },
-            {
-              "title": "OPT. Assignment #6: Campaign for Social Change",
-              "status": "due",
-              "detail": "no grade posted yet · due Feb 22",
-              "due": "Feb 22"
-            },
-            {
-              "title": "OPT. Assignment #7: Social Issues",
-              "status": "due",
-              "detail": "no grade posted yet · due Feb 22",
-              "due": "Feb 22"
             },
             {
               "title": "Unit 3 Sociology Quiz (Requires Respondus LockDown Browser)",
@@ -3793,223 +3787,247 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Nov 18",
               "due": "Nov 18"
+            },
+            {
+              "title": "Sociology Final Exam (LockDown Browser Enabled)",
+              "status": "due",
+              "detail": "no grade posted yet · due Dec 18",
+              "due": "Dec 18"
+            },
+            {
+              "title": "OPT. Assignment #5: Mini-Ethnography",
+              "status": "due",
+              "detail": "no grade posted yet · due Feb 8",
+              "due": "Feb 8"
+            },
+            {
+              "title": "OPT. Assignment #6: Campaign for Social Change",
+              "status": "due",
+              "detail": "no grade posted yet · due Feb 22",
+              "due": "Feb 22"
+            },
+            {
+              "title": "OPT. Assignment #7: Social Issues",
+              "status": "due",
+              "detail": "no grade posted yet · due Feb 22",
+              "due": "Feb 22"
             }
           ],
           "grades": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 18, 2026"
             },
             {
               "title": "Synchro Session Attendance: Units 4-6",
               "score": "0",
-              "percent": 0,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 20, 2026"
             },
             {
               "title": "Sociology Unit 1&2 Test (Requires Respondus LockDown Browser)",
               "score": "86",
-              "percent": 86,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 24, 2026"
             },
             {
               "title": "Sociology Unit 4&5 Test (Requires Respondus LockDown Browser)",
               "score": "93",
-              "percent": 93,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 26, 2026"
             },
             {
               "title": "Sociological Scavenger Hunt #1",
               "score": "92",
-              "percent": 92,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 30, 2026"
             },
             {
               "title": "OPT.Assignment #1b: Profile a Second Sociologist",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 30, 2026"
             },
             {
               "title": "Assignment #1: Profile a Sociologist",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Aug 30, 2026"
             },
             {
               "title": "Culture & Media Assignment",
               "score": "75",
-              "percent": 75,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 13, 2026"
             },
             {
               "title": "Sociological Scavenger Hunt #2",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 13, 2026"
             },
             {
               "title": "Concept Module 1: Culture",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 22, 2026"
             },
             {
               "title": "Concept Module 2: Society and Status",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 24, 2026"
             },
             {
               "title": "DQ2: Societal Values",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 28, 2026"
             },
             {
               "title": "Disney Socialization Assignment",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 28, 2026"
             },
             {
               "title": "Sociological Scavenger Hunt #3",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Sep 28, 2026"
             },
             {
               "title": "Concept Module 1: Theoretical Perspectives on Socialization",
               "score": "78",
-              "percent": 78,
+              "percent": null,
               "group": "Ethos",
-              "due": "Oct 08, 2026"
+              "due": "Oct 8, 2026"
             },
             {
               "title": "Concept Module 2: Know Your Terms",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 12, 2026"
             },
             {
               "title": "Sociology Midterm (LockDown Browser & Proctoring Required)",
               "score": "81",
-              "percent": 81,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 21, 2026"
             },
             {
               "title": "Sociological Scavenger Hunt #4",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 25, 2026"
             },
             {
               "title": "Teaching Video Assignment",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 25, 2026"
             },
             {
               "title": "Concept Module 1: Know Your Terms",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Oct 29, 2026"
             },
             {
               "title": "Concept Module 2: Perspectives on Social Institutions",
               "score": "83",
-              "percent": 83,
+              "percent": null,
               "group": "Ethos",
-              "due": "Nov 02, 2026"
+              "due": "Nov 2, 2026"
             },
             {
               "title": "Social Location Map Assignment",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 15, 2026"
             },
             {
               "title": "Sociological Scavenger Hunt #5",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 15, 2026"
             },
             {
               "title": "Concept Module 1: Stratification",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 19, 2026"
             },
             {
               "title": "Concept Module 2: Race",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 23, 2026"
             },
             {
               "title": "Concept Module 3: Gender & Age",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 25, 2026"
             },
             {
               "title": "Minimum Wage Budget Assignment",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Nov 29, 2026"
             },
             {
               "title": "Concept Module 1: Demography & Population Statistics",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Dec 03, 2026"
+              "due": "Dec 3, 2026"
             },
             {
               "title": "Concept Module 2: Social Change",
               "score": "88",
-              "percent": 88,
+              "percent": null,
               "group": "Ethos",
-              "due": "Dec 07, 2026"
+              "due": "Dec 7, 2026"
             },
             {
               "title": "DQ6: Social Change",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
-              "due": "Dec 09, 2026"
+              "due": "Dec 9, 2026"
             },
             {
               "title": "Sociological Scavenger Hunt #6",
               "score": "100",
-              "percent": 100,
+              "percent": null,
               "group": "Ethos",
               "due": "Feb 22, 2027"
             }
@@ -4213,7 +4231,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 86.66% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 86.66% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 86.66% unchanged. Earlier: Tue Dec 8 4:10 PM CT pull: 86.62% -> 86.66%. Handout - Case File: Identifying the Creator graded 100/100 (posted Tue Dec 8 1:38 PM CT). Earlier: Tue Dec 8 12:07 PM CT pull: 86.62% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 86.62% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 86.62% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 5:31 PM CT 5 PM recap pull: 86.62% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull: 86.62% unc"
+          "note": "Thu Dec 10 4:07 PM CT pull: 86.66% unchanged. Earlier: Thu Dec 10 12:06 PM CT pull: 86.66% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 86.66% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 86.66% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 86.66% unchanged. Earlier: Tue Dec 8 4:10 PM CT pull: 86.62% -> 86.66%. Handout - Case File: Identifying the Creator graded 100/100 (posted Tue Dec 8 1:38 PM CT). Earlier: Tue Dec 8 12:07 PM CT pull: 86.62% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 86.62% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 86.62% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 5:31 PM CT 5 PM recap pull: 86.62% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 86.62% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 86.62% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull: 86.62% unc"
         },
         {
           "name": "Graphic Design",
@@ -4349,10 +4367,11 @@ window.RECAP_DATA = {
               "due": "Oct 9"
             }
           ],
-          "note": "Thu Dec 10 12:06 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 4:10 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 5:31 PM CT 5 PM recap pull: 97.3% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 8:10 AM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 12:07 AM CT pull: 97.3% un"
+          "note": "Thu Dec 10 4:07 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 10 12:06 PM CT pull: 97.3% unchanged. Earlier: Thu Dec 10 12:06 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 8:05 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 4:12 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 12:12 PM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 8:09 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 4:11 AM CT pull: 97.3% unchanged. Earlier: Wed Dec 9 12:16 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 8:11 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 4:10 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 12:07 PM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 8:12 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 4:11 AM CT pull: 97.3% unchanged. Earlier: Tue Dec 8 12:10 AM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 8:24 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 5:31 PM CT 5 PM recap pull: 97.3% unchanged. Earlier: Mon Dec 7 4:15 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 12:10 PM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 8:05 AM CT pull: 97.3% unchanged. Earlier: Mon Dec 7 12:11 AM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 8:07 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 4:05 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 12:11 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 8:10 AM CT pull: 97.3% unchanged. Earlier: Sun Dec 6 12:07 AM CT pull: 97.3% un"
         }
       ],
-      "ethos_status": "skipped_no_browser"
+      "ethos_status": "ok",
+      "ethos_pulled": "Thu Dec 10 3:55 PM CT"
     }
   }
 };
