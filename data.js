@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Sunday, Dec 13, 2026 · 4:12 AM CT",
+  "updated": "Sunday, Dec 13, 2026 · 8:05 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -159,7 +159,7 @@ window.RECAP_DATA = {
           "teacher": "Arredondo",
           "period": "P2",
           "source": "canvas",
-          "grade": 87.9,
+          "grade": 87.92,
           "work": [
             {
               "title": "Exhibit Check-In (Before Part 2)",
@@ -609,7 +609,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 87.9% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 87.9% -> 87.92%. Earlier: Fri Dec 11 12:15 PM CT pull: 87.9% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 87.9% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 87.9% -> 87.92%. Earlier: Fri Dec 11 12:15 PM CT pull: 87.9% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 87.9% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -844,7 +844,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 96.88% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 96.88% unchanged."
         },
         {
           "name": "Algebra I",
@@ -1061,7 +1061,7 @@ window.RECAP_DATA = {
               "due": "Nov 19"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 30.71% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 30.71% unchanged."
         },
         {
           "name": "German I",
@@ -1379,7 +1379,7 @@ window.RECAP_DATA = {
               "due": "Oct 2"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 88.94% -> 89.51%. New grade(s): Christmas Vocab 8/10; Speaking - Test 180/200. Earlier: Fri Dec 11 12:15 PM CT pull: 89% -> 88.94%. New grade(s): Erntedankfest  16/20. Earlier: Fri Dec 11 8:08 AM CT pull: 89% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 88.94% -> 89.51%. New grade(s): Christmas Vocab 8/10; Speaking - Test 180/200. Earlier: Fri Dec 11 12:15 PM CT pull: 89% -> 88.94%. New grade(s): Erntedankfest  16/20. Earlier: Fri Dec 11 8:08 AM CT pull: 89% unchanged."
         },
         {
           "name": "World Geography",
@@ -1618,7 +1618,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 86.58% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 86.58% unchanged."
         },
         {
           "name": "Biology",
@@ -1962,7 +1962,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 76.1% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 76.1% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 75.82% -> 76.1%. Changed: Unit 3 Test: Continuity of Life 72/100 -> 75/100. Earlier: Fri Dec 11 4:12 PM CT pull: 75.85% -> 75.82%. New grade(s): Lab 07: Genetics 70/100; Lab 08 92/100. Earlier: Fri Dec 11 12:15 PM CT pull: 75.85% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 75.85% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 76.1% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 76.1% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 75.82% -> 76.1%. Changed: Unit 3 Test: Continuity of Life 72/100 -> 75/100. Earlier: Fri Dec 11 4:12 PM CT pull: 75.85% -> 75.82%. New grade(s): Lab 07: Genetics 70/100; Lab 08 92/100. Earlier: Fri Dec 11 12:15 PM CT pull: 75.85% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 75.85% unchanged."
         },
         {
           "name": "English I",
@@ -2266,7 +2266,7 @@ window.RECAP_DATA = {
               "due": "Sep 9"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 81.97% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 81.97% unchanged."
         }
       ]
     },
@@ -4259,7 +4259,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 5:20 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 86.66% -> 84.74%. New grade(s): Summative Exam - The Case for Theism 60/100. Earlier: Fri Dec 11 8:08 AM CT pull: 86.66% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 5:20 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 86.66% -> 84.74%. New grade(s): Summative Exam - The Case for Theism 60/100. Earlier: Fri Dec 11 8:08 AM CT pull: 86.66% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4395,7 +4395,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Sun Dec 13 4:12 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 5:20 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 97.3% unchanged."
+          "note": "Sun Dec 13 8:05 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 5:20 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 97.3% unchanged."
         }
       ],
       "ethos_status": "ok",
