@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Sunday, Dec 13, 2026 · 8:05 AM CT",
+  "updated": "Sunday, Dec 13, 2026 · 12:04 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Sun Dec 13 12:04 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.97. Work lists refreshed from live assignments.",
         "Sun Dec 13 4:12 AM CT refresh (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.97. Coming up: World Geography Semester 1 Exam Mon Dec 14; Biology Midterm Tue Dec 15. New overdue: Bible Exhibit Check-In (due Dec 10), Algebra Chapter 4 Test Review, Unit 4 Test and optional self-checking review (due Dec 10), English Fall Membean Final (due Dec 10).",
         "Sun Dec 13 12:06 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.97. Work lists refreshed from live assignments.",
         "Sat Dec 12 8:03 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.97. Work lists refreshed from live assignments.",
@@ -162,12 +163,6 @@ window.RECAP_DATA = {
           "grade": 87.92,
           "work": [
             {
-              "title": "Exhibit Check-In (Before Part 2)",
-              "status": "overdue",
-              "detail": "0 pts · not_graded · not submitted",
-              "due": "Dec 10"
-            },
-            {
               "title": "Group Jigsaw- The Patriarchs",
               "status": "zero",
               "detail": "0/100 missing",
@@ -184,12 +179,6 @@ window.RECAP_DATA = {
               "status": "zero",
               "detail": "0/100 missing",
               "due": "Oct 1"
-            },
-            {
-              "title": "Meet Samuel, Saul, and David",
-              "status": "due",
-              "detail": "0 pts · not_graded · turned in Wed Oct 7 10:14 AM CT — pending review",
-              "due": ""
             },
             {
               "title": "Psalm 20:7 Memory Verse: Picture",
@@ -238,20 +227,6 @@ window.RECAP_DATA = {
               "due": "Sep 3"
             },
             {
-              "title": "Capstone Part 1: Your Story Exhibit",
-              "score": "60/60",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Dec 8"
-            },
-            {
-              "title": "Capstone Part 2: Your Statement",
-              "score": "40/40",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Dec 9"
-            },
-            {
               "title": "David 1: Road to the Throne",
               "score": "7/10",
               "percent": 70.0,
@@ -297,13 +272,15 @@ window.RECAP_DATA = {
               "title": "Exile and Hope Group Work",
               "score": "5/5",
               "percent": 100.0,
-              "group": "Formative Assessment"
+              "group": "Formative Assessment",
+              "due": ""
             },
             {
               "title": "Exile and Hope: Exit Ticket",
               "score": "4/4",
               "percent": 100.0,
-              "group": "Formative Assessment"
+              "group": "Formative Assessment",
+              "due": ""
             },
             {
               "title": "Exit Ticket Exodus 19 40",
@@ -357,7 +334,9 @@ window.RECAP_DATA = {
             {
               "title": "Individual Jigsaw: Leviticus",
               "score": "94/0",
-              "group": "Formative Assessment"
+              "percent": null,
+              "group": "Formative Assessment",
+              "due": ""
             },
             {
               "title": "Jerusalem Falls",
@@ -386,13 +365,6 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Aug 26"
-            },
-            {
-              "title": "Kings to Exile Summative: (Combined)",
-              "score": "87/100",
-              "percent": 87.0,
-              "group": "Summative Assessment",
-              "due": "Nov 18"
             },
             {
               "title": "Kings to Exile: Review Packet (Sub Day)",
@@ -444,15 +416,9 @@ window.RECAP_DATA = {
               "due": "Oct 21"
             },
             {
-              "title": "Samuel Summative: (Combined)",
-              "score": "71/100",
-              "percent": 71.0,
-              "group": "Summative Assessment",
-              "due": "Oct 29"
-            },
-            {
               "title": "Samuel Test: Write the Review",
               "score": "0/0",
+              "percent": null,
               "group": "Formative Assessment",
               "due": "Oct 29"
             },
@@ -527,13 +493,6 @@ window.RECAP_DATA = {
               "due": "Oct 26"
             },
             {
-              "title": "SummativeTest — Torah Summative Exam",
-              "score": "92/100",
-              "percent": 92.0,
-              "group": "Summative Assessment",
-              "due": "Oct 5"
-            },
-            {
               "title": "The Flood and Babel-Slides Reading",
               "score": "100/100",
               "percent": 100.0,
@@ -558,13 +517,15 @@ window.RECAP_DATA = {
               "title": "The North Falls",
               "score": "5/5",
               "percent": 100.0,
-              "group": "Formative Assessment"
+              "group": "Formative Assessment",
+              "due": ""
             },
             {
               "title": "The North Falls: Exit Ticket",
               "score": "4/4",
               "percent": 100.0,
-              "group": "Formative Assessment"
+              "group": "Formative Assessment",
+              "due": ""
             },
             {
               "title": "Thursday Choice Board: Turn-In",
@@ -572,20 +533,6 @@ window.RECAP_DATA = {
               "percent": 0.0,
               "group": "Formative Assessment",
               "due": "Nov 6"
-            },
-            {
-              "title": "U1Test: Units 1: Genesis 1-11",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Sep 3"
-            },
-            {
-              "title": "U2&3Test: Units 2 and 3",
-              "score": "90/100",
-              "percent": 90.0,
-              "group": "Summative Assessment",
-              "due": "Sep 16"
             },
             {
               "title": "Unit 1 Genesis Test Readiness Check",
@@ -607,9 +554,58 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Oct 8"
+            },
+            {
+              "title": "Capstone Part 1: Your Story Exhibit",
+              "score": "60/60",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Dec 8"
+            },
+            {
+              "title": "Capstone Part 2: Your Statement",
+              "score": "40/40",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Dec 9"
+            },
+            {
+              "title": "Kings to Exile Summative: (Combined)",
+              "score": "87/100",
+              "percent": 87.0,
+              "group": "Summative Assessment",
+              "due": "Nov 18"
+            },
+            {
+              "title": "Samuel Summative: (Combined)",
+              "score": "71/100",
+              "percent": 71.0,
+              "group": "Summative Assessment",
+              "due": "Oct 29"
+            },
+            {
+              "title": "SummativeTest — Torah Summative Exam",
+              "score": "92/100",
+              "percent": 92.0,
+              "group": "Summative Assessment",
+              "due": "Oct 5"
+            },
+            {
+              "title": "U1Test: Units 1: Genesis 1-11",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Sep 3"
+            },
+            {
+              "title": "U2&3Test: Units 2 and 3",
+              "score": "90/100",
+              "percent": 90.0,
+              "group": "Summative Assessment",
+              "due": "Sep 16"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 87.9% -> 87.92%. Earlier: Fri Dec 11 12:15 PM CT pull: 87.9% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 87.9% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 87.92% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 87.92% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 87.92% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 87.9% -> 87.92%. Earlier: Fri Dec 11 12:15 PM CT pull: 87.9% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -655,13 +651,6 @@ window.RECAP_DATA = {
               "due": "Sep 8"
             },
             {
-              "title": "National Anthem Part 4",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Sep 25"
-            },
-            {
               "title": "National Anthem part 1",
               "score": "100/100",
               "percent": 100.0,
@@ -695,13 +684,6 @@ window.RECAP_DATA = {
               "percent": 98.0,
               "group": "Formative Assessment",
               "due": "Oct 23"
-            },
-            {
-              "title": "Run-through of Program",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Oct 6"
             },
             {
               "title": "Sight-Singing 1",
@@ -774,13 +756,6 @@ window.RECAP_DATA = {
               "due": "Oct 21"
             },
             {
-              "title": "Sight-Singing Exam 1",
-              "score": "85/100",
-              "percent": 85.0,
-              "group": "Summative Assessment",
-              "due": "Oct 13"
-            },
-            {
               "title": "Solos/Sm Ens for Program",
               "score": "100/100",
               "percent": 100.0,
@@ -842,9 +817,30 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Sep 29"
+            },
+            {
+              "title": "National Anthem Part 4",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Sep 25"
+            },
+            {
+              "title": "Run-through of Program",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Oct 6"
+            },
+            {
+              "title": "Sight-Singing Exam 1",
+              "score": "85/100",
+              "percent": 85.0,
+              "group": "Summative Assessment",
+              "due": "Oct 13"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 96.88% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 96.88% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 96.88% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 96.88% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 96.88% unchanged."
         },
         {
           "name": "Algebra I",
@@ -890,22 +886,10 @@ window.RECAP_DATA = {
               "due": "Nov 18"
             },
             {
-              "title": "OPTIONAL: SELF CHECKING REVIEW ACTIVITIES",
-              "status": "overdue",
-              "detail": "0 pts · not_graded · not submitted",
-              "due": "Dec 10"
-            },
-            {
               "title": "Point Slope Form Delta HW",
               "status": "zero",
               "detail": "0/20",
               "due": "Nov 4"
-            },
-            {
-              "title": "Quiz 4: Quiz 3.1 - 3.4",
-              "status": "zero",
-              "detail": "0/20",
-              "due": "Oct 21"
             },
             {
               "title": "Slope Intercept Form Homework",
@@ -918,6 +902,12 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "20 pts · on_paper · not submitted",
               "due": "Nov 19"
+            },
+            {
+              "title": "Quiz 4: Quiz 3.1 - 3.4",
+              "status": "zero",
+              "detail": "0/20",
+              "due": "Oct 21"
             },
             {
               "title": "Unit 4 Test: Applying Linear Relationships",
@@ -947,27 +937,6 @@ window.RECAP_DATA = {
               "percent": 0.0,
               "group": "Formative Assessment",
               "due": "Sep 28"
-            },
-            {
-              "title": "Algebra Karaoke Performance",
-              "score": "25/25",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Sep 3"
-            },
-            {
-              "title": "Chapter 1 Test: 1.1-1.4",
-              "score": "23/100",
-              "percent": 23.0,
-              "group": "Summative Assessment",
-              "due": "Sep 2"
-            },
-            {
-              "title": "Chapter 2 Test: 2.1-2.7",
-              "score": "15/100",
-              "percent": 15.0,
-              "group": "Summative Assessment",
-              "due": "Oct 7"
             },
             {
               "title": "Delta Classwork 12/3 and 12/4",
@@ -1005,6 +974,34 @@ window.RECAP_DATA = {
               "due": "Nov 4"
             },
             {
+              "title": "Slope Intercept Form Homework",
+              "score": "0/20",
+              "percent": 0.0,
+              "group": "Formative Assessment",
+              "due": "Oct 19"
+            },
+            {
+              "title": "Algebra Karaoke Performance",
+              "score": "25/25",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Sep 3"
+            },
+            {
+              "title": "Chapter 1 Test: 1.1-1.4",
+              "score": "23/100",
+              "percent": 23.0,
+              "group": "Summative Assessment",
+              "due": "Sep 2"
+            },
+            {
+              "title": "Chapter 2 Test: 2.1-2.7",
+              "score": "15/100",
+              "percent": 15.0,
+              "group": "Summative Assessment",
+              "due": "Oct 7"
+            },
+            {
               "title": "Quiz 1: 1.1-1.4",
               "score": "2/20",
               "percent": 10.0,
@@ -1040,13 +1037,6 @@ window.RECAP_DATA = {
               "due": "Nov 12"
             },
             {
-              "title": "Slope Intercept Form Homework",
-              "score": "0/20",
-              "percent": 0.0,
-              "group": "Formative Assessment",
-              "due": "Oct 19"
-            },
-            {
               "title": "Unit 3 Part 1 Test",
               "score": "32/100",
               "percent": 32.0,
@@ -1061,7 +1051,7 @@ window.RECAP_DATA = {
               "due": "Nov 19"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 30.71% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 30.71% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 30.71% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 30.71% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 30.71% unchanged."
         },
         {
           "name": "German I",
@@ -1104,13 +1094,6 @@ window.RECAP_DATA = {
               "percent": 80.0,
               "group": "Formative Assessment",
               "due": "Dec 4"
-            },
-            {
-              "title": "Count 0-20 ",
-              "score": "10/10",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Aug 28"
             },
             {
               "title": "Days of the Week (Video practice )",
@@ -1211,13 +1194,6 @@ window.RECAP_DATA = {
               "due": "Aug 21"
             },
             {
-              "title": "Lord's Pray Final - All Parts ",
-              "score": "9.5/10",
-              "percent": 95.0,
-              "group": "Summative Assessment",
-              "due": "Sep 25"
-            },
-            {
               "title": "Lords Prayer (SA) All Parts  Speaking & Writing ",
               "score": "36/40",
               "percent": 90.0,
@@ -1281,20 +1257,6 @@ window.RECAP_DATA = {
               "due": "Aug 27"
             },
             {
-              "title": "Telling Time (SA)  Quiz on telling time at beginning of class - Video for reivew ",
-              "score": "18/20",
-              "percent": 90.0,
-              "group": "Summative Assessment",
-              "due": "Oct 27"
-            },
-            {
-              "title": "The Lords Prayer part 1",
-              "score": "14/15",
-              "percent": 93.33,
-              "group": "Summative Assessment",
-              "due": "Sep 4"
-            },
-            {
               "title": "Video for review on Unit 1 for Quiz (FA)  on Wednesday (21st) during class.  There is a check up quiz attached for you to check your understanding.",
               "score": "30/30",
               "percent": 100.0,
@@ -1307,13 +1269,6 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Oct 6"
-            },
-            {
-              "title": "Vocabulary Quiz #1 Written ",
-              "score": "36/40",
-              "percent": 90.0,
-              "group": "Summative Assessment",
-              "due": "Sep 8"
             },
             {
               "title": "Vocabulary Test #1  (SA) ",
@@ -1377,9 +1332,44 @@ window.RECAP_DATA = {
               "percent": 95.0,
               "group": "Formative Assessment",
               "due": "Oct 2"
+            },
+            {
+              "title": "Count 0-20 ",
+              "score": "10/10",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Aug 28"
+            },
+            {
+              "title": "Lord's Pray Final - All Parts ",
+              "score": "9.5/10",
+              "percent": 95.0,
+              "group": "Summative Assessment",
+              "due": "Sep 25"
+            },
+            {
+              "title": "Telling Time (SA)  Quiz on telling time at beginning of class - Video for reivew ",
+              "score": "18/20",
+              "percent": 90.0,
+              "group": "Summative Assessment",
+              "due": "Oct 27"
+            },
+            {
+              "title": "The Lords Prayer part 1",
+              "score": "14/15",
+              "percent": 93.33,
+              "group": "Summative Assessment",
+              "due": "Sep 4"
+            },
+            {
+              "title": "Vocabulary Quiz #1 Written ",
+              "score": "36/40",
+              "percent": 90.0,
+              "group": "Summative Assessment",
+              "due": "Sep 8"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 88.94% -> 89.51%. New grade(s): Christmas Vocab 8/10; Speaking - Test 180/200. Earlier: Fri Dec 11 12:15 PM CT pull: 89% -> 88.94%. New grade(s): Erntedankfest  16/20. Earlier: Fri Dec 11 8:08 AM CT pull: 89% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 89.51% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 89.51% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 89.51% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 88.94% -> 89.51%. New grade(s): Christmas Vocab 8/10; Speaking - Test 180/200. Earlier: Fri Dec 11 12:15 PM CT pull: 89% -> 88.94%. New grade(s): Erntedankfest  16/20."
         },
         {
           "name": "World Geography",
@@ -1407,12 +1397,6 @@ window.RECAP_DATA = {
               "due": "Oct 23"
             },
             {
-              "title": "Semester 1 Exam",
-              "status": "due",
-              "detail": "100 pts · external_tool · due Mon Dec 14 11:59 PM — unsubmitted",
-              "due": "Dec 14"
-            },
-            {
               "title": "TURN IN - Developing vs Developed STATS Presentation",
               "status": "due",
               "detail": "100 pts · online_url · online_upload · turned in Wed Nov 18 11:59 PM CT — pending review",
@@ -1422,12 +1406,6 @@ window.RECAP_DATA = {
               "title": "TURN IN - Don't Panic Video Questions",
               "status": "due",
               "detail": "100 pts · online_url · online_upload · turned in Thu Nov 12 1:22 PM CT — pending review",
-              "due": ""
-            },
-            {
-              "title": "TURN IN - Europe Mapping Activity",
-              "status": "due",
-              "detail": "0 pts · not_graded · turned in Tue Oct 6 2:03 PM CT — pending review",
               "due": ""
             },
             {
@@ -1441,16 +1419,15 @@ window.RECAP_DATA = {
               "status": "due",
               "detail": "100 pts · online_url · online_upload · turned in Fri Dec 4 12:56 PM CT — pending review",
               "due": ""
+            },
+            {
+              "title": "Semester 1 Exam",
+              "status": "due",
+              "detail": "100 pts · external_tool · due Mon Dec 14 11:59 PM — unsubmitted",
+              "due": "Dec 14"
             }
           ],
           "grades": [
-            {
-              "title": "Biomes Brochure",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Sep 9"
-            },
             {
               "title": "Current Event Post (Dec. 2nd)",
               "score": "100/100",
@@ -1501,13 +1478,6 @@ window.RECAP_DATA = {
               "due": "Sep 11"
             },
             {
-              "title": "TURN IN - Cluster Borders Presentation (Summative)",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Oct 28"
-            },
-            {
               "title": "TURN IN - Coffee Activity",
               "score": "90/100",
               "percent": 90.0,
@@ -1525,20 +1495,15 @@ window.RECAP_DATA = {
               "title": "TURN IN - Our World in Data - Population Growth Activity",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment"
-            },
-            {
-              "title": "TURN IN - Physical Geography of Country Presentation",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Sep 25"
+              "group": "Formative Assessment",
+              "due": ""
             },
             {
               "title": "TURN IN - Political Organizations Vocab Matrix",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment"
+              "group": "Formative Assessment",
+              "due": ""
             },
             {
               "title": "TURN IN - Unit 3 Vocab Matrix",
@@ -1555,13 +1520,6 @@ window.RECAP_DATA = {
               "due": "Sep 25"
             },
             {
-              "title": "Unit 1 Test: Foundations of Geography",
-              "score": "76/100",
-              "percent": 76.0,
-              "group": "Summative Assessment",
-              "due": "Sep 18"
-            },
-            {
               "title": "Unit 1 Vocabulary Matrix",
               "score": "98/100",
               "percent": 98.0,
@@ -1574,20 +1532,6 @@ window.RECAP_DATA = {
               "percent": 87.5,
               "group": "Formative Assessment",
               "due": "Aug 28"
-            },
-            {
-              "title": "Unit 2 TEST",
-              "score": "70/100",
-              "percent": 70.0,
-              "group": "Summative Assessment",
-              "due": "Nov 6"
-            },
-            {
-              "title": "Unit 3 (Population) TEST",
-              "score": "76/100",
-              "percent": 76.0,
-              "group": "Summative Assessment",
-              "due": "Dec 11"
             },
             {
               "title": "Unit 3 Vocab Quiz (population/migration)",
@@ -1616,9 +1560,51 @@ window.RECAP_DATA = {
               "percent": 70.0,
               "group": "Formative Assessment",
               "due": "Sep 18"
+            },
+            {
+              "title": "Biomes Brochure",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Sep 9"
+            },
+            {
+              "title": "TURN IN - Cluster Borders Presentation (Summative)",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Oct 28"
+            },
+            {
+              "title": "TURN IN - Physical Geography of Country Presentation",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Sep 25"
+            },
+            {
+              "title": "Unit 1 Test: Foundations of Geography",
+              "score": "76/100",
+              "percent": 76.0,
+              "group": "Summative Assessment",
+              "due": "Sep 18"
+            },
+            {
+              "title": "Unit 2 TEST",
+              "score": "70/100",
+              "percent": 70.0,
+              "group": "Summative Assessment",
+              "due": "Nov 6"
+            },
+            {
+              "title": "Unit 3 (Population) TEST",
+              "score": "76/100",
+              "percent": 76.0,
+              "group": "Summative Assessment",
+              "due": "Dec 11"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 86.58% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 86.58% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 86.58% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 86.58% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 86.58% unchanged."
         },
         {
           "name": "Biology",
@@ -1628,10 +1614,10 @@ window.RECAP_DATA = {
           "grade": 76.1,
           "work": [
             {
-              "title": "Biology Midterm",
-              "status": "due",
-              "detail": "100 pts · online_quiz · due Tue Dec 15 11:59 PM — unsubmitted",
-              "due": "Dec 15"
+              "title": "Makeup Lab 04: Lights and Photosynthesis",
+              "status": "overdue",
+              "detail": "48 pts · external_tool · not submitted",
+              "due": "Oct 23"
             },
             {
               "title": "Creation Journal Discussion (Journals 1 - 4)",
@@ -1646,10 +1632,10 @@ window.RECAP_DATA = {
               "due": "Oct 30"
             },
             {
-              "title": "Makeup Lab 04: Lights and Photosynthesis",
-              "status": "overdue",
-              "detail": "48 pts · external_tool · not submitted",
-              "due": "Oct 23"
+              "title": "Biology Midterm",
+              "status": "due",
+              "detail": "100 pts · online_quiz · due Tue Dec 15 11:59 PM — unsubmitted",
+              "due": "Dec 15"
             }
           ],
           "grades": [
@@ -1659,13 +1645,6 @@ window.RECAP_DATA = {
               "percent": 25.0,
               "group": "Formative Assessment",
               "due": "Nov 11"
-            },
-            {
-              "title": "Cell Analogy Project",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment",
-              "due": "Sep 23"
             },
             {
               "title": "Cell Organelle Crossword Puzzle",
@@ -1682,32 +1661,11 @@ window.RECAP_DATA = {
               "due": "Sep 25"
             },
             {
-              "title": "Cellular Energy Summative Project",
-              "score": "63/100",
-              "percent": 63.0,
-              "group": "Summative Assessment",
-              "due": "Oct 21"
-            },
-            {
               "title": "Cellular Respiration Venn Diagram (in class)",
               "score": "100/100",
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Oct 16"
-            },
-            {
-              "title": "Creation Journal #7",
-              "score": "9/10",
-              "percent": 90.0,
-              "group": "Summative Assessment",
-              "due": "Nov 10"
-            },
-            {
-              "title": "Creation Journal 10",
-              "score": "10/10",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Dec 9"
             },
             {
               "title": "Creation Journal Discussion (Journals 1 - 4)",
@@ -1717,32 +1675,11 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             },
             {
-              "title": "Creation Journal Entry #8",
-              "score": "5/10",
-              "percent": 50.0,
-              "group": "Summative Assessment",
-              "due": "Nov 13"
-            },
-            {
               "title": "Creation Journals - Unit One",
               "score": "7/40",
               "percent": 17.5,
               "group": "Formative Assessment",
               "due": "Sep 9"
-            },
-            {
-              "title": "Creation Journals 5: Cellular Unit",
-              "score": "5/10",
-              "percent": 50.0,
-              "group": "Summative Assessment",
-              "due": "Sep 30"
-            },
-            {
-              "title": "Creation Journals 6: Cellular Unit",
-              "score": "10/10",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Sep 30"
             },
             {
               "title": "Crime Scene Genetics - Evidence Evaluation",
@@ -1927,18 +1864,67 @@ window.RECAP_DATA = {
               "due": "Nov 13"
             },
             {
-              "title": "Summative Two: Crime Scene Genetics / Forensics Project",
-              "score": "50/100",
-              "percent": 50.0,
-              "group": "Summative Assessment",
-              "due": "Dec 1"
-            },
-            {
               "title": "Unit 1 Lesson 1 - Identifying Variables Assignment",
               "score": "92/100",
               "percent": 92.0,
               "group": "Formative Assessment",
               "due": "Aug 28"
+            },
+            {
+              "title": "Cell Analogy Project",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Summative Assessment",
+              "due": "Sep 23"
+            },
+            {
+              "title": "Cellular Energy Summative Project",
+              "score": "63/100",
+              "percent": 63.0,
+              "group": "Summative Assessment",
+              "due": "Oct 21"
+            },
+            {
+              "title": "Creation Journal #7",
+              "score": "9/10",
+              "percent": 90.0,
+              "group": "Summative Assessment",
+              "due": "Nov 10"
+            },
+            {
+              "title": "Creation Journal 10",
+              "score": "10/10",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Dec 9"
+            },
+            {
+              "title": "Creation Journal Entry #8",
+              "score": "5/10",
+              "percent": 50.0,
+              "group": "Summative Assessment",
+              "due": "Nov 13"
+            },
+            {
+              "title": "Creation Journals 5: Cellular Unit",
+              "score": "5/10",
+              "percent": 50.0,
+              "group": "Summative Assessment",
+              "due": "Sep 30"
+            },
+            {
+              "title": "Creation Journals 6: Cellular Unit",
+              "score": "10/10",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Sep 30"
+            },
+            {
+              "title": "Summative Two: Crime Scene Genetics / Forensics Project",
+              "score": "50/100",
+              "percent": 50.0,
+              "group": "Summative Assessment",
+              "due": "Dec 1"
             },
             {
               "title": "Unit 1 Test: The Nature of Life",
@@ -1962,7 +1948,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 76.1% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 76.1% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 75.82% -> 76.1%. Changed: Unit 3 Test: Continuity of Life 72/100 -> 75/100. Earlier: Fri Dec 11 4:12 PM CT pull: 75.85% -> 75.82%. New grade(s): Lab 07: Genetics 70/100; Lab 08 92/100. Earlier: Fri Dec 11 12:15 PM CT pull: 75.85% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 75.85% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 76.1% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 76.1% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 76.1% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 76.1% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 75.82% -> 76.1%. Changed: Unit 3 Test: Continuity of Life 72/100 -> 75/100. Earlier: Fri Dec 11 4:12 PM CT pull: 75.85% -> 75.82%. New grade(s): Lab 07: Genetics 70/100; Lab 08 92/100. Earlier: Fri Dec 11 12:15 PM CT pull: 75.85% unchanged."
         },
         {
           "name": "English I",
@@ -1971,12 +1957,6 @@ window.RECAP_DATA = {
           "source": "canvas",
           "grade": 81.97,
           "work": [
-            {
-              "title": "Fall Membean Final - SA",
-              "status": "overdue",
-              "detail": "100 pts · none · not submitted",
-              "due": "Dec 10"
-            },
             {
               "title": "Membean Program 5 - FA",
               "status": "overdue",
@@ -1990,18 +1970,6 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             },
             {
-              "title": "Quarter 1 Extra Credit ",
-              "status": "overdue",
-              "detail": "100 pts · on_paper · not submitted",
-              "due": "Sep 30"
-            },
-            {
-              "title": "Quarter 2 Extra Credit ",
-              "status": "overdue",
-              "detail": "100 pts · external_tool · not submitted",
-              "due": "Dec 9"
-            },
-            {
               "title": "Romeo and Juliet Note Packet - FA",
               "status": "overdue",
               "detail": "200 pts · on_paper · not submitted",
@@ -2012,16 +1980,27 @@ window.RECAP_DATA = {
               "status": "due",
               "detail": "100 pts · online_upload · turned in Thu Dec 10 2:26 PM CT — pending review",
               "due": ""
+            },
+            {
+              "title": "Fall Membean Final - SA",
+              "status": "overdue",
+              "detail": "100 pts · none · not submitted",
+              "due": "Dec 10"
+            },
+            {
+              "title": "Quarter 1 Extra Credit ",
+              "status": "overdue",
+              "detail": "100 pts · on_paper · not submitted",
+              "due": "Sep 30"
+            },
+            {
+              "title": "Quarter 2 Extra Credit ",
+              "status": "overdue",
+              "detail": "100 pts · external_tool · not submitted",
+              "due": "Dec 9"
             }
           ],
           "grades": [
-            {
-              "title": "APA Research Paper - SA",
-              "score": "148/200",
-              "percent": 74.0,
-              "group": "Summative Assessment",
-              "due": "Nov 18"
-            },
             {
               "title": "APA Research Paper Outine - FA",
               "score": "50/100",
@@ -2100,27 +2079,6 @@ window.RECAP_DATA = {
               "due": "Oct 7"
             },
             {
-              "title": "Q1 Membean Quiz 1 ",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment",
-              "due": "Sep 3"
-            },
-            {
-              "title": "Q1 Membean Quiz 2",
-              "score": "95/100",
-              "percent": 95.0,
-              "group": "Summative Assessment",
-              "due": "Sep 17"
-            },
-            {
-              "title": "Q1 Membean Quiz 3 ",
-              "score": "93/100",
-              "percent": 93.0,
-              "group": "Summative Assessment",
-              "due": "Oct 1"
-            },
-            {
               "title": "Q2 Membean Program 1 - FA",
               "score": "50/100",
               "percent": 50.0,
@@ -2135,20 +2093,6 @@ window.RECAP_DATA = {
               "due": "Oct 28"
             },
             {
-              "title": "Q2 Membean Quiz 1 - SA",
-              "score": "90/100",
-              "percent": 90.0,
-              "group": "Summative Assessment",
-              "due": "Oct 29"
-            },
-            {
-              "title": "Q2 Membean Quiz 2 - SA",
-              "score": "97/100",
-              "percent": 97.0,
-              "group": "Summative Assessment",
-              "due": "Nov 19"
-            },
-            {
               "title": "Q4 Membean Program 4 - FA",
               "score": "50/50",
               "percent": 100.0,
@@ -2158,12 +2102,14 @@ window.RECAP_DATA = {
             {
               "title": "Research Paper Sources - reminder only - see information below ",
               "score": "0/0",
+              "percent": null,
               "group": "Formative Assessment",
               "due": "Oct 29"
             },
             {
               "title": "Research Paper Topic due ",
               "score": "0/0",
+              "percent": null,
               "group": "Formative Assessment",
               "due": "Oct 19"
             },
@@ -2180,20 +2126,6 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Oct 29"
-            },
-            {
-              "title": "Romeo and Juliet Test - SA ",
-              "score": "166/200",
-              "percent": 83.0,
-              "group": "Summative Assessment",
-              "due": "Dec 3"
-            },
-            {
-              "title": "SKDM Assessment ",
-              "score": "70/100",
-              "percent": 70.0,
-              "group": "Summative Assessment",
-              "due": "Aug 24"
             },
             {
               "title": "SKDM Reflection ",
@@ -2231,25 +2163,11 @@ window.RECAP_DATA = {
               "due": "Sep 30"
             },
             {
-              "title": "TKAM Ch. 8-12 In-Class Essay ",
-              "score": "65/100",
-              "percent": 65.0,
-              "group": "Summative Assessment",
-              "due": "Sep 10"
-            },
-            {
               "title": "TKAM Literature Circle ",
               "score": "200/200",
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Sep 14"
-            },
-            {
-              "title": "TKAM Novel Test ",
-              "score": "134/200",
-              "percent": 67.0,
-              "group": "Summative Assessment",
-              "due": "Oct 5"
             },
             {
               "title": "TKAM Post-Reading Reflection",
@@ -2264,15 +2182,86 @@ window.RECAP_DATA = {
               "percent": 95.0,
               "group": "Formative Assessment",
               "due": "Sep 9"
+            },
+            {
+              "title": "APA Research Paper - SA",
+              "score": "148/200",
+              "percent": 74.0,
+              "group": "Summative Assessment",
+              "due": "Nov 18"
+            },
+            {
+              "title": "Q1 Membean Quiz 1 ",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Summative Assessment",
+              "due": "Sep 3"
+            },
+            {
+              "title": "Q1 Membean Quiz 2",
+              "score": "95/100",
+              "percent": 95.0,
+              "group": "Summative Assessment",
+              "due": "Sep 17"
+            },
+            {
+              "title": "Q1 Membean Quiz 3 ",
+              "score": "93/100",
+              "percent": 93.0,
+              "group": "Summative Assessment",
+              "due": "Oct 1"
+            },
+            {
+              "title": "Q2 Membean Quiz 1 - SA",
+              "score": "90/100",
+              "percent": 90.0,
+              "group": "Summative Assessment",
+              "due": "Oct 29"
+            },
+            {
+              "title": "Q2 Membean Quiz 2 - SA",
+              "score": "97/100",
+              "percent": 97.0,
+              "group": "Summative Assessment",
+              "due": "Nov 19"
+            },
+            {
+              "title": "Romeo and Juliet Test - SA ",
+              "score": "166/200",
+              "percent": 83.0,
+              "group": "Summative Assessment",
+              "due": "Dec 3"
+            },
+            {
+              "title": "SKDM Assessment ",
+              "score": "70/100",
+              "percent": 70.0,
+              "group": "Summative Assessment",
+              "due": "Aug 24"
+            },
+            {
+              "title": "TKAM Ch. 8-12 In-Class Essay ",
+              "score": "65/100",
+              "percent": 65.0,
+              "group": "Summative Assessment",
+              "due": "Sep 10"
+            },
+            {
+              "title": "TKAM Novel Test ",
+              "score": "134/200",
+              "percent": 67.0,
+              "group": "Summative Assessment",
+              "due": "Oct 5"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 81.97% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 81.97% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 81.97% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 4:54 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 81.97% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 81.97% unchanged."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Sun Dec 13 12:04 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 97.3). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
         "Sun Dec 13 4:12 AM CT refresh: live Canvas unchanged (Apologetics 84.74, Graphic Design 97.3; Graphic Design 12/8-12/11 and 2nd Quarter Project show as past due on Canvas, paper turn-in). Ethos not re-pulled this run (no browser; the Dec 11 3:47 PM CT attempt was logged out); Ethos grades and rows kept from the last good live Ethos pull (Thu Dec 10 3:55 PM CT).",
         "Sun Dec 13 12:06 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 97.3). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Thu Dec 10 3:55 PM CT; Ethos not reachable from this automated run).",
         "Sat Dec 12 8:03 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 97.3). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
@@ -4147,34 +4136,6 @@ window.RECAP_DATA = {
               "due": "Oct 23"
             },
             {
-              "title": "Summative - Sort and Defend (General vs. Special Revelation)",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment",
-              "due": "Nov 10"
-            },
-            {
-              "title": "Summative Exam - The Case for Theism",
-              "score": "60/100",
-              "percent": 60.0,
-              "group": "Summative Assessment",
-              "due": "Dec 14"
-            },
-            {
-              "title": "Summative Exam - The Case for Truth",
-              "score": "66/100",
-              "percent": 66.0,
-              "group": "Summative Assessment",
-              "due": "Oct 9"
-            },
-            {
-              "title": "Summative Project - Spider Web of Beliefs Overall Grade",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Oct 9"
-            },
-            {
               "title": "Surrounded Simulation Post-Survey",
               "score": "100/100",
               "percent": 100.0,
@@ -4210,20 +4171,6 @@ window.RECAP_DATA = {
               "due": "Oct 2"
             },
             {
-              "title": "Unit 1 Summative Quiz (Essay)",
-              "score": "70/100",
-              "percent": 70.0,
-              "group": "Summative Assessment",
-              "due": "Sep 28"
-            },
-            {
-              "title": "Unit 4 Summative Quiz (Memory Section & Essay)",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment",
-              "due": "Dec 9"
-            },
-            {
               "title": "Video Quiz: Is there Meaning to Life?",
               "score": "100/100",
               "percent": 100.0,
@@ -4257,9 +4204,51 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Aug 28"
+            },
+            {
+              "title": "Summative - Sort and Defend (General vs. Special Revelation)",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Summative Assessment",
+              "due": "Nov 10"
+            },
+            {
+              "title": "Summative Exam - The Case for Theism",
+              "score": "60/100",
+              "percent": 60.0,
+              "group": "Summative Assessment",
+              "due": "Dec 14"
+            },
+            {
+              "title": "Summative Exam - The Case for Truth",
+              "score": "66/100",
+              "percent": 66.0,
+              "group": "Summative Assessment",
+              "due": "Oct 9"
+            },
+            {
+              "title": "Summative Project - Spider Web of Beliefs Overall Grade",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Oct 9"
+            },
+            {
+              "title": "Unit 1 Summative Quiz (Essay)",
+              "score": "70/100",
+              "percent": 70.0,
+              "group": "Summative Assessment",
+              "due": "Sep 28"
+            },
+            {
+              "title": "Unit 4 Summative Quiz (Memory Section & Essay)",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Summative Assessment",
+              "due": "Dec 9"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 5:20 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 86.66% -> 84.74%. New grade(s): Summative Exam - The Case for Theism 60/100. Earlier: Fri Dec 11 8:08 AM CT pull: 86.66% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 84.74% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 84.74% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 5:20 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 84.74% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 86.66% -> 84.74%. New grade(s): Summative Exam - The Case for Theism 60/100."
         },
         {
           "name": "Graphic Design",
@@ -4395,7 +4384,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Sun Dec 13 8:05 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 5:20 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 8:08 AM CT pull: 97.3% unchanged."
+          "note": "Sun Dec 13 12:04 PM CT pull: 97.3% unchanged. Earlier: Sun Dec 13 8:05 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 8:03 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 4:03 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 12:11 PM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 8:07 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 4:05 AM CT pull: 97.3% unchanged. Earlier: Sat Dec 12 12:04 AM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 8:06 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 5:20 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 4:12 PM CT pull: 97.3% unchanged. Earlier: Fri Dec 11 12:15 PM CT pull: 97.3% unchanged."
         }
       ],
       "ethos_status": "ok",
