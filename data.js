@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Monday, Dec 14, 2026 · 12:08 AM CT",
+  "updated": "Monday, Dec 14, 2026 · 4:08 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Mon Dec 14 4:08 AM CT check (live Canvas, observer data filtered to Olen): Algebra I 30.71 -> 32.39 (Chapter 4 Test Review posted 10/20, Unit 4 Test 48/100, Station Rotation Review 0/20); other grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 32.39, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.81. Coming up: World Geography Semester 1 Exam Mon Dec 14; Biology Midterm Tue Dec 15.",
         "Mon Dec 14 12:09 AM CT check (live Canvas, observer data filtered to Olen): English I 81.97 -> 81.81 (Romeo and Juliet Note Packet posted 160/200); other grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.81. Coming up: World Geography Semester 1 Exam Mon Dec 14; Biology Midterm Tue Dec 15.",
         "Sun Dec 13 4:13 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.97. Work lists refreshed from live assignments.",
         "Sun Dec 13 12:04 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 30.71, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.97. Work lists refreshed from live assignments.",
@@ -147,13 +148,15 @@ window.RECAP_DATA = {
               "title": "Exile and Hope Group Work",
               "score": "5/5",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)"
+              "group": "Formative Assessment (GB)",
+              "due": ""
             },
             {
               "title": "Exile and Hope: Exit Ticket",
               "score": "4/4",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)"
+              "group": "Formative Assessment (GB)",
+              "due": ""
             },
             {
               "title": "Exit Ticket Exodus 19 40",
@@ -207,7 +210,8 @@ window.RECAP_DATA = {
             {
               "title": "Individual Jigsaw: Leviticus",
               "score": "94/0",
-              "group": "Formative Assessment (GB)"
+              "group": "Formative Assessment (GB)",
+              "due": ""
             },
             {
               "title": "Jerusalem Falls",
@@ -408,13 +412,15 @@ window.RECAP_DATA = {
               "title": "The North Falls",
               "score": "5/5",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)"
+              "group": "Formative Assessment (GB)",
+              "due": ""
             },
             {
               "title": "The North Falls: Exit Ticket",
               "score": "4/4",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)"
+              "group": "Formative Assessment (GB)",
+              "due": ""
             },
             {
               "title": "Thursday Choice Board: Turn-In",
@@ -466,7 +472,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 87.92% unchanged."
+          "note": "Mon Dec 14 4:08 AM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -484,18 +490,18 @@ window.RECAP_DATA = {
               "due": "Aug 24"
             },
             {
-              "title": "Brave Part 2",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Sep 22"
-            },
-            {
               "title": "Brave part 1",
               "score": "100/100",
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 15"
+            },
+            {
+              "title": "Brave Part 2",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Sep 22"
             },
             {
               "title": "Last Surrender part 1",
@@ -510,13 +516,6 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 8"
-            },
-            {
-              "title": "National Anthem Part 4",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 25"
             },
             {
               "title": "National Anthem part 1",
@@ -540,11 +539,11 @@ window.RECAP_DATA = {
               "due": "Sep 10"
             },
             {
-              "title": "Program Run-Through 3",
+              "title": "National Anthem Part 4",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Oct 30"
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 25"
             },
             {
               "title": "Program Run-through 2",
@@ -552,6 +551,13 @@ window.RECAP_DATA = {
               "percent": 98.0,
               "group": "Formative Assessment (GB)",
               "due": "Oct 23"
+            },
+            {
+              "title": "Program Run-Through 3",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Oct 30"
             },
             {
               "title": "Run-through of Program",
@@ -701,14 +707,14 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 96.88% unchanged."
+          "note": "Mon Dec 14 4:08 AM CT pull: 96.88% unchanged."
         },
         {
           "name": "Algebra I",
           "teacher": "Seegers",
           "period": "P4",
           "source": "canvas",
-          "grade": 30.71,
+          "grade": 32.39,
           "work": [
             {
               "title": "2.2 Delta Math HW",
@@ -727,12 +733,6 @@ window.RECAP_DATA = {
               "status": "overdue",
               "detail": "20 pts · external_tool · not submitted",
               "due": "Oct 5"
-            },
-            {
-              "title": "Chapter 4 Test Review",
-              "status": "overdue",
-              "detail": "20 pts · on_paper · not submitted",
-              "due": "Dec 10"
             },
             {
               "title": "Direct Variation Homework",
@@ -772,15 +772,9 @@ window.RECAP_DATA = {
             },
             {
               "title": "Station Rotation Review ",
-              "status": "overdue",
-              "detail": "20 pts · on_paper · not submitted",
+              "status": "zero",
+              "detail": "0/20",
               "due": "Nov 19"
-            },
-            {
-              "title": "Unit 4 Test: Applying Linear Relationships",
-              "status": "overdue",
-              "detail": "100 pts · none · not submitted",
-              "due": "Dec 10"
             }
           ],
           "grades": [
@@ -825,6 +819,13 @@ window.RECAP_DATA = {
               "percent": 15.0,
               "group": "Summative Assessment (GB)",
               "due": "Oct 7"
+            },
+            {
+              "title": "Chapter 4 Test Review",
+              "score": "10/20",
+              "percent": 50.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Dec 10"
             },
             {
               "title": "Delta Classwork 12/3 and 12/4",
@@ -904,6 +905,13 @@ window.RECAP_DATA = {
               "due": "Oct 19"
             },
             {
+              "title": "Station Rotation Review ",
+              "score": "0/20",
+              "percent": 0.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Nov 19"
+            },
+            {
               "title": "Unit 3 Part 1 Test",
               "score": "32/100",
               "percent": 32.0,
@@ -916,9 +924,16 @@ window.RECAP_DATA = {
               "percent": 49.0,
               "group": "Summative Assessment (GB)",
               "due": "Nov 19"
+            },
+            {
+              "title": "Unit 4 Test: Applying Linear Relationships",
+              "score": "48/100",
+              "percent": 48.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 10"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 30.71% unchanged."
+          "note": "Mon Dec 14 4:08 AM CT pull: 32.39% (was 30.71%)."
         },
         {
           "name": "German I",
@@ -1019,13 +1034,6 @@ window.RECAP_DATA = {
               "due": "Sep 4"
             },
             {
-              "title": "HW in Workbook sept 16",
-              "score": "9/10",
-              "percent": 90.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Sep 16"
-            },
-            {
               "title": "Haben and Sein ",
               "score": "4.5/5",
               "percent": 90.0,
@@ -1045,6 +1053,13 @@ window.RECAP_DATA = {
               "percent": 95.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 11"
+            },
+            {
+              "title": "HW in Workbook sept 16",
+              "score": "9/10",
+              "percent": 90.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Sep 16"
             },
             {
               "title": "Intro Packet and count to 20 ",
@@ -1187,18 +1202,18 @@ window.RECAP_DATA = {
               "due": "Oct 7"
             },
             {
-              "title": "WB Seiten 34-36 (FA) ",
-              "score": "18/20",
-              "percent": 90.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Nov 17"
-            },
-            {
               "title": "Watch Video - Write a summary of 10 things about the family ",
               "score": "20/20",
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Oct 16"
+            },
+            {
+              "title": "WB Seiten 34-36 (FA) ",
+              "score": "18/20",
+              "percent": 90.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Nov 17"
             },
             {
               "title": "Workbook 11-19 (FA) ",
@@ -1215,18 +1230,18 @@ window.RECAP_DATA = {
               "due": "Nov 3"
             },
             {
-              "title": "Workbook Kap 2 pages  13-14 (FA) ",
-              "score": "10/10",
-              "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Sep 30"
-            },
-            {
               "title": "Workbook for the week - ",
               "score": "30/30",
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 22"
+            },
+            {
+              "title": "Workbook Kap 2 pages  13-14 (FA) ",
+              "score": "10/10",
+              "percent": 100.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Sep 30"
             },
             {
               "title": "Workbook page 15 Ex. 3 ",
@@ -1236,7 +1251,7 @@ window.RECAP_DATA = {
               "due": "Oct 2"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 89.51% unchanged."
+          "note": "Mon Dec 14 4:08 AM CT pull: 89.51% unchanged."
         },
         {
           "name": "World Geography",
@@ -1382,7 +1397,8 @@ window.RECAP_DATA = {
               "title": "TURN IN - Our World in Data - Population Growth Activity",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)"
+              "group": "Formative Assessment (GB)",
+              "due": ""
             },
             {
               "title": "TURN IN - Physical Geography of Country Presentation",
@@ -1395,7 +1411,8 @@ window.RECAP_DATA = {
               "title": "TURN IN - Political Organizations Vocab Matrix",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)"
+              "group": "Formative Assessment (GB)",
+              "due": ""
             },
             {
               "title": "TURN IN - Unit 3 Vocab Matrix",
@@ -1475,7 +1492,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 86.58% unchanged."
+          "note": "Mon Dec 14 4:08 AM CT pull: 86.58% unchanged."
         },
         {
           "name": "Biology",
@@ -1609,20 +1626,6 @@ window.RECAP_DATA = {
               "due": "Nov 20"
             },
             {
-              "title": "DNA Replication Activity Exit Ticket",
-              "score": "90/100",
-              "percent": 90.0,
-              "group": "Formative Assessment",
-              "due": "Oct 27"
-            },
-            {
-              "title": "DNA Synthesis - From Gene to Protein Pivot (FA)",
-              "score": "0/55",
-              "percent": 0.0,
-              "group": "Formative Assessment",
-              "due": "Oct 30"
-            },
-            {
               "title": "Design a Molecule (in class)",
               "score": "100/100",
               "percent": 100.0,
@@ -1635,6 +1638,20 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Nov 6"
+            },
+            {
+              "title": "DNA Replication Activity Exit Ticket",
+              "score": "90/100",
+              "percent": 90.0,
+              "group": "Formative Assessment",
+              "due": "Oct 27"
+            },
+            {
+              "title": "DNA Synthesis - From Gene to Protein Pivot (FA)",
+              "score": "0/55",
+              "percent": 0.0,
+              "group": "Formative Assessment",
+              "due": "Oct 30"
             },
             {
               "title": "Enzymatic!",
@@ -1819,7 +1836,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 76.1% unchanged."
+          "note": "Mon Dec 14 4:08 AM CT pull: 76.1% unchanged."
         },
         {
           "name": "English I",
@@ -1861,6 +1878,13 @@ window.RECAP_DATA = {
           ],
           "grades": [
             {
+              "title": "Act 1, Scenes 1-3 - FA",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Oct 22"
+            },
+            {
               "title": "APA Research Paper - SA",
               "score": "148/200",
               "percent": 74.0,
@@ -1880,13 +1904,6 @@ window.RECAP_DATA = {
               "percent": 68.0,
               "group": "Formative Assessment (GB)",
               "due": "Nov 11"
-            },
-            {
-              "title": "Act 1, Scenes 1-3 - FA",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Oct 22"
             },
             {
               "title": "Membean Program 3 - FA",
@@ -2124,13 +2141,14 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 81.81% (was 81.97%)."
+          "note": "Mon Dec 14 4:08 AM CT pull: 81.81% unchanged."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Mon Dec 14 4:08 AM CT check (live Canvas): Apologetics 84.74 and Graphic Design 97.3 unchanged. Graphic Design 12/8-12/11 and 2nd Quarter Project still not submitted (due Dec 11). Ethos not refreshed this run; Ethos grades below are from the last good pull (Thu Dec 10 3:55 PM CT).",
         "Mon Dec 14 12:09 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 97.3). Ethos not re-pulled this run (no browser/secure sign-in available); Ethos grades and rows kept from the last good live Ethos pull (Thu Dec 10 3:55 PM CT).",
         "Sun Dec 13 12:04 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 97.3). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
         "Sun Dec 13 4:12 AM CT refresh: live Canvas unchanged (Apologetics 84.74, Graphic Design 97.3; Graphic Design 12/8-12/11 and 2nd Quarter Project show as past due on Canvas, paper turn-in). Ethos not re-pulled this run (no browser; the Dec 11 3:47 PM CT attempt was logged out); Ethos grades and rows kept from the last good live Ethos pull (Thu Dec 10 3:55 PM CT).",
@@ -4088,7 +4106,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 84.74% unchanged."
+          "note": "Mon Dec 14 4:08 AM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4224,7 +4242,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Mon Dec 14 12:08 AM CT pull: 97.3% unchanged."
+          "note": "Mon Dec 14 4:08 AM CT pull: 97.3% unchanged."
         }
       ],
       "ethos_status": "ok",
