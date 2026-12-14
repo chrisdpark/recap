@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Monday, Dec 14, 2026 · 4:08 PM CT",
+  "updated": "Monday, Dec 14, 2026 · 4:55 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Mon Dec 14 4:55 PM CT check (live Canvas, observer data filtered to Olen): grade changes: English I 83.32 -> 83.93. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Coming up: Biology Midterm (Proctored) due Tue Dec 15 11:59 PM; World Geography Semester 1 Exam (Proctored) due Thu Dec 17 11:59 PM; Algebra I semester exam Friday morning (review sessions Tue 11:15 AM and 2:15 PM, Thu 11:30 AM). New Algebra I announcement today (exam review packet and review session schedule). No new inbox messages.",
         "Mon Dec 14 4:08 PM CT check (live Canvas, observer data filtered to Olen): grade changes: Intro to Worship Culture 96.88 -> 98.4, World Geography 86.58 -> 89.66, English I 82.82 -> 83.32. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.32. Work lists refreshed from live assignments.",
         "Mon Dec 14 12:05 PM CT check (live Canvas, observer data filtered to Olen): grade changes: German I 89.51 -> 86.13. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 32.39, German I 86.13, World Geography 86.58, Biology 76.1, English I 82.82. Work lists refreshed from live assignments.",
         "Mon Dec 14 8:04 AM CT check (live Canvas, observer data filtered to Olen): English I 81.81 -> 82.82 (Fall Membean Final graded 100/100; Quarter 2 Extra Credit now excused). Other grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 32.39, German I 89.51, World Geography 86.58, Biology 76.1, English I 82.82. Coming up: World Geography Semester 1 Exam today Mon Dec 14; Biology Midterm Tue Dec 15.",
@@ -1884,7 +1885,7 @@ window.RECAP_DATA = {
           "teacher": "MacAllister",
           "period": "P8",
           "source": "canvas",
-          "grade": 83.32,
+          "grade": 83.93,
           "work": [
             {
               "title": "Quarter 1 Extra Credit ",
@@ -2175,7 +2176,7 @@ window.RECAP_DATA = {
               "due": "Oct 5"
             }
           ],
-          "note": "Mon Dec 14 4:08 PM CT pull: 82.82% -> 83.32%. New grade(s): Membean Program 5 - FA 45/50; Q2 Membean Program 6 50/50. Earlier: Mon Dec 14 12:05 PM CT pull: 82.82% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 82.82% (was 81.81%)."
+          "note": "Mon Dec 14 4:55 PM CT pull: 83.32% -> 83.93%. Earlier: Mon Dec 14 4:08 PM CT pull: 82.82% -> 83.32%. New grade(s): Membean Program 5 - FA 45/50; Q2 Membean Program 6 50/50. Earlier: Mon Dec 14 12:05 PM CT pull: 82.82% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 82.82% (was 81.81%)."
         }
       ]
     },
