@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Monday, Dec 14, 2026 · 12:05 PM CT",
+  "updated": "Monday, Dec 14, 2026 · 4:08 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Mon Dec 14 4:08 PM CT check (live Canvas, observer data filtered to Olen): grade changes: Intro to Worship Culture 96.88 -> 98.4, World Geography 86.58 -> 89.66, English I 82.82 -> 83.32. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.32. Work lists refreshed from live assignments.",
         "Mon Dec 14 12:05 PM CT check (live Canvas, observer data filtered to Olen): grade changes: German I 89.51 -> 86.13. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 32.39, German I 86.13, World Geography 86.58, Biology 76.1, English I 82.82. Work lists refreshed from live assignments.",
         "Mon Dec 14 8:04 AM CT check (live Canvas, observer data filtered to Olen): English I 81.81 -> 82.82 (Fall Membean Final graded 100/100; Quarter 2 Extra Credit now excused). Other grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 32.39, German I 89.51, World Geography 86.58, Biology 76.1, English I 82.82. Coming up: World Geography Semester 1 Exam today Mon Dec 14; Biology Midterm Tue Dec 15.",
         "Mon Dec 14 4:08 AM CT check (live Canvas, observer data filtered to Olen): Algebra I 30.71 -> 32.39 (Chapter 4 Test Review posted 10/20, Unit 4 Test 48/100, Station Rotation Review 0/20); other grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 96.88, Algebra I 32.39, German I 89.51, World Geography 86.58, Biology 76.1, English I 81.81. Coming up: World Geography Semester 1 Exam Mon Dec 14; Biology Midterm Tue Dec 15.",
@@ -464,16 +465,30 @@ window.RECAP_DATA = {
               "due": "Sep 16"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 87.92% unchanged."
+          "note": "Mon Dec 14 4:08 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
           "teacher": "Titus",
           "period": "P3",
           "source": "canvas",
-          "grade": 96.88,
+          "grade": 98.4,
           "work": [],
           "grades": [
+            {
+              "title": "1/3 Solo",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Dec 9"
+            },
+            {
+              "title": "Begin Solos",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Dec 4"
+            },
             {
               "title": "Binder",
               "score": "100/100",
@@ -494,6 +509,27 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 15"
+            },
+            {
+              "title": "Drummer Boy",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Nov 20"
+            },
+            {
+              "title": "Joy",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Nov 17"
+            },
+            {
+              "title": "Jubilee Runthrough",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Dec 1"
             },
             {
               "title": "Last Surrender part 1",
@@ -531,6 +567,13 @@ window.RECAP_DATA = {
               "due": "Sep 10"
             },
             {
+              "title": "Noel",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Nov 18"
+            },
+            {
               "title": "Program Run-Through 3",
               "score": "100/100",
               "percent": 100.0,
@@ -557,6 +600,13 @@ window.RECAP_DATA = {
               "percent": 95.0,
               "group": "Formative Assessment (GB)",
               "due": "Oct 28"
+            },
+            {
+              "title": "Sight-Singing 10",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Nov 18"
             },
             {
               "title": "Sight-Singing 2",
@@ -678,6 +728,20 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             },
             {
+              "title": "Jubilee",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Dec 2"
+            },
+            {
+              "title": "Jubilee Teardown",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Dec 2"
+            },
+            {
               "title": "National Anthem Part 4",
               "score": "100/100",
               "percent": 100.0,
@@ -697,9 +761,16 @@ window.RECAP_DATA = {
               "percent": 85.0,
               "group": "Summative Assessment (GB)",
               "due": "Oct 13"
+            },
+            {
+              "title": "Veteran's Day Performance",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Dec 10"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 96.88% unchanged."
+          "note": "Mon Dec 14 4:08 PM CT pull: 96.88% -> 98.4%. New grade(s): 1/3 Solo 100/100; Begin Solos 100/100; Drummer Boy 100/100; Joy 100/100; Jubilee Runthrough 100/100; Noel 100/100; Jubilee 100/100; Jubilee Teardown 100/100; Veteran's Day Performance 100/100. Earlier: Mon Dec 14 12:05 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 96.88% unchanged."
         },
         {
           "name": "Algebra I",
@@ -919,7 +990,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 32.39% unchanged."
+          "note": "Mon Dec 14 4:08 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1244,33 +1315,15 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 89.51% -> 86.13%. New grade(s): Written Portion of the Final 78/100. Earlier: Mon Dec 14 8:04 AM CT pull: 89.51% unchanged."
+          "note": "Mon Dec 14 4:08 PM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 89.51% -> 86.13%. New grade(s): Written Portion of the Final 78/100. Earlier: Mon Dec 14 8:04 AM CT pull: 89.51% unchanged."
         },
         {
           "name": "World Geography",
           "teacher": "Callahan",
           "period": "P6",
           "source": "canvas",
-          "grade": 86.58,
+          "grade": 89.66,
           "work": [
-            {
-              "title": "Current Event Post (Dec. 9th)",
-              "status": "due",
-              "detail": "100 pts · online_text_entry · turned in Fri Dec 11 10:31 AM CT — pending review",
-              "due": ""
-            },
-            {
-              "title": "Current Event Post Nov. 11th",
-              "status": "due",
-              "detail": "100 pts · online_text_entry · turned in Fri Nov 13 9:56 AM CT — pending review",
-              "due": ""
-            },
-            {
-              "title": "Oct. 21st Current Event Post",
-              "status": "zero",
-              "detail": "0/100",
-              "due": "Oct 23"
-            },
             {
               "title": "TURN IN - Developing vs Developed STATS Presentation",
               "status": "due",
@@ -1284,22 +1337,16 @@ window.RECAP_DATA = {
               "due": ""
             },
             {
-              "title": "TURN IN - Frisco Analysis Questions",
-              "status": "overdue",
-              "detail": "100 pts · online_url · online_upload · not submitted",
-              "due": "Dec 2"
-            },
-            {
               "title": "TURN IN - MIGRATION ACTIVITY",
               "status": "due",
               "detail": "100 pts · online_url · online_upload · turned in Fri Dec 4 12:56 PM CT — pending review",
               "due": ""
             },
             {
-              "title": "Semester 1 Exam",
+              "title": "Semester 1 Exam (Proctored)",
               "status": "due",
-              "detail": "100 pts · external_tool · due Mon Dec 14 11:59 PM — unsubmitted",
-              "due": "Dec 14"
+              "detail": "100 pts · external_tool · due Thu Dec 17 11:59 PM — unsubmitted",
+              "due": "Dec 17"
             }
           ],
           "grades": [
@@ -1311,18 +1358,25 @@ window.RECAP_DATA = {
               "due": "Dec 4"
             },
             {
+              "title": "Current Event Post (Dec. 9th)",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Dec 11"
+            },
+            {
+              "title": "Current Event Post Nov. 11th",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Nov 13"
+            },
+            {
               "title": "Nov. 18th Current Event Post",
               "score": "100/100",
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Nov 20"
-            },
-            {
-              "title": "Oct. 21st Current Event Post",
-              "score": "0/100",
-              "percent": 0.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Oct 23"
             },
             {
               "title": "October 7th Current Event Post",
@@ -1473,13 +1527,13 @@ window.RECAP_DATA = {
             },
             {
               "title": "Unit 3 (Population) TEST",
-              "score": "76/100",
-              "percent": 76.0,
+              "score": "84/100",
+              "percent": 84.0,
               "group": "Summative Assessment (GB)",
               "due": "Dec 11"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 86.58% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 86.58% unchanged."
+          "note": "Mon Dec 14 4:08 PM CT pull: 86.58% -> 89.66%. New grade(s): Current Event Post (Dec. 9th) 100/100; Current Event Post Nov. 11th 100/100. Earlier: Mon Dec 14 12:05 PM CT pull: 86.58% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 86.58% unchanged."
         },
         {
           "name": "Biology",
@@ -1823,27 +1877,15 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 76.1% unchanged."
+          "note": "Mon Dec 14 4:08 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 76.1% unchanged."
         },
         {
           "name": "English I",
           "teacher": "MacAllister",
           "period": "P8",
           "source": "canvas",
-          "grade": 82.82,
+          "grade": 83.32,
           "work": [
-            {
-              "title": "Membean Program 5 - FA",
-              "status": "overdue",
-              "detail": "50 pts · none · not submitted",
-              "due": "Dec 2"
-            },
-            {
-              "title": "Q2 Membean Program 6",
-              "status": "overdue",
-              "detail": "50 pts · none · not submitted",
-              "due": "Dec 9"
-            },
             {
               "title": "Quarter 1 Extra Credit ",
               "status": "overdue",
@@ -1852,13 +1894,6 @@ window.RECAP_DATA = {
             }
           ],
           "grades": [
-            {
-              "title": "APA Research Paper Outine - FA",
-              "score": "50/100",
-              "percent": 50.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Oct 29"
-            },
             {
               "title": "APA Research Paper Rough Draft - FA",
               "score": "68/100",
@@ -1879,6 +1914,13 @@ window.RECAP_DATA = {
               "percent": 85.0,
               "group": "Formative Assessment (GB)",
               "due": "Nov 11"
+            },
+            {
+              "title": "Membean Program 5 - FA",
+              "score": "45/50",
+              "percent": 90.0,
+              "group": "Formative Assessment",
+              "due": "Dec 2"
             },
             {
               "title": "Q1 Membean Program 1 ",
@@ -1942,6 +1984,13 @@ window.RECAP_DATA = {
               "percent": 90.0,
               "group": "Formative Assessment (GB)",
               "due": "Oct 28"
+            },
+            {
+              "title": "Q2 Membean Program 6",
+              "score": "50/50",
+              "percent": 100.0,
+              "group": "Formative Assessment",
+              "due": "Dec 9"
             },
             {
               "title": "Q4 Membean Program 4 - FA",
@@ -2126,13 +2175,14 @@ window.RECAP_DATA = {
               "due": "Oct 5"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 82.82% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 82.82% (was 81.81%)."
+          "note": "Mon Dec 14 4:08 PM CT pull: 82.82% -> 83.32%. New grade(s): Membean Program 5 - FA 45/50; Q2 Membean Program 6 50/50. Earlier: Mon Dec 14 12:05 PM CT pull: 82.82% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 82.82% (was 81.81%)."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Mon Dec 14 4:08 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
         "Mon Dec 14 12:05 PM CT check: live Canvas changed (Graphic Design 97.3 -> 96.8) (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
         "Mon Dec 14 8:04 AM CT check (live Canvas): Apologetics 84.74 and Graphic Design 97.3 unchanged. Graphic Design 12/8-12/11 and 2nd Quarter Project still not submitted (due Dec 11). Ethos not refreshed this run; Ethos grades below are from the last good pull (Thu Dec 10 3:55 PM CT).",
         "Mon Dec 14 4:08 AM CT check (live Canvas): Apologetics 84.74 and Graphic Design 97.3 unchanged. Graphic Design 12/8-12/11 and 2nd Quarter Project still not submitted (due Dec 11). Ethos not refreshed this run; Ethos grades below are from the last good pull (Thu Dec 10 3:55 PM CT).",
@@ -4093,7 +4143,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 84.74% unchanged."
+          "note": "Mon Dec 14 4:08 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4230,7 +4280,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Mon Dec 14 12:05 PM CT pull: 97.3% -> 96.8%. New grade(s): 12/8-12/11 100/100; 2nd Quarter Project 93/100. Earlier: Mon Dec 14 8:04 AM CT pull: 97.3% unchanged."
+          "note": "Mon Dec 14 4:08 PM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 97.3% -> 96.8%. New grade(s): 12/8-12/11 100/100; 2nd Quarter Project 93/100. Earlier: Mon Dec 14 8:04 AM CT pull: 97.3% unchanged."
         }
       ],
       "ethos_status": "ok",
