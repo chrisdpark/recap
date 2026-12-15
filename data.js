@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Monday, Dec 14, 2026 · 8:09 PM CT",
+  "updated": "Tuesday, Dec 15, 2026 · 12:05 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Tue Dec 15 12:05 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Work lists refreshed from live assignments.",
         "Mon Dec 14 8:09 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Work lists refreshed from live assignments.",
         "Mon Dec 14 4:55 PM CT check (live Canvas, observer data filtered to Olen): grade changes: English I 83.32 -> 83.93. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Coming up: Biology Midterm (Proctored) due Tue Dec 15 11:59 PM; World Geography Semester 1 Exam (Proctored) due Thu Dec 17 11:59 PM; Algebra I semester exam Friday morning (review sessions Tue 11:15 AM and 2:15 PM, Thu 11:30 AM). New Algebra I announcement today (exam review packet and review session schedule). No new inbox messages.",
         "Mon Dec 14 4:08 PM CT check (live Canvas, observer data filtered to Olen): grade changes: Intro to Worship Culture 96.88 -> 98.4, World Geography 86.58 -> 89.66, English I 82.82 -> 83.32. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.32. Work lists refreshed from live assignments.",
@@ -467,7 +468,7 @@ window.RECAP_DATA = {
               "due": "Sep 16"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 87.92% unchanged."
+          "note": "Tue Dec 15 12:05 AM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -772,7 +773,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 98.4% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 96.88% -> 98.4%. New grade(s): 1/3 Solo 100/100; Begin Solos 100/100; Drummer Boy 100/100; Joy 100/100; Jubilee Runthrough 100/100; Noel 100/100; Jubilee 100/100; Jubilee Teardown 100/100; Veteran's Day Performance 100/100. Earlier: Mon Dec 14 12:05 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 96.88% unchanged."
+          "note": "Tue Dec 15 12:05 AM CT pull: 98.4% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 98.4% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 96.88% -> 98.4%. New grade(s): 1/3 Solo 100/100; Begin Solos 100/100; Drummer Boy 100/100; Joy 100/100; Jubilee Runthrough 100/100; Noel 100/100; Jubilee 100/100; Jubilee Teardown 100/100; Veteran's Day Performance 100/100. Earlier: Mon Dec 14 12:05 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 96.88% unchanged."
         },
         {
           "name": "Algebra I",
@@ -992,7 +993,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 32.39% unchanged."
+          "note": "Tue Dec 15 12:05 AM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1317,7 +1318,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 89.51% -> 86.13%. New grade(s): Written Portion of the Final 78/100. Earlier: Mon Dec 14 8:04 AM CT pull: 89.51% unchanged."
+          "note": "Tue Dec 15 12:05 AM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 89.51% -> 86.13%. New grade(s): Written Portion of the Final 78/100. Earlier: Mon Dec 14 8:04 AM CT pull: 89.51% unchanged."
         },
         {
           "name": "World Geography",
@@ -1535,7 +1536,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 89.66% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 86.58% -> 89.66%. New grade(s): Current Event Post (Dec. 9th) 100/100; Current Event Post Nov. 11th 100/100. Earlier: Mon Dec 14 12:05 PM CT pull: 86.58% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 86.58% unchanged."
+          "note": "Tue Dec 15 12:05 AM CT pull: 89.66% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 89.66% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 86.58% -> 89.66%. New grade(s): Current Event Post (Dec. 9th) 100/100; Current Event Post Nov. 11th 100/100. Earlier: Mon Dec 14 12:05 PM CT pull: 86.58% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 86.58% unchanged."
         },
         {
           "name": "Biology",
@@ -1879,7 +1880,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 76.1% unchanged."
+          "note": "Tue Dec 15 12:05 AM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 76.1% unchanged."
         },
         {
           "name": "English I",
@@ -2170,13 +2171,14 @@ window.RECAP_DATA = {
               "due": "Oct 5"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 83.93% unchanged. Earlier: Mon Dec 14 4:55 PM CT pull: 83.32% -> 83.93%. Earlier: Mon Dec 14 4:08 PM CT pull: 82.82% -> 83.32%. New grade(s): Membean Program 5 - FA 45/50; Q2 Membean Program 6 50/50. Earlier: Mon Dec 14 12:05 PM CT pull: 82.82% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 82.82% (was 81.81%)."
+          "note": "Tue Dec 15 12:05 AM CT pull: 83.93% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 83.93% unchanged. Earlier: Mon Dec 14 4:55 PM CT pull: 83.32% -> 83.93%. Earlier: Mon Dec 14 4:08 PM CT pull: 82.82% -> 83.32%. New grade(s): Membean Program 5 - FA 45/50; Q2 Membean Program 6 50/50. Earlier: Mon Dec 14 12:05 PM CT pull: 82.82% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 82.82% (was 81.81%)."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Tue Dec 15 12:05 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
         "Mon Dec 14 8:09 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
         "Mon Dec 14 5:15 PM CT check (live Canvas + fresh Ethos): Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos live pull 3:49 PM CT: English 12 94%, Physics 80%, Government 83%, Precalculus 84%, Sociology 87% (Physics 81->80, Government 82->83, Precalculus 90->84, Sociology 87). Finals this week: Physics Semester 1 Final sync Thu Dec 17, English 12 Fall Final Exam Thu Dec 17, Precalculus Final Exam parts Wed Dec 16 and Fri Dec 18, Sociology Final Exam Dec 18 (already posted 86). Physics Final Work Submission (due Dec 11) is a 0.",
         "Mon Dec 14 4:08 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
@@ -4122,7 +4124,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 84.74% unchanged."
+          "note": "Tue Dec 15 12:05 AM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4259,7 +4261,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Mon Dec 14 8:09 PM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 97.3% -> 96.8%. New grade(s): 12/8-12/11 100/100; 2nd Quarter Project 93/100. Earlier: Mon Dec 14 8:04 AM CT pull: 97.3% unchanged."
+          "note": "Tue Dec 15 12:05 AM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 97.3% -> 96.8%. New grade(s): 12/8-12/11 100/100; 2nd Quarter Project 93/100. Earlier: Mon Dec 14 8:04 AM CT pull: 97.3% unchanged."
         }
       ],
       "ethos_status": "ok",
