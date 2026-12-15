@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Tuesday, Dec 15, 2026 · 12:08 PM CT",
+  "updated": "Tuesday, Dec 15, 2026 · 4:08 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Tue Dec 15 4:08 PM CT check (live Canvas, observer data filtered to Olen): Biology 76.1 -> 75.55 (Biology Midterm (Proctored) graded 75/100). Other course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists refreshed from live assignments. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
         "Tue Dec 15 12:08 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Work lists refreshed from live assignments. Due today: Biology Midterm (Proctored) 11:59 PM; Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
         "Tue Dec 15 8:20 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Work lists refreshed from live assignments. Due today: Biology Midterm (Proctored) 11:59 PM; Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
         "Tue Dec 15 4:10 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged (Worship: Sight-Singing 10 regraded 100 -> 95/100, course still 98.4). Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Work lists refreshed from live assignments.",
@@ -476,7 +477,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 87.92% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -781,7 +782,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 98.4% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 98.4% unchanged."
         },
         {
           "name": "Algebra I",
@@ -1007,7 +1008,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 32.39% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1332,7 +1333,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 86.13% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1554,21 +1555,15 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 89.66% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 89.66% unchanged."
         },
         {
           "name": "Biology",
           "teacher": "DeGrenier",
           "period": "P7",
           "source": "canvas",
-          "grade": 76.1,
+          "grade": 75.55,
           "work": [
-            {
-              "title": "Biology Midterm (Proctored)",
-              "status": "due",
-              "detail": "100 pts · external_tool · due Tue Dec 15 11:59 PM — unsubmitted",
-              "due": "Dec 15"
-            },
             {
               "title": "Creation Journal Discussion (Journals 1 - 4)",
               "status": "zero",
@@ -1589,6 +1584,13 @@ window.RECAP_DATA = {
             }
           ],
           "grades": [
+            {
+              "title": "Biology Midterm (Proctored)",
+              "score": "75/100",
+              "percent": 75.0,
+              "group": "Semester Exam",
+              "due": "Dec 15"
+            },
             {
               "title": "Blood Types: Weathering the Storm",
               "score": "25/100",
@@ -1898,7 +1900,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 76.1% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 75.55% (was 76.1%)."
         },
         {
           "name": "English I",
@@ -2186,13 +2188,14 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 83.93% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 83.93% unchanged."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Tue Dec 15 4:08 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Mon Dec 14 3:49 PM CT).",
         "Tue Dec 15 12:08 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Mon Dec 14 3:49 PM CT).",
         "Tue Dec 15 8:20 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Mon Dec 14 3:49 PM CT).",
         "Tue Dec 15 4:10 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull.",
@@ -4142,7 +4145,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 84.74% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4279,7 +4282,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Tue Dec 15 12:08 PM CT pull: 96.8% unchanged."
+          "note": "Tue Dec 15 4:08 PM CT pull: 96.8% unchanged."
         }
       ],
       "ethos_status": "ok",
