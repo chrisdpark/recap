@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Tuesday, Dec 15, 2026 · 12:05 AM CT",
+  "updated": "Tuesday, Dec 15, 2026 · 4:09 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Tue Dec 15 4:10 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged (Worship: Sight-Singing 10 regraded 100 -> 95/100, course still 98.4). Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Work lists refreshed from live assignments.",
         "Tue Dec 15 12:05 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Work lists refreshed from live assignments.",
         "Mon Dec 14 8:09 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Work lists refreshed from live assignments.",
         "Mon Dec 14 4:55 PM CT check (live Canvas, observer data filtered to Olen): grade changes: English I 83.32 -> 83.93. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 76.1, English I 83.93. Coming up: Biology Midterm (Proctored) due Tue Dec 15 11:59 PM; World Geography Semester 1 Exam (Proctored) due Thu Dec 17 11:59 PM; Algebra I semester exam Friday morning (review sessions Tue 11:15 AM and 2:15 PM, Thu 11:30 AM). New Algebra I announcement today (exam review packet and review session schedule). No new inbox messages.",
@@ -25,6 +26,12 @@ window.RECAP_DATA = {
           "grade": 87.92,
           "work": [
             {
+              "title": "Exhibit Check-In (Before Part 2)",
+              "status": "overdue",
+              "detail": "0 pts · not_graded · not submitted",
+              "due": "Dec 10"
+            },
+            {
               "title": "Group Jigsaw- The Patriarchs",
               "status": "zero",
               "detail": "0/100 missing",
@@ -41,6 +48,12 @@ window.RECAP_DATA = {
               "status": "zero",
               "detail": "0/100 missing",
               "due": "Oct 1"
+            },
+            {
+              "title": "Meet Samuel, Saul, and David",
+              "status": "due",
+              "detail": "0 pts · not_graded · turned in Wed Oct 7 10:14 AM CT — pending review",
+              "due": ""
             },
             {
               "title": "Psalm 20:7 Memory Verse: Picture",
@@ -81,6 +94,20 @@ window.RECAP_DATA = {
               "percent": 95.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 3"
+            },
+            {
+              "title": "Capstone Part 1: Your Story Exhibit",
+              "score": "60/60",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 8"
+            },
+            {
+              "title": "Capstone Part 2: Your Statement",
+              "score": "40/40",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 9"
             },
             {
               "title": "David 1: Road to the Throne",
@@ -128,15 +155,13 @@ window.RECAP_DATA = {
               "title": "Exile and Hope Group Work",
               "score": "5/5",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": ""
+              "group": "Formative Assessment (GB)"
             },
             {
               "title": "Exile and Hope: Exit Ticket",
               "score": "4/4",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": ""
+              "group": "Formative Assessment (GB)"
             },
             {
               "title": "Exit Ticket Exodus 19 40",
@@ -190,9 +215,7 @@ window.RECAP_DATA = {
             {
               "title": "Individual Jigsaw: Leviticus",
               "score": "94/0",
-              "percent": null,
-              "group": "Formative Assessment (GB)",
-              "due": ""
+              "group": "Formative Assessment (GB)"
             },
             {
               "title": "Jerusalem Falls",
@@ -221,6 +244,13 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Aug 26"
+            },
+            {
+              "title": "Kings to Exile Summative: (Combined)",
+              "score": "87/100",
+              "percent": 87.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Nov 18"
             },
             {
               "title": "Kings to Exile: Review Packet (Sub Day)",
@@ -272,9 +302,15 @@ window.RECAP_DATA = {
               "due": "Oct 21"
             },
             {
+              "title": "Samuel Summative: (Combined)",
+              "score": "71/100",
+              "percent": 71.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 29"
+            },
+            {
               "title": "Samuel Test: Write the Review",
               "score": "0/0",
-              "percent": null,
               "group": "Formative Assessment (GB)",
               "due": "Oct 29"
             },
@@ -349,6 +385,13 @@ window.RECAP_DATA = {
               "due": "Oct 26"
             },
             {
+              "title": "SummativeTest — Torah Summative Exam",
+              "score": "92/100",
+              "percent": 92.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 5"
+            },
+            {
               "title": "The Flood and Babel-Slides Reading",
               "score": "100/100",
               "percent": 100.0,
@@ -373,15 +416,13 @@ window.RECAP_DATA = {
               "title": "The North Falls",
               "score": "5/5",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": ""
+              "group": "Formative Assessment (GB)"
             },
             {
               "title": "The North Falls: Exit Ticket",
               "score": "4/4",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": ""
+              "group": "Formative Assessment (GB)"
             },
             {
               "title": "Thursday Choice Board: Turn-In",
@@ -389,6 +430,20 @@ window.RECAP_DATA = {
               "percent": 0.0,
               "group": "Formative Assessment (GB)",
               "due": "Nov 6"
+            },
+            {
+              "title": "U1Test: Units 1: Genesis 1-11",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 3"
+            },
+            {
+              "title": "U2&3Test: Units 2 and 3",
+              "score": "90/100",
+              "percent": 90.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 16"
             },
             {
               "title": "Unit 1 Genesis Test Readiness Check",
@@ -417,58 +472,9 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Oct 8"
-            },
-            {
-              "title": "Capstone Part 1: Your Story Exhibit",
-              "score": "60/60",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Dec 8"
-            },
-            {
-              "title": "Capstone Part 2: Your Statement",
-              "score": "40/40",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Dec 9"
-            },
-            {
-              "title": "Kings to Exile Summative: (Combined)",
-              "score": "87/100",
-              "percent": 87.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Nov 18"
-            },
-            {
-              "title": "Samuel Summative: (Combined)",
-              "score": "71/100",
-              "percent": 71.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 29"
-            },
-            {
-              "title": "SummativeTest — Torah Summative Exam",
-              "score": "92/100",
-              "percent": 92.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 5"
-            },
-            {
-              "title": "U1Test: Units 1: Genesis 1-11",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 3"
-            },
-            {
-              "title": "U2&3Test: Units 2 and 3",
-              "score": "90/100",
-              "percent": 90.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 16"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 87.92% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 87.92% unchanged."
+          "note": "Tue Dec 15 4:09 AM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -482,14 +488,14 @@ window.RECAP_DATA = {
               "title": "1/3 Solo",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Dec 9"
             },
             {
               "title": "Begin Solos",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Dec 4"
             },
             {
@@ -517,22 +523,36 @@ window.RECAP_DATA = {
               "title": "Drummer Boy",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Nov 20"
             },
             {
               "title": "Joy",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Nov 17"
+            },
+            {
+              "title": "Jubilee",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 2"
             },
             {
               "title": "Jubilee Runthrough",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Dec 1"
+            },
+            {
+              "title": "Jubilee Teardown",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 2"
             },
             {
               "title": "Last Surrender part 1",
@@ -547,6 +567,13 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 8"
+            },
+            {
+              "title": "National Anthem Part 4",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 25"
             },
             {
               "title": "National Anthem part 1",
@@ -573,7 +600,7 @@ window.RECAP_DATA = {
               "title": "Noel",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Nov 18"
             },
             {
@@ -589,6 +616,13 @@ window.RECAP_DATA = {
               "percent": 98.0,
               "group": "Formative Assessment (GB)",
               "due": "Oct 23"
+            },
+            {
+              "title": "Run-through of Program",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 6"
             },
             {
               "title": "Sight-Singing 1",
@@ -668,6 +702,13 @@ window.RECAP_DATA = {
               "due": "Oct 21"
             },
             {
+              "title": "Sight-Singing Exam 1",
+              "score": "85/100",
+              "percent": 85.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 13"
+            },
+            {
               "title": "Solos/Sm Ens for Program",
               "score": "100/100",
               "percent": 100.0,
@@ -710,6 +751,13 @@ window.RECAP_DATA = {
               "due": "Nov 6"
             },
             {
+              "title": "Veteran's Day Performance",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 10"
+            },
+            {
               "title": "Washed part 1",
               "score": "100/100",
               "percent": 100.0,
@@ -729,51 +777,9 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 29"
-            },
-            {
-              "title": "Jubilee",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Dec 2"
-            },
-            {
-              "title": "Jubilee Teardown",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Dec 2"
-            },
-            {
-              "title": "National Anthem Part 4",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 25"
-            },
-            {
-              "title": "Run-through of Program",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 6"
-            },
-            {
-              "title": "Sight-Singing Exam 1",
-              "score": "85/100",
-              "percent": 85.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 13"
-            },
-            {
-              "title": "Veteran's Day Performance",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Dec 10"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 98.4% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 98.4% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 96.88% -> 98.4%. New grade(s): 1/3 Solo 100/100; Begin Solos 100/100; Drummer Boy 100/100; Joy 100/100; Jubilee Runthrough 100/100; Noel 100/100; Jubilee 100/100; Jubilee Teardown 100/100; Veteran's Day Performance 100/100. Earlier: Mon Dec 14 12:05 PM CT pull: 96.88% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 96.88% unchanged."
+          "note": "Tue Dec 15 4:09 AM CT pull: 98.4% unchanged."
         },
         {
           "name": "Algebra I",
@@ -813,10 +819,22 @@ window.RECAP_DATA = {
               "due": "Nov 18"
             },
             {
+              "title": "OPTIONAL: SELF CHECKING REVIEW ACTIVITIES",
+              "status": "overdue",
+              "detail": "0 pts · not_graded · not submitted",
+              "due": "Dec 10"
+            },
+            {
               "title": "Point Slope Form Delta HW",
               "status": "zero",
               "detail": "0/20",
               "due": "Nov 4"
+            },
+            {
+              "title": "Quiz 4: Quiz 3.1 - 3.4",
+              "status": "zero",
+              "detail": "0/20",
+              "due": "Oct 21"
             },
             {
               "title": "Slope Intercept Form Homework",
@@ -829,12 +847,6 @@ window.RECAP_DATA = {
               "status": "zero",
               "detail": "0/20",
               "due": "Nov 19"
-            },
-            {
-              "title": "Quiz 4: Quiz 3.1 - 3.4",
-              "status": "zero",
-              "detail": "0/20",
-              "due": "Oct 21"
             }
           ],
           "grades": [
@@ -858,6 +870,27 @@ window.RECAP_DATA = {
               "percent": 0.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 28"
+            },
+            {
+              "title": "Algebra Karaoke Performance",
+              "score": "25/25",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 3"
+            },
+            {
+              "title": "Chapter 1 Test: 1.1-1.4",
+              "score": "23/100",
+              "percent": 23.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 2"
+            },
+            {
+              "title": "Chapter 2 Test: 2.1-2.7",
+              "score": "15/100",
+              "percent": 15.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 7"
             },
             {
               "title": "Chapter 4 Test Review",
@@ -902,41 +935,6 @@ window.RECAP_DATA = {
               "due": "Nov 4"
             },
             {
-              "title": "Slope Intercept Form Homework",
-              "score": "0/20",
-              "percent": 0.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Oct 19"
-            },
-            {
-              "title": "Station Rotation Review ",
-              "score": "0/20",
-              "percent": 0.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Nov 19"
-            },
-            {
-              "title": "Algebra Karaoke Performance",
-              "score": "25/25",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 3"
-            },
-            {
-              "title": "Chapter 1 Test: 1.1-1.4",
-              "score": "23/100",
-              "percent": 23.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 2"
-            },
-            {
-              "title": "Chapter 2 Test: 2.1-2.7",
-              "score": "15/100",
-              "percent": 15.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 7"
-            },
-            {
               "title": "Quiz 1: 1.1-1.4",
               "score": "2/20",
               "percent": 10.0,
@@ -972,6 +970,20 @@ window.RECAP_DATA = {
               "due": "Nov 12"
             },
             {
+              "title": "Slope Intercept Form Homework",
+              "score": "0/20",
+              "percent": 0.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Oct 19"
+            },
+            {
+              "title": "Station Rotation Review ",
+              "score": "0/20",
+              "percent": 0.0,
+              "group": "Formative Assessment (GB)",
+              "due": "Nov 19"
+            },
+            {
               "title": "Unit 3 Part 1 Test",
               "score": "32/100",
               "percent": 32.0,
@@ -993,7 +1005,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 32.39% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 32.39% unchanged."
+          "note": "Tue Dec 15 4:09 AM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1036,6 +1048,13 @@ window.RECAP_DATA = {
               "percent": 80.0,
               "group": "Formative Assessment (GB)",
               "due": "Dec 4"
+            },
+            {
+              "title": "Count 0-20 ",
+              "score": "10/10",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Aug 28"
             },
             {
               "title": "Days of the Week (Video practice )",
@@ -1136,6 +1155,13 @@ window.RECAP_DATA = {
               "due": "Aug 21"
             },
             {
+              "title": "Lord's Pray Final - All Parts ",
+              "score": "9.5/10",
+              "percent": 95.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 25"
+            },
+            {
               "title": "Lords Prayer (SA) All Parts  Speaking & Writing ",
               "score": "36/40",
               "percent": 90.0,
@@ -1185,11 +1211,32 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             },
             {
+              "title": "Speaking - Test ",
+              "score": "180/200",
+              "percent": 90.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 11"
+            },
+            {
               "title": "Tag Eins (8/25) (done in class) ",
               "score": "5/5",
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Aug 27"
+            },
+            {
+              "title": "Telling Time (SA)  Quiz on telling time at beginning of class - Video for reivew ",
+              "score": "18/20",
+              "percent": 90.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 27"
+            },
+            {
+              "title": "The Lords Prayer part 1",
+              "score": "14/15",
+              "percent": 93.33,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 4"
             },
             {
               "title": "Video for review on Unit 1 for Quiz (FA)  on Wednesday (21st) during class.  There is a check up quiz attached for you to check your understanding.",
@@ -1204,6 +1251,13 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Oct 6"
+            },
+            {
+              "title": "Vocabulary Quiz #1 Written ",
+              "score": "36/40",
+              "percent": 90.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 8"
             },
             {
               "title": "Vocabulary Test #1  (SA) ",
@@ -1269,56 +1323,14 @@ window.RECAP_DATA = {
               "due": "Oct 2"
             },
             {
-              "title": "Count 0-20 ",
-              "score": "10/10",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Aug 28"
-            },
-            {
-              "title": "Lord's Pray Final - All Parts ",
-              "score": "9.5/10",
-              "percent": 95.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 25"
-            },
-            {
-              "title": "Speaking - Test ",
-              "score": "180/200",
-              "percent": 90.0,
-              "group": "Formative Assessment (GB)",
-              "due": "Dec 11"
-            },
-            {
-              "title": "Telling Time (SA)  Quiz on telling time at beginning of class - Video for reivew ",
-              "score": "18/20",
-              "percent": 90.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 27"
-            },
-            {
-              "title": "The Lords Prayer part 1",
-              "score": "14/15",
-              "percent": 93.33,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 4"
-            },
-            {
-              "title": "Vocabulary Quiz #1 Written ",
-              "score": "36/40",
-              "percent": 90.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 8"
-            },
-            {
               "title": "Written Portion of the Final ",
               "score": "78/100",
               "percent": 78.0,
-              "group": "Summative Assessment",
+              "group": "Summative Assessment (GB)",
               "due": "Dec 11"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 86.13% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 89.51% -> 86.13%. New grade(s): Written Portion of the Final 78/100. Earlier: Mon Dec 14 8:04 AM CT pull: 89.51% unchanged."
+          "note": "Tue Dec 15 4:09 AM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1327,6 +1339,12 @@ window.RECAP_DATA = {
           "source": "canvas",
           "grade": 89.66,
           "work": [
+            {
+              "title": "Semester 1 Exam (Proctored)",
+              "status": "due",
+              "detail": "100 pts · external_tool · due Thu Dec 17 11:59 PM — unsubmitted",
+              "due": "Dec 17"
+            },
             {
               "title": "TURN IN - Developing vs Developed STATS Presentation",
               "status": "due",
@@ -1340,19 +1358,26 @@ window.RECAP_DATA = {
               "due": ""
             },
             {
+              "title": "TURN IN - Europe Mapping Activity",
+              "status": "due",
+              "detail": "0 pts · not_graded · turned in Tue Oct 6 2:03 PM CT — pending review",
+              "due": ""
+            },
+            {
               "title": "TURN IN - MIGRATION ACTIVITY",
               "status": "due",
               "detail": "100 pts · online_url · online_upload · turned in Fri Dec 4 12:56 PM CT — pending review",
               "due": ""
-            },
-            {
-              "title": "Semester 1 Exam (Proctored)",
-              "status": "due",
-              "detail": "100 pts · external_tool · due Thu Dec 17 11:59 PM — unsubmitted",
-              "due": "Dec 17"
             }
           ],
           "grades": [
+            {
+              "title": "Biomes Brochure",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 9"
+            },
             {
               "title": "Current Event Post (Dec. 2nd)",
               "score": "100/100",
@@ -1364,14 +1389,14 @@ window.RECAP_DATA = {
               "title": "Current Event Post (Dec. 9th)",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Dec 11"
             },
             {
               "title": "Current Event Post Nov. 11th",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Nov 13"
             },
             {
@@ -1410,6 +1435,13 @@ window.RECAP_DATA = {
               "due": "Sep 11"
             },
             {
+              "title": "TURN IN - Cluster Borders Presentation (Summative)",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 28"
+            },
+            {
               "title": "TURN IN - Coffee Activity",
               "score": "90/100",
               "percent": 90.0,
@@ -1427,15 +1459,20 @@ window.RECAP_DATA = {
               "title": "TURN IN - Our World in Data - Population Growth Activity",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": ""
+              "group": "Formative Assessment (GB)"
+            },
+            {
+              "title": "TURN IN - Physical Geography of Country Presentation",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 25"
             },
             {
               "title": "TURN IN - Political Organizations Vocab Matrix",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment (GB)",
-              "due": ""
+              "group": "Formative Assessment (GB)"
             },
             {
               "title": "TURN IN - Unit 3 Vocab Matrix",
@@ -1452,6 +1489,13 @@ window.RECAP_DATA = {
               "due": "Sep 25"
             },
             {
+              "title": "Unit 1 Test: Foundations of Geography",
+              "score": "76/100",
+              "percent": 76.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 18"
+            },
+            {
               "title": "Unit 1 Vocabulary Matrix",
               "score": "98/100",
               "percent": 98.0,
@@ -1464,6 +1508,20 @@ window.RECAP_DATA = {
               "percent": 87.5,
               "group": "Formative Assessment (GB)",
               "due": "Aug 28"
+            },
+            {
+              "title": "Unit 2 TEST",
+              "score": "70/100",
+              "percent": 70.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Nov 6"
+            },
+            {
+              "title": "Unit 3 (Population) TEST",
+              "score": "84/100",
+              "percent": 84.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 11"
             },
             {
               "title": "Unit 3 Vocab Quiz (population/migration)",
@@ -1492,51 +1550,9 @@ window.RECAP_DATA = {
               "percent": 70.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 18"
-            },
-            {
-              "title": "Biomes Brochure",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 9"
-            },
-            {
-              "title": "TURN IN - Cluster Borders Presentation (Summative)",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 28"
-            },
-            {
-              "title": "TURN IN - Physical Geography of Country Presentation",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 25"
-            },
-            {
-              "title": "Unit 1 Test: Foundations of Geography",
-              "score": "76/100",
-              "percent": 76.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 18"
-            },
-            {
-              "title": "Unit 2 TEST",
-              "score": "70/100",
-              "percent": 70.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Nov 6"
-            },
-            {
-              "title": "Unit 3 (Population) TEST",
-              "score": "84/100",
-              "percent": 84.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Dec 11"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 89.66% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 89.66% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 86.58% -> 89.66%. New grade(s): Current Event Post (Dec. 9th) 100/100; Current Event Post Nov. 11th 100/100. Earlier: Mon Dec 14 12:05 PM CT pull: 86.58% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 86.58% unchanged."
+          "note": "Tue Dec 15 4:09 AM CT pull: 89.66% unchanged."
         },
         {
           "name": "Biology",
@@ -1546,10 +1562,10 @@ window.RECAP_DATA = {
           "grade": 76.1,
           "work": [
             {
-              "title": "Makeup Lab 04: Lights and Photosynthesis",
-              "status": "overdue",
-              "detail": "48 pts · external_tool · not submitted",
-              "due": "Oct 23"
+              "title": "Biology Midterm (Proctored)",
+              "status": "due",
+              "detail": "100 pts · external_tool · due Tue Dec 15 11:59 PM — unsubmitted",
+              "due": "Dec 15"
             },
             {
               "title": "Creation Journal Discussion (Journals 1 - 4)",
@@ -1564,10 +1580,10 @@ window.RECAP_DATA = {
               "due": "Oct 30"
             },
             {
-              "title": "Biology Midterm (Proctored)",
-              "status": "due",
-              "detail": "100 pts · external_tool · due Tue Dec 15 11:59 PM — unsubmitted",
-              "due": "Dec 15"
+              "title": "Makeup Lab 04: Lights and Photosynthesis",
+              "status": "overdue",
+              "detail": "48 pts · external_tool · not submitted",
+              "due": "Oct 23"
             }
           ],
           "grades": [
@@ -1577,6 +1593,13 @@ window.RECAP_DATA = {
               "percent": 25.0,
               "group": "Formative Assessment",
               "due": "Nov 11"
+            },
+            {
+              "title": "Cell Analogy Project",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Summative Assessment",
+              "due": "Sep 23"
             },
             {
               "title": "Cell Organelle Crossword Puzzle",
@@ -1593,11 +1616,32 @@ window.RECAP_DATA = {
               "due": "Sep 25"
             },
             {
+              "title": "Cellular Energy Summative Project",
+              "score": "63/100",
+              "percent": 63.0,
+              "group": "Summative Assessment",
+              "due": "Oct 21"
+            },
+            {
               "title": "Cellular Respiration Venn Diagram (in class)",
               "score": "100/100",
               "percent": 100.0,
               "group": "Formative Assessment",
               "due": "Oct 16"
+            },
+            {
+              "title": "Creation Journal #7",
+              "score": "9/10",
+              "percent": 90.0,
+              "group": "Summative Assessment",
+              "due": "Nov 10"
+            },
+            {
+              "title": "Creation Journal 10",
+              "score": "10/10",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Dec 9"
             },
             {
               "title": "Creation Journal Discussion (Journals 1 - 4)",
@@ -1607,11 +1651,32 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             },
             {
+              "title": "Creation Journal Entry #8",
+              "score": "5/10",
+              "percent": 50.0,
+              "group": "Summative Assessment",
+              "due": "Nov 13"
+            },
+            {
               "title": "Creation Journals - Unit One",
               "score": "7/40",
               "percent": 17.5,
               "group": "Formative Assessment",
               "due": "Sep 9"
+            },
+            {
+              "title": "Creation Journals 5: Cellular Unit",
+              "score": "5/10",
+              "percent": 50.0,
+              "group": "Summative Assessment",
+              "due": "Sep 30"
+            },
+            {
+              "title": "Creation Journals 6: Cellular Unit",
+              "score": "10/10",
+              "percent": 100.0,
+              "group": "Summative Assessment",
+              "due": "Sep 30"
             },
             {
               "title": "Crime Scene Genetics - Evidence Evaluation",
@@ -1796,67 +1861,18 @@ window.RECAP_DATA = {
               "due": "Nov 13"
             },
             {
-              "title": "Unit 1 Lesson 1 - Identifying Variables Assignment",
-              "score": "92/100",
-              "percent": 92.0,
-              "group": "Formative Assessment",
-              "due": "Aug 28"
-            },
-            {
-              "title": "Cell Analogy Project",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment",
-              "due": "Sep 23"
-            },
-            {
-              "title": "Cellular Energy Summative Project",
-              "score": "63/100",
-              "percent": 63.0,
-              "group": "Summative Assessment",
-              "due": "Oct 21"
-            },
-            {
-              "title": "Creation Journal #7",
-              "score": "9/10",
-              "percent": 90.0,
-              "group": "Summative Assessment",
-              "due": "Nov 10"
-            },
-            {
-              "title": "Creation Journal 10",
-              "score": "10/10",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Dec 9"
-            },
-            {
-              "title": "Creation Journal Entry #8",
-              "score": "5/10",
-              "percent": 50.0,
-              "group": "Summative Assessment",
-              "due": "Nov 13"
-            },
-            {
-              "title": "Creation Journals 5: Cellular Unit",
-              "score": "5/10",
-              "percent": 50.0,
-              "group": "Summative Assessment",
-              "due": "Sep 30"
-            },
-            {
-              "title": "Creation Journals 6: Cellular Unit",
-              "score": "10/10",
-              "percent": 100.0,
-              "group": "Summative Assessment",
-              "due": "Sep 30"
-            },
-            {
               "title": "Summative Two: Crime Scene Genetics / Forensics Project",
               "score": "50/100",
               "percent": 50.0,
               "group": "Summative Assessment",
               "due": "Dec 1"
+            },
+            {
+              "title": "Unit 1 Lesson 1 - Identifying Variables Assignment",
+              "score": "92/100",
+              "percent": 92.0,
+              "group": "Formative Assessment",
+              "due": "Aug 28"
             },
             {
               "title": "Unit 1 Test: The Nature of Life",
@@ -1880,7 +1896,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 76.1% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 76.1% unchanged."
+          "note": "Tue Dec 15 4:09 AM CT pull: 76.1% unchanged."
         },
         {
           "name": "English I",
@@ -1898,6 +1914,13 @@ window.RECAP_DATA = {
           ],
           "grades": [
             {
+              "title": "APA Research Paper - SA",
+              "score": "148/200",
+              "percent": 74.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Nov 18"
+            },
+            {
               "title": "APA Research Paper Rough Draft - FA",
               "score": "68/100",
               "percent": 68.0,
@@ -1912,6 +1935,13 @@ window.RECAP_DATA = {
               "due": "Oct 22"
             },
             {
+              "title": "Fall Membean Final - SA",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 10"
+            },
+            {
               "title": "Membean Program 3 - FA",
               "score": "85/100",
               "percent": 85.0,
@@ -1922,7 +1952,7 @@ window.RECAP_DATA = {
               "title": "Membean Program 5 - FA",
               "score": "45/50",
               "percent": 90.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Dec 2"
             },
             {
@@ -1975,6 +2005,27 @@ window.RECAP_DATA = {
               "due": "Oct 7"
             },
             {
+              "title": "Q1 Membean Quiz 1 ",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 3"
+            },
+            {
+              "title": "Q1 Membean Quiz 2",
+              "score": "95/100",
+              "percent": 95.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 17"
+            },
+            {
+              "title": "Q1 Membean Quiz 3 ",
+              "score": "93/100",
+              "percent": 93.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 1"
+            },
+            {
               "title": "Q2 Membean Program 1 - FA",
               "score": "50/100",
               "percent": 50.0,
@@ -1992,8 +2043,22 @@ window.RECAP_DATA = {
               "title": "Q2 Membean Program 6",
               "score": "50/50",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
               "due": "Dec 9"
+            },
+            {
+              "title": "Q2 Membean Quiz 1 - SA",
+              "score": "90/100",
+              "percent": 90.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 29"
+            },
+            {
+              "title": "Q2 Membean Quiz 2 - SA",
+              "score": "97/100",
+              "percent": 97.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Nov 19"
             },
             {
               "title": "Q4 Membean Program 4 - FA",
@@ -2005,14 +2070,12 @@ window.RECAP_DATA = {
             {
               "title": "Research Paper Sources - reminder only - see information below ",
               "score": "0/0",
-              "percent": null,
               "group": "Formative Assessment (GB)",
               "due": "Oct 29"
             },
             {
               "title": "Research Paper Topic due ",
               "score": "0/0",
-              "percent": null,
               "group": "Formative Assessment (GB)",
               "due": "Oct 19"
             },
@@ -2035,6 +2098,13 @@ window.RECAP_DATA = {
               "score": "160/200",
               "percent": 80.0,
               "group": "Formative Assessment (GB)",
+              "due": "Dec 3"
+            },
+            {
+              "title": "Romeo and Juliet Test - SA ",
+              "score": "166/200",
+              "percent": 83.0,
+              "group": "Summative Assessment (GB)",
               "due": "Dec 3"
             },
             {
@@ -2073,11 +2143,25 @@ window.RECAP_DATA = {
               "due": "Sep 30"
             },
             {
+              "title": "TKAM Ch. 8-12 In-Class Essay ",
+              "score": "65/100",
+              "percent": 65.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 10"
+            },
+            {
               "title": "TKAM Literature Circle ",
               "score": "200/200",
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Sep 14"
+            },
+            {
+              "title": "TKAM Novel Test ",
+              "score": "134/200",
+              "percent": 67.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 5"
             },
             {
               "title": "TKAM Post-Reading Reflection",
@@ -2096,88 +2180,18 @@ window.RECAP_DATA = {
             {
               "title": "TOTC Book 1 ch. 1-6 due - FA",
               "score": "0/0",
-              "percent": null,
               "group": "Formative Assessment (GB)",
               "due": "Dec 10"
-            },
-            {
-              "title": "APA Research Paper - SA",
-              "score": "148/200",
-              "percent": 74.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Nov 18"
-            },
-            {
-              "title": "Fall Membean Final - SA",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Dec 10"
-            },
-            {
-              "title": "Q1 Membean Quiz 1 ",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 3"
-            },
-            {
-              "title": "Q1 Membean Quiz 2",
-              "score": "95/100",
-              "percent": 95.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 17"
-            },
-            {
-              "title": "Q1 Membean Quiz 3 ",
-              "score": "93/100",
-              "percent": 93.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 1"
-            },
-            {
-              "title": "Q2 Membean Quiz 1 - SA",
-              "score": "90/100",
-              "percent": 90.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 29"
-            },
-            {
-              "title": "Q2 Membean Quiz 2 - SA",
-              "score": "97/100",
-              "percent": 97.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Nov 19"
-            },
-            {
-              "title": "Romeo and Juliet Test - SA ",
-              "score": "166/200",
-              "percent": 83.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Dec 3"
-            },
-            {
-              "title": "TKAM Ch. 8-12 In-Class Essay ",
-              "score": "65/100",
-              "percent": 65.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 10"
-            },
-            {
-              "title": "TKAM Novel Test ",
-              "score": "134/200",
-              "percent": 67.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 5"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 83.93% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 83.93% unchanged. Earlier: Mon Dec 14 4:55 PM CT pull: 83.32% -> 83.93%. Earlier: Mon Dec 14 4:08 PM CT pull: 82.82% -> 83.32%. New grade(s): Membean Program 5 - FA 45/50; Q2 Membean Program 6 50/50. Earlier: Mon Dec 14 12:05 PM CT pull: 82.82% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 82.82% (was 81.81%)."
+          "note": "Tue Dec 15 4:09 AM CT pull: 83.93% unchanged."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Tue Dec 15 4:10 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull.",
         "Tue Dec 15 12:05 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
         "Mon Dec 14 8:09 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Ethos not reachable from this automated run).",
         "Mon Dec 14 5:15 PM CT check (live Canvas + fresh Ethos): Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos live pull 3:49 PM CT: English 12 94%, Physics 80%, Government 83%, Precalculus 84%, Sociology 87% (Physics 81->80, Government 82->83, Precalculus 90->84, Sociology 87). Finals this week: Physics Semester 1 Final sync Thu Dec 17, English 12 Fall Final Exam Thu Dec 17, Precalculus Final Exam parts Wed Dec 16 and Fri Dec 18, Sociology Final Exam Dec 18 (already posted 86). Physics Final Work Submission (due Dec 11) is a 0.",
@@ -4012,6 +4026,34 @@ window.RECAP_DATA = {
               "due": "Oct 23"
             },
             {
+              "title": "Summative - Sort and Defend (General vs. Special Revelation)",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Nov 10"
+            },
+            {
+              "title": "Summative Exam - The Case for Theism",
+              "score": "60/100",
+              "percent": 60.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 14"
+            },
+            {
+              "title": "Summative Exam - The Case for Truth",
+              "score": "66/100",
+              "percent": 66.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 9"
+            },
+            {
+              "title": "Summative Project - Spider Web of Beliefs Overall Grade",
+              "score": "100/100",
+              "percent": 100.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Oct 9"
+            },
+            {
               "title": "Surrounded Simulation Post-Survey",
               "score": "100/100",
               "percent": 100.0,
@@ -4047,6 +4089,20 @@ window.RECAP_DATA = {
               "due": "Oct 2"
             },
             {
+              "title": "Unit 1 Summative Quiz (Essay)",
+              "score": "70/100",
+              "percent": 70.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Sep 28"
+            },
+            {
+              "title": "Unit 4 Summative Quiz (Memory Section & Essay)",
+              "score": "80/100",
+              "percent": 80.0,
+              "group": "Summative Assessment (GB)",
+              "due": "Dec 9"
+            },
+            {
               "title": "Video Quiz: Is there Meaning to Life?",
               "score": "100/100",
               "percent": 100.0,
@@ -4080,51 +4136,9 @@ window.RECAP_DATA = {
               "percent": 100.0,
               "group": "Formative Assessment (GB)",
               "due": "Aug 28"
-            },
-            {
-              "title": "Summative - Sort and Defend (General vs. Special Revelation)",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Nov 10"
-            },
-            {
-              "title": "Summative Exam - The Case for Theism",
-              "score": "60/100",
-              "percent": 60.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Dec 14"
-            },
-            {
-              "title": "Summative Exam - The Case for Truth",
-              "score": "66/100",
-              "percent": 66.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 9"
-            },
-            {
-              "title": "Summative Project - Spider Web of Beliefs Overall Grade",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Oct 9"
-            },
-            {
-              "title": "Unit 1 Summative Quiz (Essay)",
-              "score": "70/100",
-              "percent": 70.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Sep 28"
-            },
-            {
-              "title": "Unit 4 Summative Quiz (Memory Section & Essay)",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment (GB)",
-              "due": "Dec 9"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 84.74% unchanged. Earlier: Mon Dec 14 8:04 AM CT pull: 84.74% unchanged."
+          "note": "Tue Dec 15 4:09 AM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4187,7 +4201,14 @@ window.RECAP_DATA = {
               "title": "12/8-12/11",
               "score": "100/100",
               "percent": 100.0,
-              "group": "Formative Assessment",
+              "group": "Formative Assessment (GB)",
+              "due": "Dec 11"
+            },
+            {
+              "title": "2nd Quarter Project",
+              "score": "93/100",
+              "percent": 93.0,
+              "group": "Summative Assessment (GB)",
               "due": "Dec 11"
             },
             {
@@ -4240,13 +4261,6 @@ window.RECAP_DATA = {
               "due": "Sep 11"
             },
             {
-              "title": "2nd Quarter Project",
-              "score": "93/100",
-              "percent": 93.0,
-              "group": "Summative Assessment",
-              "due": "Dec 11"
-            },
-            {
               "title": "Quarter 1_Proj2",
               "score": "95/100",
               "percent": 95.0,
@@ -4261,7 +4275,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Tue Dec 15 12:05 AM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 8:09 PM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 4:08 PM CT pull: 96.8% unchanged. Earlier: Mon Dec 14 12:05 PM CT pull: 97.3% -> 96.8%. New grade(s): 12/8-12/11 100/100; 2nd Quarter Project 93/100. Earlier: Mon Dec 14 8:04 AM CT pull: 97.3% unchanged."
+          "note": "Tue Dec 15 4:09 AM CT pull: 96.8% unchanged."
         }
       ],
       "ethos_status": "ok",
