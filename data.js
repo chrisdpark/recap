@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Tuesday, Dec 15, 2026 · 8:09 PM CT",
+  "updated": "Wednesday, Dec 16, 2026 · 12:08 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Wed Dec 16 12:08 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 8:09 PM Tue. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists refreshed from live assignments. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
         "Tue Dec 15 8:09 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 5:00 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists refreshed from live assignments. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
         "Tue Dec 15 5:00 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 4:08 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. No new Canvas inbox messages or announcements. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
         "Tue Dec 15 4:08 PM CT check (live Canvas, observer data filtered to Olen): Biology 76.1 -> 75.55 (Biology Midterm (Proctored) graded 75/100). Other course grades unchanged. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists refreshed from live assignments. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
@@ -479,7 +480,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 87.92% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -784,7 +785,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 98.4% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 98.4% unchanged."
         },
         {
           "name": "Algebra I",
@@ -1010,7 +1011,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 32.39% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1335,7 +1336,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 86.13% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1557,7 +1558,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 89.66% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 89.66% unchanged."
         },
         {
           "name": "Biology",
@@ -1902,7 +1903,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 75.55% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 75.55% unchanged."
         },
         {
           "name": "English I",
@@ -2190,13 +2191,14 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 83.93% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 83.93% unchanged."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Wed Dec 16 12:08 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos live pull Wed Dec 16 12:07 AM CT (autofilled sign-in, no MFA; detail pages ok): Physics 80% -> 79%; English 12 94%, Government 83%, Precalculus 84%, Sociology 87% unchanged. Ethos grade lists rebuilt from the live gradebooks, adding posted grades that were missing before (Physics Semester 1 Final 92 and Final Work Submission 0, Physics Midterm Test Review Problems now 100, Government Final Exam now 99, Precalculus Fall Final Exam 0 and Dropbox Fall Final Exam 84 and Sync Session Attendance 0, Sociology Final Exam 86). Finals: Precalculus Final Part 1 today (Wed Dec 16) and Part 2 Fri Dec 18; English 12 Fall Final Exam and Physics Semester 1 Final sync Thu Dec 17.",
         "Tue Dec 15 8:09 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos login form was blank and could not be filled this run; Ethos grades and rows kept from the last good live Ethos pull (Tue Dec 15 3:49 PM CT).",
         "Tue Dec 15 5:15 PM CT recap (live Canvas + fresh Ethos): Canvas unchanged (Apologetics 84.74, Graphic Design 96.8; nothing due, no new announcements). Ethos live pull 3:49 PM CT: English 12 94%, Physics 80%, Government 83%, Precalculus 84%, Sociology 87%, all unchanged since Monday. Finals: Precalculus Final Part 1 Wed Dec 16 and Part 2 Fri Dec 18; English 12 Fall Final Exam and Physics Semester 1 Final sync both Thu Dec 17; Sociology Final Exam Fri Dec 18 (already posted 86). Courses end Dec 18 (3 days left). Physics Final Work Submission (due Dec 11) is a 0.",
         "Tue Dec 15 4:08 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos not re-pulled this run (no browser); Ethos grades and rows kept from the last good live Ethos pull (Mon Dec 14 3:49 PM CT).",
@@ -2222,7 +2224,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 94,
-          "note": "94% · Ethos live pull Tue Dec 15 3:49 PM CT (Assignments 21 of 50) · 0 zero(s) · 29 with no grade posted (50 items)",
+          "note": "94% · Ethos live pull Wed Dec 16 12:07 AM CT (Assignments 21 of 50) · 0 zero(s) · 29 with no grade posted (50 items)",
           "work": [
             {
               "title": "Membean 9/21",
@@ -2243,13 +2245,13 @@ window.RECAP_DATA = {
               "due": "Nov 16"
             },
             {
-              "title": "\"Why I Write\" by George Orwell",
+              "title": "Membean 8/30",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Aug 30",
               "due": "Aug 30"
             },
             {
-              "title": "Membean 8/30",
+              "title": "\"Why I Write\" by George Orwell",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Aug 30",
               "due": "Aug 30"
@@ -2297,13 +2299,13 @@ window.RECAP_DATA = {
               "due": "Sep 30"
             },
             {
-              "title": "Intro to the English Renaissance on StudySync",
+              "title": "Membean Practice 10/19",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Oct 18",
               "due": "Oct 18"
             },
             {
-              "title": "Membean Practice 10/19",
+              "title": "Intro to the English Renaissance on StudySync",
               "status": "overdue",
               "detail": "no grade posted in Ethos · due Oct 18",
               "due": "Oct 18"
@@ -2475,14 +2477,14 @@ window.RECAP_DATA = {
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 6, 2026"
+              "due": "Sep 06, 2026"
             },
             {
               "title": "DWS #2 Quiz--Combining Independent Claues",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 8, 2026"
+              "due": "Sep 08, 2026"
             },
             {
               "title": "Five Sources and Persuasive Paper Thesis Statement",
@@ -2538,14 +2540,14 @@ window.RECAP_DATA = {
               "score": "50",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 2, 2026"
+              "due": "Nov 02, 2026"
             },
             {
               "title": "Macbeth Act 3",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 6, 2026"
+              "due": "Nov 06, 2026"
             }
           ]
         },
@@ -2554,8 +2556,8 @@ window.RECAP_DATA = {
           "teacher": "Manley",
           "period": "Ethos",
           "source": "Ethos",
-          "grade": 80,
-          "note": "80% · Ethos live pull Tue Dec 15 3:49 PM CT (Assignments 38 of 49) · 4 zero(s) · 11 with no grade posted (49 items)",
+          "grade": 79,
+          "note": "79% · Ethos live pull Wed Dec 16 12:07 AM CT (Assignments 39 of 49) · 4 zero(s) · 11 with no grade posted (49 items)",
           "work": [
             {
               "title": "Lockdown Browser Tutorial",
@@ -2703,35 +2705,35 @@ window.RECAP_DATA = {
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 1, 2026"
+              "due": "Sep 01, 2026"
             },
             {
               "title": "Prerequisite Skills Test",
               "score": "69",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 4, 2026"
+              "due": "Sep 04, 2026"
             },
             {
               "title": "1D Motion Part 2 Notes",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 5, 2026"
+              "due": "Sep 05, 2026"
             },
             {
               "title": "1D Kinematics Homework Set",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 5, 2026"
+              "due": "Sep 05, 2026"
             },
             {
               "title": "Free Fall Lab",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 5, 2026"
+              "due": "Sep 05, 2026"
             },
             {
               "title": "1D Motion Test Review",
@@ -2766,25 +2768,25 @@ window.RECAP_DATA = {
               "score": "80",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 1, 2026"
+              "due": "Oct 01, 2026"
             },
             {
               "title": "2D Motion Test Review",
               "score": "50",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 3, 2026"
+              "due": "Oct 03, 2026"
             },
             {
               "title": "1D Motion Test",
               "score": "95",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 6, 2026"
+              "due": "Oct 06, 2026"
             },
             {
               "title": "Midterm Test Review Problems",
-              "score": "50",
+              "score": "100",
               "percent": null,
               "group": "Ethos",
               "due": "Oct 17, 2026"
@@ -2836,28 +2838,28 @@ window.RECAP_DATA = {
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 2, 2026"
+              "due": "Nov 02, 2026"
             },
             {
               "title": "Newton's 2nd Law Problem Set #2 (Friction & Inclines)",
               "score": "89",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 4, 2026"
+              "due": "Nov 04, 2026"
             },
             {
               "title": "Cart on Incline Lab",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 4, 2026"
+              "due": "Nov 04, 2026"
             },
             {
               "title": "Forces & Newton's Laws Test Review",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 7, 2026"
+              "due": "Nov 07, 2026"
             },
             {
               "title": "Circular Motion & Gravitation Notes",
@@ -2899,7 +2901,21 @@ window.RECAP_DATA = {
               "score": "85",
               "percent": null,
               "group": "Ethos",
-              "due": "Dec 2, 2026"
+              "due": "Dec 02, 2026"
+            },
+            {
+              "title": "Final Work Submission",
+              "score": "0",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Dec 11, 2026"
+            },
+            {
+              "title": "Semester 1 Final",
+              "score": "92",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Dec 15, 2026"
             }
           ]
         },
@@ -2909,7 +2925,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 83,
-          "note": "83% · Ethos live pull Tue Dec 15 3:49 PM CT (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items)",
+          "note": "83% · Ethos live pull Wed Dec 16 12:07 AM CT (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items)",
           "work": [
             {
               "title": "Synch #1 Make Up",
@@ -3035,21 +3051,21 @@ window.RECAP_DATA = {
               "score": "80",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 1, 2026"
+              "due": "Sep 01, 2026"
             },
             {
               "title": "Constitutional Convention Compromises",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 6, 2026"
+              "due": "Sep 06, 2026"
             },
             {
               "title": "Bill of Rights",
               "score": "80",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 8, 2026"
+              "due": "Sep 08, 2026"
             },
             {
               "title": "Checkpoint Quiz",
@@ -3119,7 +3135,7 @@ window.RECAP_DATA = {
               "score": "88",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 9, 2026"
+              "due": "Oct 09, 2026"
             },
             {
               "title": "7 Roles of the President",
@@ -3168,35 +3184,35 @@ window.RECAP_DATA = {
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 1, 2026"
+              "due": "Nov 01, 2026"
             },
             {
               "title": "Jurisdiction",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 1, 2026"
+              "due": "Nov 01, 2026"
             },
             {
               "title": "The Judiciary",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 1, 2026"
+              "due": "Nov 01, 2026"
             },
             {
               "title": "Due Process Court Case",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 8, 2026"
+              "due": "Nov 08, 2026"
             },
             {
               "title": "Criminal Justice",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 8, 2026"
+              "due": "Nov 08, 2026"
             },
             {
               "title": "Civil Liberties and Rights Assessment",
@@ -3207,7 +3223,7 @@ window.RECAP_DATA = {
             },
             {
               "title": "Final Exam",
-              "score": "94",
+              "score": "99",
               "percent": null,
               "group": "Ethos",
               "due": "Nov 12, 2026"
@@ -3255,7 +3271,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 84,
-          "note": "84% · Ethos live pull Tue Dec 15 3:49 PM CT (Assignments 38 of 41) · 16 zero(s) · 3 with no grade posted (41 items)",
+          "note": "84% · Ethos live pull Wed Dec 16 12:07 AM CT (Assignments 38 of 41) · 16 zero(s) · 3 with no grade posted (41 items)",
           "work": [
             {
               "title": "Quiz 1.1 - 1.3",
@@ -3413,21 +3429,21 @@ window.RECAP_DATA = {
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 1, 2026"
+              "due": "Aug 31, 2026"
             },
             {
               "title": "Test Unit 1",
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 3, 2026"
+              "due": "Sep 03, 2026"
             },
             {
               "title": "Test Unit 1",
               "score": "83",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 10, 2026"
+              "due": "Sep 09, 2026"
             },
             {
               "title": "Dropbox Week 4 Homework",
@@ -3462,7 +3478,14 @@ window.RECAP_DATA = {
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Sep 21, 2026"
+              "due": "Sep 18, 2026"
+            },
+            {
+              "title": "QUIZ 2.3 - 2.7",
+              "score": "0",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Sep 24, 2026"
             },
             {
               "title": "Dropbox Test Unit 2",
@@ -3472,43 +3495,36 @@ window.RECAP_DATA = {
               "due": "Sep 24, 2026"
             },
             {
-              "title": "QUIZ 2.3 - 2.7",
-              "score": "0",
-              "percent": null,
-              "group": "Ethos",
-              "due": "Sep 25, 2026"
-            },
-            {
               "title": "Test Unit 2",
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 2, 2026"
+              "due": "Sep 30, 2026"
             },
             {
               "title": "Fall Midterm Exam",
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 9, 2026"
+              "due": "Oct 07, 2026"
             },
             {
               "title": "Dropbox Fall Midterm Exam",
               "score": "94",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 9, 2026"
+              "due": "Oct 09, 2026"
             },
             {
-              "title": "Dropbox Week 9 Homework",
-              "score": "100",
+              "title": "Dropbox Quiz 3.1-3.3",
+              "score": "0",
               "percent": null,
               "group": "Ethos",
               "due": "Oct 15, 2026"
             },
             {
-              "title": "Dropbox Quiz 3.1-3.3",
-              "score": "0",
+              "title": "Dropbox Week 9 Homework",
+              "score": "100",
               "percent": null,
               "group": "Ethos",
               "due": "Oct 15, 2026"
@@ -3532,7 +3548,7 @@ window.RECAP_DATA = {
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 29, 2026"
+              "due": "Oct 26, 2026"
             },
             {
               "title": "Dropbox Test Unit 3",
@@ -3546,28 +3562,35 @@ window.RECAP_DATA = {
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 4, 2026"
+              "due": "Oct 30, 2026"
             },
             {
               "title": "Dropbox Week 12 Homework",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 5, 2026"
+              "due": "Nov 05, 2026"
             },
             {
               "title": "Dropbox Unit Circle Quiz",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 5, 2026"
+              "due": "Nov 05, 2026"
             },
             {
               "title": "Drop box Quiz 4.1-4.4",
               "score": "96",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 5, 2026"
+              "due": "Nov 05, 2026"
+            },
+            {
+              "title": "Unit Circle Quiz",
+              "score": "0",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Nov 10, 2026"
             },
             {
               "title": "Dropbox Week 13 Homework",
@@ -3584,11 +3607,11 @@ window.RECAP_DATA = {
               "due": "Nov 12, 2026"
             },
             {
-              "title": "Unit Circle Quiz",
+              "title": "Quiz 4.1-4.4",
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 13, 2026"
+              "due": "Nov 16, 2026"
             },
             {
               "title": "Dropbox Test Unit 4",
@@ -3598,25 +3621,39 @@ window.RECAP_DATA = {
               "due": "Nov 19, 2026"
             },
             {
-              "title": "Quiz 4.1-4.4",
-              "score": "0",
-              "percent": null,
-              "group": "Ethos",
-              "due": "Nov 20, 2026"
-            },
-            {
               "title": "QUIZ 4.5 - 4.8",
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Dec 1, 2026"
+              "due": "Nov 25, 2026"
             },
             {
               "title": "Test Unit 4",
               "score": "0",
               "percent": null,
               "group": "Ethos",
-              "due": "Dec 7, 2026"
+              "due": "Dec 01, 2026"
+            },
+            {
+              "title": "Fall Final Exam",
+              "score": "0",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Dec 08, 2026"
+            },
+            {
+              "title": "Dropbox Fall Final Exam",
+              "score": "84",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Dec 11, 2026"
+            },
+            {
+              "title": "Sync Session Attendance",
+              "score": "0",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Dec 11, 2026"
             }
           ]
         },
@@ -3626,7 +3663,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos live pull Tue Dec 15 3:49 PM CT (Assignments 32 of 47) · 2 zero(s) · 15 with no grade posted (47 items)",
+          "note": "87% · Ethos live pull Wed Dec 16 12:07 AM CT (Assignments 32 of 47) · 2 zero(s) · 15 with no grade posted (47 items)",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
@@ -3835,7 +3872,7 @@ window.RECAP_DATA = {
               "score": "78",
               "percent": null,
               "group": "Ethos",
-              "due": "Oct 8, 2026"
+              "due": "Oct 08, 2026"
             },
             {
               "title": "Concept Module 2: Know Your Terms",
@@ -3877,7 +3914,7 @@ window.RECAP_DATA = {
               "score": "83",
               "percent": null,
               "group": "Ethos",
-              "due": "Nov 2, 2026"
+              "due": "Nov 02, 2026"
             },
             {
               "title": "Social Location Map Assignment",
@@ -3926,21 +3963,28 @@ window.RECAP_DATA = {
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Dec 3, 2026"
+              "due": "Dec 03, 2026"
             },
             {
               "title": "Concept Module 2: Social Change",
               "score": "88",
               "percent": null,
               "group": "Ethos",
-              "due": "Dec 7, 2026"
+              "due": "Dec 07, 2026"
             },
             {
               "title": "DQ6: Social Change",
               "score": "100",
               "percent": null,
               "group": "Ethos",
-              "due": "Dec 9, 2026"
+              "due": "Dec 09, 2026"
+            },
+            {
+              "title": "Sociology Final Exam (LockDown Browser Enabled)",
+              "score": "86",
+              "percent": null,
+              "group": "Ethos",
+              "due": "Dec 18, 2026"
             },
             {
               "title": "Sociological Scavenger Hunt #6",
@@ -4149,7 +4193,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 84.74% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4286,11 +4330,11 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Tue Dec 15 8:09 PM CT pull: 96.8% unchanged."
+          "note": "Wed Dec 16 12:08 AM CT pull: 96.8% unchanged."
         }
       ],
       "ethos_status": "ok",
-      "ethos_pulled": "Tue Dec 15 3:49 PM CT"
+      "ethos_pulled": "Wed Dec 16 12:07 AM CT"
     }
   }
 };
