@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Wednesday, Dec 16, 2026 · 4:13 PM CT",
+  "updated": "Wednesday, Dec 16, 2026 · 4:55 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Wed Dec 16 ~4:55 PM CT recap (live Canvas, observer data filtered to Olen): all course grades unchanged since 4:13 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. No new submissions or graded work since the Tue Dec 15 recap. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I review session Thu 11:30 AM; Algebra I semester exam Friday morning. No new Canvas inbox messages or announcements.",
         "Wed Dec 16 ~4:13 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 12:12 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 12:12 PM publish. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
         "Wed Dec 16 ~12:12 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 8:07 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 8:07 AM publish. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
         "Wed Dec 16 ~8:07 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 4:14 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 4:14 AM publish. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I semester exam Friday.",
@@ -482,7 +483,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Wed Dec 16 4:13 PM CT pull: 87.92% unchanged."
+          "note": "Wed Dec 16 4:55 PM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -787,7 +788,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Wed Dec 16 4:13 PM CT pull: 98.4% unchanged."
+          "note": "Wed Dec 16 4:55 PM CT pull: 98.4% unchanged."
         },
         {
           "name": "Algebra I",
@@ -1013,7 +1014,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Wed Dec 16 4:13 PM CT pull: 32.39% unchanged."
+          "note": "Wed Dec 16 4:55 PM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1338,7 +1339,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Wed Dec 16 4:13 PM CT pull: 86.13% unchanged."
+          "note": "Wed Dec 16 4:55 PM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1560,7 +1561,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Wed Dec 16 4:13 PM CT pull: 89.66% unchanged."
+          "note": "Wed Dec 16 4:55 PM CT pull: 89.66% unchanged."
         },
         {
           "name": "Biology",
@@ -1905,7 +1906,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Wed Dec 16 4:13 PM CT pull: 75.55% unchanged."
+          "note": "Wed Dec 16 4:55 PM CT pull: 75.55% unchanged."
         },
         {
           "name": "English I",
@@ -2193,7 +2194,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Wed Dec 16 4:13 PM CT pull: 83.93% unchanged."
+          "note": "Wed Dec 16 4:55 PM CT pull: 83.93% unchanged."
         }
       ]
     },
@@ -4348,4 +4349,4 @@ window.RECAP_DATA = {
       "ethos_pulled": "Wed Dec 16 4:13 PM CT"
     }
   }
-};
+}
