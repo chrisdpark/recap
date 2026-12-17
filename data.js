@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, December 17, 2026 · 12:10 PM CT",
+  "updated": "Thursday, December 17, 2026 · 4:13 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Thu Dec 17 4:13 PM CT check (live Canvas, observer data filtered to Olen): Biology 75.55 -> 75.53 because 8 previously posted Biology assignments are no longer in Canvas (Cell Analogy Project, Creation Journals - Unit One, Design a Molecule (in class), Enzyme Station Rotation, Lab 02: Microscopy, Lab 03: Enzymes, Lab 4: Photosynthesis, Pogil - Interpreting Data (in class)); the Biology grade list now has 37 posted items. Other course grades unchanged since 12:10 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Fri Dec 18: Algebra I semester exam in the morning.",
         "Thu Dec 17 12:09 PM CT check (live Canvas, observer data filtered to Olen): World Geography 89.66 -> 88.83 (Semester 1 Exam (Proctored) submitted Thu Dec 17 10:26 AM CT, graded 88/100 and posted 10:35 AM CT; it is no longer on the work list as due). Other course grades unchanged since 8:09 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.55, English I 83.93. Other work lists and grade lists rebuilt from live assignments and match the 8:09 AM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Fri Dec 18: Algebra I semester exam in the morning.",
         "Thu Dec 17 8:09 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 4:09 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 4:09 AM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Today Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I review session 11:30 AM; Algebra I semester exam Friday morning.",
         "Thu Dec 17 4:09 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 12:06 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 12:06 AM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I review session Thu 11:30 AM; Algebra I semester exam Friday morning.",
@@ -484,7 +485,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 87.92% unchanged."
+          "note": "Thu Dec 17 4:13 PM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -789,7 +790,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 98.4% unchanged."
+          "note": "Thu Dec 17 4:13 PM CT pull: 98.4% unchanged."
         },
         {
           "name": "Algebra I",
@@ -1015,7 +1016,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 32.39% unchanged."
+          "note": "Thu Dec 17 4:13 PM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1340,7 +1341,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 86.13% unchanged."
+          "note": "Thu Dec 17 4:13 PM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1563,14 +1564,14 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 88.83% (was 89.66%)."
+          "note": "Thu Dec 17 4:13 PM CT pull: 88.83% unchanged."
         },
         {
           "name": "Biology",
           "teacher": "DeGrenier",
           "period": "P7",
           "source": "canvas",
-          "grade": 75.55,
+          "grade": 75.53,
           "work": [
             {
               "title": "Creation Journal Discussion (Journals 1 - 4)",
@@ -1605,13 +1606,6 @@ window.RECAP_DATA = {
               "percent": 25.0,
               "group": "Formative Assessment",
               "due": "Nov 11"
-            },
-            {
-              "title": "Cell Analogy Project",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Summative Assessment",
-              "due": "Sep 23"
             },
             {
               "title": "Cell Organelle Crossword Puzzle",
@@ -1670,13 +1664,6 @@ window.RECAP_DATA = {
               "due": "Nov 13"
             },
             {
-              "title": "Creation Journals - Unit One",
-              "score": "7/40",
-              "percent": 17.5,
-              "group": "Formative Assessment",
-              "due": "Sep 9"
-            },
-            {
               "title": "Creation Journals 5: Cellular Unit",
               "score": "5/10",
               "percent": 50.0,
@@ -1712,13 +1699,6 @@ window.RECAP_DATA = {
               "due": "Oct 30"
             },
             {
-              "title": "Design a Molecule (in class)",
-              "score": "100/100",
-              "percent": 100.0,
-              "group": "Formative Assessment",
-              "due": "Sep 1"
-            },
-            {
               "title": "Digital Punnett Squares",
               "score": "100/100",
               "percent": 100.0,
@@ -1731,13 +1711,6 @@ window.RECAP_DATA = {
               "percent": 96.0,
               "group": "Formative Assessment",
               "due": "Sep 13"
-            },
-            {
-              "title": "Enzyme Station Rotation ",
-              "score": "79/100",
-              "percent": 79.0,
-              "group": "Formative Assessment",
-              "due": "Sep 9"
             },
             {
               "title": "Get to Know You Submission",
@@ -1754,25 +1727,11 @@ window.RECAP_DATA = {
               "due": "Aug 26"
             },
             {
-              "title": "Lab 02: Microscopy",
-              "score": "50/100",
-              "percent": 50.0,
-              "group": "Formative Assessment",
-              "due": "Sep 14"
-            },
-            {
               "title": "Lab 03 Post Post Lab (FA)",
               "score": "89.17/100",
               "percent": 89.17,
               "group": "Formative Assessment",
               "due": "Oct 6"
-            },
-            {
-              "title": "Lab 03: Enzymes",
-              "score": "80/100",
-              "percent": 80.0,
-              "group": "Formative Assessment",
-              "due": "Sep 29"
             },
             {
               "title": "Lab 05: Cellular Respiration",
@@ -1801,13 +1760,6 @@ window.RECAP_DATA = {
               "percent": 92.0,
               "group": "Formative Assessment",
               "due": "Dec 7"
-            },
-            {
-              "title": "Lab 4: Photosynthesis",
-              "score": "75/100",
-              "percent": 75.0,
-              "group": "Formative Assessment",
-              "due": "Oct 16"
             },
             {
               "title": "Lab Safety Agreement",
@@ -1859,13 +1811,6 @@ window.RECAP_DATA = {
               "due": "Dec 1"
             },
             {
-              "title": "Pogil - Interpreting Data (in class)",
-              "score": "83/100",
-              "percent": 83.0,
-              "group": "Formative Assessment",
-              "due": "Aug 26"
-            },
-            {
               "title": "Sex Linked Case Study ",
               "score": "100/100",
               "percent": 100.0,
@@ -1908,7 +1853,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 75.55% unchanged."
+          "note": "Thu Dec 17 4:13 PM CT pull: 75.53% (was 75.55%)."
         },
         {
           "name": "English I",
@@ -2196,13 +2141,14 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 83.93% unchanged."
+          "note": "Thu Dec 17 4:13 PM CT pull: 83.93% unchanged."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Thu Dec 17 4:13 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
         "Thu Dec 17 12:09 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8; a new Apologetics assignment \"Class Engagement: Quarter 3 (1 of 3)\", due Jan 29, 2027, was posted but is not yet due or graded). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
         "Thu Dec 17 8:09 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
         "Thu Dec 17 4:09 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos live pull Thu Dec 17 4:10 AM CT (autofilled sign-in, no MFA; all five detail pages ok): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. English 12 rose 94% -> 96% since the last good Ethos pull (Wed Dec 16 3:50 PM CT); Physics 79%, Government 83%, Precalculus 84%, Sociology 87% unchanged. Newly posted English 12 grades include Fall Final Exam 96, Macbeth Unit Test 99, and several Membean items at 100. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
@@ -4224,7 +4170,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 84.74% unchanged."
+          "note": "Thu Dec 17 4:13 PM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4361,7 +4307,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Thu Dec 17 12:09 PM CT pull: 96.8% unchanged."
+          "note": "Thu Dec 17 4:13 PM CT pull: 96.8% unchanged."
         }
       ],
       "ethos_status": "logged_out_kept_last_good",
