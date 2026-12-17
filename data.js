@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, Dec 17, 2026 · 4:09 AM CT",
+  "updated": "Thursday, December 17, 2026 · 8:09 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Thu Dec 17 8:09 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 4:09 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 4:09 AM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Today Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I review session 11:30 AM; Algebra I semester exam Friday morning.",
         "Thu Dec 17 4:09 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 12:06 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 12:06 AM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I review session Thu 11:30 AM; Algebra I semester exam Friday morning.",
         "Thu Dec 17 12:06 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 8:08 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 8:08 PM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Today Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I review session 11:30 AM; Algebra I semester exam Friday morning.",
         "Wed Dec 16 8:08 PM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 5:20 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 5:20 PM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I review session Thu 11:30 AM; Algebra I semester exam Friday morning.",
@@ -482,7 +483,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 87.92% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -787,7 +788,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 98.4% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 98.4% unchanged."
         },
         {
           "name": "Algebra I",
@@ -1013,7 +1014,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 32.39% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1338,7 +1339,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 86.13% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1560,7 +1561,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 89.66% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 89.66% unchanged."
         },
         {
           "name": "Biology",
@@ -1905,7 +1906,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 75.55% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 75.55% unchanged."
         },
         {
           "name": "English I",
@@ -2193,13 +2194,14 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 83.93% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 83.93% unchanged."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Thu Dec 17 8:09 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
         "Thu Dec 17 4:09 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos live pull Thu Dec 17 4:10 AM CT (autofilled sign-in, no MFA; all five detail pages ok): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. English 12 rose 94% -> 96% since the last good Ethos pull (Wed Dec 16 3:50 PM CT); Physics 79%, Government 83%, Precalculus 84%, Sociology 87% unchanged. Newly posted English 12 grades include Fall Final Exam 96, Macbeth Unit Test 99, and several Membean items at 100. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
         "Thu Dec 17 12:06 AM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 16 3:50 PM CT): English 12 94%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
         "Wed Dec 16 8:08 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 16 3:50 PM CT): English 12 94%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: Precalculus Final Exam Part 2 Fri Dec 18; English 12 Fall Final Exam and Physics Semester 1 Final Thu Dec 17; Sociology Final Exam Fri Dec 18.",
@@ -2228,7 +2230,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 96,
-          "note": "96% · Ethos live pull Thu Dec 17 4:10 AM CT (Assignments 36 of 50) · 0 zero(s) · 14 with no grade posted (50 items)",
+          "note": "96% · Ethos kept from last good live pull Thu Dec 17 4:10 AM CT (Ethos logged out, login form blank this run) (Assignments 36 of 50) · 0 zero(s) · 14 with no grade posted (50 items)",
           "work": [
             {
               "title": "Membean due 11/15!",
@@ -2576,7 +2578,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 79,
-          "note": "79% · Ethos live pull Thu Dec 17 4:10 AM CT (Assignments 39 of 49) · 5 zero(s) · 10 with no grade posted (49 items)",
+          "note": "79% · Ethos kept from last good live pull Thu Dec 17 4:10 AM CT (Ethos logged out, login form blank this run) (Assignments 39 of 49) · 5 zero(s) · 10 with no grade posted (49 items)",
           "work": [
             {
               "title": "Lockdown Browser Tutorial",
@@ -2951,7 +2953,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 83,
-          "note": "83% · Ethos live pull Thu Dec 17 4:10 AM CT (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items)",
+          "note": "83% · Ethos kept from last good live pull Thu Dec 17 4:10 AM CT (Ethos logged out, login form blank this run) (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items)",
           "work": [
             {
               "title": "Synch #1 Make Up",
@@ -3297,7 +3299,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 84,
-          "note": "84% · Ethos live pull Thu Dec 17 4:10 AM CT (Assignments 38 of 41) · 16 zero(s) · 3 with no grade posted (41 items)",
+          "note": "84% · Ethos kept from last good live pull Thu Dec 17 4:10 AM CT (Ethos logged out, login form blank this run) (Assignments 38 of 41) · 16 zero(s) · 3 with no grade posted (41 items)",
           "work": [
             {
               "title": "Quiz 1.1 - 1.3",
@@ -3689,7 +3691,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · Ethos live pull Thu Dec 17 4:10 AM CT (Assignments 32 of 47) · 2 zero(s) · 15 with no grade posted (47 items)",
+          "note": "87% · Ethos kept from last good live pull Thu Dec 17 4:10 AM CT (Ethos logged out, login form blank this run) (Assignments 32 of 47) · 2 zero(s) · 15 with no grade posted (47 items)",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
@@ -4219,7 +4221,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 84.74% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4356,10 +4358,10 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Thu Dec 17 4:09 AM CT pull: 96.8% unchanged."
+          "note": "Thu Dec 17 8:09 AM CT pull: 96.8% unchanged."
         }
       ],
-      "ethos_status": "ok",
+      "ethos_status": "logged_out_kept_last_good",
       "ethos_pulled": "Thu Dec 17 4:10 AM CT"
     }
   }
