@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, December 17, 2026 · 4:13 PM CT",
+  "updated": "Thursday, December 17, 2026 · 4:51 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Thu Dec 17 4:51 PM CT 5 PM recap (live Canvas, observer data filtered to Olen): all course grades unchanged since 4:13 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 4:13 PM publish. World Geography Semester 1 Exam (Proctored) is done, graded 88/100. Fri Dec 18: Algebra I semester exam in the morning. No new Canvas inbox messages or announcements since the Wed Dec 16 recap.",
         "Thu Dec 17 4:13 PM CT check (live Canvas, observer data filtered to Olen): Biology 75.55 -> 75.53 because 8 previously posted Biology assignments are no longer in Canvas (Cell Analogy Project, Creation Journals - Unit One, Design a Molecule (in class), Enzyme Station Rotation, Lab 02: Microscopy, Lab 03: Enzymes, Lab 4: Photosynthesis, Pogil - Interpreting Data (in class)); the Biology grade list now has 37 posted items. Other course grades unchanged since 12:10 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Fri Dec 18: Algebra I semester exam in the morning.",
         "Thu Dec 17 12:09 PM CT check (live Canvas, observer data filtered to Olen): World Geography 89.66 -> 88.83 (Semester 1 Exam (Proctored) submitted Thu Dec 17 10:26 AM CT, graded 88/100 and posted 10:35 AM CT; it is no longer on the work list as due). Other course grades unchanged since 8:09 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.55, English I 83.93. Other work lists and grade lists rebuilt from live assignments and match the 8:09 AM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Fri Dec 18: Algebra I semester exam in the morning.",
         "Thu Dec 17 8:09 AM CT check (live Canvas, observer data filtered to Olen): all course grades unchanged since 4:09 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 89.66, Biology 75.55, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 4:09 AM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Today Thu Dec 17: World Geography Semester 1 Exam (Proctored) 11:59 PM; Algebra I review session 11:30 AM; Algebra I semester exam Friday morning.",
@@ -485,7 +486,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Thu Dec 17 4:13 PM CT pull: 87.92% unchanged."
+          "note": "Thu Dec 17 4:51 PM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -790,7 +791,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Thu Dec 17 4:13 PM CT pull: 98.4% unchanged."
+          "note": "Thu Dec 17 4:51 PM CT pull: 98.4% unchanged."
         },
         {
           "name": "Algebra I",
@@ -1016,7 +1017,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 17 4:13 PM CT pull: 32.39% unchanged."
+          "note": "Thu Dec 17 4:51 PM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1341,7 +1342,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Thu Dec 17 4:13 PM CT pull: 86.13% unchanged."
+          "note": "Thu Dec 17 4:51 PM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1564,7 +1565,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Thu Dec 17 4:13 PM CT pull: 88.83% unchanged."
+          "note": "Thu Dec 17 4:51 PM CT pull: 88.83% unchanged."
         },
         {
           "name": "Biology",
@@ -1853,7 +1854,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 17 4:13 PM CT pull: 75.53% (was 75.55%)."
+          "note": "Thu Dec 17 4:51 PM CT pull: 75.53% unchanged."
         },
         {
           "name": "English I",
@@ -2141,7 +2142,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 17 4:13 PM CT pull: 83.93% unchanged."
+          "note": "Thu Dec 17 4:51 PM CT pull: 83.93% unchanged."
         }
       ]
     },
