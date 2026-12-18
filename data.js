@@ -1,13 +1,13 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, December 17, 2026 · 8:08 PM CT",
+  "updated": "Friday, December 18, 2026 · 12:15 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Fri Dec 18 12:15 AM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, grade lists and work lists unchanged since the 8:08 PM publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. New in Biology: 5 assignments for January were posted (Classification Speed Dating, Dichotomous Key, Creation Journal 11, Creation Journal 12, Pathogen Wanted Poster), none graded yet, so the Biology grade is unaffected. Schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged; no Geography schedule page for Dec 14-18 is posted yet. Today Fri Dec 18: Algebra I semester exam in the morning.",
         "Thu Dec 17 8:08 PM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, grade lists and work lists unchanged since the 5:17 PM publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged; no Geography schedule page for Dec 14-18 is posted yet. Fri Dec 18: Algebra I semester exam in the morning.",
         "Thu Dec 17 4:51 PM CT 5 PM recap (live Canvas, observer data filtered to Olen): all course grades unchanged since 4:13 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Work lists and grade lists rebuilt from live assignments and match the 4:13 PM publish. World Geography Semester 1 Exam (Proctored) is done, graded 88/100. Fri Dec 18: Algebra I semester exam in the morning. No new Canvas inbox messages or announcements since the Wed Dec 16 recap.",
-        "Thu Dec 17 4:13 PM CT check (live Canvas, observer data filtered to Olen): Biology 75.55 -> 75.53 because 8 previously posted Biology assignments are no longer in Canvas (Cell Analogy Project, Creation Journals - Unit One, Design a Molecule (in class), Enzyme Station Rotation, Lab 02: Microscopy, Lab 03: Enzymes, Lab 4: Photosynthesis, Pogil - Interpreting Data (in class)); the Biology grade list now has 37 posted items. Other course grades unchanged since 12:10 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Fri Dec 18: Algebra I semester exam in the morning.",
-        "Thu Dec 17 12:09 PM CT check (live Canvas, observer data filtered to Olen): World Geography 89.66 -> 88.83 (Semester 1 Exam (Proctored) submitted Thu Dec 17 10:26 AM CT, graded 88/100 and posted 10:35 AM CT; it is no longer on the work list as due). Other course grades unchanged since 8:09 AM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.55, English I 83.93. Other work lists and grade lists rebuilt from live assignments and match the 8:09 AM publish; schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Fri Dec 18: Algebra I semester exam in the morning."
+        "Thu Dec 17 4:13 PM CT check (live Canvas, observer data filtered to Olen): Biology 75.55 -> 75.53 because 8 previously posted Biology assignments are no longer in Canvas (Cell Analogy Project, Creation Journals - Unit One, Design a Molecule (in class), Enzyme Station Rotation, Lab 02: Microscopy, Lab 03: Enzymes, Lab 4: Photosynthesis, Pogil - Interpreting Data (in class)); the Biology grade list now has 37 posted items. Other course grades unchanged since 12:10 PM. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Schedule pages (Algebra Unit 2/Unit 3, Geography Week 4 Dec 7-11, Biology lab schedule) unchanged. Fri Dec 18: Algebra I semester exam in the morning."
       ],
       "courses": [
         {
@@ -466,7 +466,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 87.92% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -771,7 +771,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 98.4% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 98.4% unchanged."
         },
         {
           "name": "Algebra I",
@@ -997,7 +997,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 32.39% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 32.39% unchanged."
         },
         {
           "name": "German I",
@@ -1322,7 +1322,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 86.13% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1545,7 +1545,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 88.83% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 88.83% unchanged."
         },
         {
           "name": "Biology",
@@ -1834,7 +1834,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 75.53% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 75.53% unchanged."
         },
         {
           "name": "English I",
@@ -2122,17 +2122,17 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 83.93% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 83.93% unchanged."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Fri Dec 18 12:15 AM CT check: live Canvas unchanged since the 8:08 PM publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are as currently published, kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals today Fri Dec 18: Precalculus Final Exam Part 2 and Sociology Final Exam.",
         "Thu Dec 17 8:08 PM CT check: live Canvas unchanged since the 5:17 PM publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are as currently published, kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
         "Thu Dec 17 ~5:16 PM CT 5 PM recap (live Canvas): Canvas unchanged since yesterday's recap (Apologetics 84.74, Graphic Design 96.8; nothing due through Sat Dec 19 or through Thu Dec 24, no missing/late/zero work, nothing newly submitted or graded, no new announcements or messages; no schedule pages posted in either course). Apologetics \"Class Engagement: Quarter 3 (1 of 3)\" (due Jan 29, 2027) is posted, not yet due or graded. Ethos as of 4:10 AM CT today (not refreshed this afternoon; afternoon Ethos checks were logged out): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Since yesterday's recap (Ethos 3:50 PM CT Wed Dec 16): English 12 94% -> 96% with 15 newly posted grades incl. Fall Final Exam 96 and Macbeth Unit Test 99; other Ethos courses unchanged. Finals: Fri Dec 18 Precalculus Final Exam Part 2 (no grade yet) and Sociology Final Exam (already posted 86); Physics Semester 1 Final (Zoom/GAC sync) today Thu Dec 17 had no grade posted as of 4:10 AM. Ethos courses end Dec 18.",
-        "Thu Dec 17 4:13 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18.",
-        "Thu Dec 17 12:09 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8; a new Apologetics assignment \"Class Engagement: Quarter 3 (1 of 3)\", due Jan 29, 2027, was posted but is not yet due or graded). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18."
+        "Thu Dec 17 4:13 PM CT check: live Canvas unchanged (Apologetics 84.74, Graphic Design 96.8). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 17 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals: English 12 Fall Final Exam and Physics Semester 1 Final today Thu Dec 17; Precalculus Final Exam Part 2 and Sociology Final Exam Fri Dec 18."
       ],
       "courses": [
         {
@@ -4132,7 +4132,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 84.74% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4269,7 +4269,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Thu Dec 17 8:08 PM CT pull: 96.8% unchanged."
+          "note": "Fri Dec 18 12:15 AM CT pull: 96.8% unchanged."
         }
       ],
       "ethos_status": "logged_out_kept_last_good",
