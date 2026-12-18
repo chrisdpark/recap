@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Friday, December 18, 2026 · 4:56 PM CT",
+  "updated": "Friday, December 18, 2026 · 5:13 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2136,6 +2136,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Fri Dec 18 5:13 PM CT 5 PM recap (live Canvas): Canvas unchanged since yesterday's recap (Apologetics 84.74, Graphic Design 96.8; nothing due through Mon Dec 21 or the next week, no missing/late/zero work, nothing newly submitted or graded, no new announcements or messages; no schedule pages posted in either course). Ethos as of 4:07 PM CT today: English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, all unchanged since yesterday's recap. Last day of Ethos courses. Finals today: Precalculus Final Exam Part 2 and Sociology Final Exam (already posted 86). Precalculus Final Exam Parts 1 and 2 had no grade posted as of 8:08 AM CT; Precalculus detail did not load at 4:07 PM. Physics Semester 1 Final (Zoom/GAC sync) still has no grade posted.",
         "Fri Dec 18 4:09 PM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the 12:11 PM publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work). Live Ethos pulled Fri Dec 18 4:07 PM CT (login form was autofilled; signed in with one click): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, overall grades unchanged. English 12, Government and Sociology assignment rows unchanged. Physics assignment grades unchanged, but 25 quiz/test/LMS rows now show a blank due date in Ethos. Precalculus gradebook detail showed No records found after retry, so its assignment rows are kept from the last good detail pull (Fri Dec 18 8:08 AM CT). Finals today Fri Dec 18: Precalculus Final Exam Part 2 and Sociology Final Exam.",
         "Fri Dec 18 12:11 PM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the 8:09 AM publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work). Ethos was logged out and the login form was blank this run, so Ethos grades and rows are as previously published, kept from the last good live Ethos pull (Fri Dec 18 8:08 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals today Fri Dec 18: Precalculus Final Exam Part 2 and Sociology Final Exam.",
         "Fri Dec 18 8:09 AM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the 4:13 AM publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work). Live Ethos pulled Fri Dec 18 8:08 AM CT (signed in with the autofilled form; all gradebook detail pages loaded): grades and assignment rows unchanged since the 4:13 AM CT pull: English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Finals today Fri Dec 18: Precalculus Final Exam Part 2 and Sociology Final Exam. Ethos courses end today.",
@@ -4139,7 +4140,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Fri Dec 18 4:09 PM CT pull: 84.74% unchanged."
+          "note": "Fri Dec 18 5:13 PM CT pull: 84.74% unchanged."
         },
         {
           "name": "Graphic Design",
@@ -4276,7 +4277,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Fri Dec 18 4:09 PM CT pull: 96.8% unchanged."
+          "note": "Fri Dec 18 5:13 PM CT pull: 96.8% unchanged."
         }
       ],
       "ethos_status": "live_partial_precalculus_detail_kept",
