@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Monday, December 21, 2026 · 4:52 PM CT",
+  "updated": "Monday, December 21, 2026 · 5:15 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2142,6 +2142,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Mon Dec 21 5:15 PM CT Sky recap (live Canvas, observer data filtered to Sky): Canvas unchanged since Friday's recap and since the Mon Dec 21 4:17 PM CT dashboard check (Apologetics 84.74, Graphic Design 96.8; no missing, late, or upcoming work through the next week; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out with a blank login form at the 3:55 PM CT check, so Ethos grades and rows are kept from the last good live Ethos pull (Mon Dec 21 4:05 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Still ungraded as of that pull: Precalculus Final Exam Part 1 (Dec 16) and Part 2 (Dec 18), and Physics Semester 1 Final - Zoom/GAC Sync (Dec 17). Nothing is due through the next week.",
         "Mon Dec 21 4:17 PM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Mon Dec 21 12:06 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Mon Dec 21 4:17 PM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are as previously published, kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. All five courses ended Dec 18 and show Expired on the Ethos dashboard.",
         "Mon Dec 21 12:06 PM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Mon Dec 21 8:08 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Mon Dec 21 12:06 PM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are as previously published, kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. All five courses ended Dec 18 and show Expired on the Ethos dashboard.",
         "Mon Dec 21 8:08 AM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Mon Dec 21 4:06 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Mon Dec 21 8:08 AM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are as previously published, kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. All five courses ended Dec 18 and show Expired on the Ethos dashboard.",
@@ -4151,7 +4152,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Mon Dec 21 4:17 PM CT pull: 84.74% unchanged."
+          "note": "Mon Dec 21 5:15 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work."
         },
         {
           "name": "Graphic Design",
@@ -4288,11 +4289,11 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Mon Dec 21 4:17 PM CT pull: 96.8% unchanged."
+          "note": "Mon Dec 21 5:15 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work."
         }
       ],
       "ethos_status": "logged_out_kept_last_good",
-      "ethos_pulled": "Kept from last good live Ethos pull Mon Dec 21 4:06 AM CT (Mon Dec 21 4:17 PM CT: Ethos login form was blank, so Ethos was not re-pulled)"
+      "ethos_pulled": "Kept from last good live Ethos pull Mon Dec 21 4:05 AM CT (Mon Dec 21 3:55 PM CT: Ethos login form was blank, so Ethos was not re-pulled for the 5 PM recap)"
     }
   }
 }
