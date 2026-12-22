@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Tuesday, December 22, 2026 · 4:52 PM CT",
+  "updated": "Tuesday, December 22, 2026 · 5:14 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2144,6 +2144,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Tue Dec 22 5:10 PM CT recap (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Tuesday, December 22, 2026 · 4:52 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late, or upcoming work through the next week; nothing newly submitted or graded; no new announcements or messages). Ethos: live capture from the Tue Dec 22 3:55 PM CT Ethos check: English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, unchanged. No Ethos announcements or messages.",
         "Tue Dec 22 4:10 PM CT check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Tuesday, December 22, 2026 · 12:10 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos: live capture from the Tue Dec 22 3:55 PM CT Ethos check (signed in, form was autofilled): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, and every gradebook detail row matches the Tuesday, December 22, 2026 · 12:10 PM CT publish. No Ethos announcements or messages.",
         "Tue Dec 22 12:10 PM CT check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Tuesday, December 22, 2026 · 8:10 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). One Canvas module change: in Apologetics Unit 5.0, the file \"Memory Verses 5-6.pdf\" was replaced by \"Memory Verses 5.pdf\". Ethos was signed in live at Tue Dec 22 12:10 PM CT (login form was autofilled): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, and every gradebook detail row matches the last good live Ethos pull (Mon Dec 21 4:06 AM CT). No Ethos announcements or messages.",
         "Tue Dec 22 8:10 AM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Tuesday, December 22, 2026 · 4:13 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Tue Dec 22 8:10 AM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%.",
@@ -4155,7 +4156,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Tue Dec 22 4:10 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work."
+          "note": "Tue Dec 22 5:10 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work."
         },
         {
           "name": "Graphic Design",
@@ -4292,7 +4293,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Tue Dec 22 4:10 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work."
+          "note": "Tue Dec 22 5:10 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work."
         }
       ],
       "ethos_status": "live_ok",
