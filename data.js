@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Wednesday, December 23, 2026 · 5:00 PM CT",
+  "updated": "Wednesday, December 23, 2026 · 5:21 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2148,6 +2148,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Wed Dec 23 5:21 PM CT Sky 5pm recap (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Wednesday, December 23, 2026 · 4:09 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late, or upcoming work through the next week; nothing newly submitted or graded; no new announcements or messages). Ethos as of 3:55 PM CT today (live capture): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, every gradebook row unchanged since the Wed Dec 23 12:05 PM CT pull. Still no grade posted for Precalculus Final Exam Part 1 (Dec 16) and Part 2 (Dec 18), or Physics Semester 1 Final - Zoom/GAC Sync (Dec 17). No Ethos messages or announcements.",
         "Wed Dec 23 4:09 PM CT check (live Canvas and live Ethos): Canvas grades and work unchanged since the Wednesday, December 23, 2026 · 12:06 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was pulled live at Wed Dec 23 3:55 PM CT: English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, with every gradebook row unchanged since the Wed Dec 23 12:05 PM CT pull. No Ethos messages or announcements.",
         "Wed Dec 23 12:06 PM CT check (live Canvas and live Ethos): Canvas grades and work unchanged since the Wednesday, December 23, 2026 · 8:11 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was pulled live at Wed Dec 23 12:05 PM CT: English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, with every gradebook row unchanged since the Tue Dec 22 3:55 PM CT pull. No Ethos messages or announcements.",
         "Wed Dec 23 8:11 AM CT check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Wednesday, December 23, 2026 · 4:10 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Wed Dec 23 8:12 AM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are kept from the last good live Ethos pull (Tue Dec 22 3:55 PM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%.",
@@ -2162,8 +2163,7 @@ window.RECAP_DATA = {
         "Tue Dec 22 12:14 AM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Monday, December 21, 2026 · 8:10 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Tue Dec 22 12:14 AM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Still ungraded as of that pull: Precalculus Final Exam Part 1 (Dec 16) and Part 2 (Dec 18), and Physics Semester 1 Final - Zoom/GAC Sync (Dec 17).",
         "Mon Dec 21 8:10 PM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Monday, December 21, 2026 · 5:15 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Mon Dec 21 8:10 PM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Still ungraded as of that pull: Precalculus Final Exam Part 1 (Dec 16) and Part 2 (Dec 18), and Physics Semester 1 Final - Zoom/GAC Sync (Dec 17).",
         "Mon Dec 21 5:15 PM CT Sky recap (live Canvas, observer data filtered to Sky): Canvas unchanged since Friday's recap and since the Mon Dec 21 4:17 PM CT dashboard check (Apologetics 84.74, Graphic Design 96.8; no missing, late, or upcoming work through the next week; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out with a blank login form at the 3:55 PM CT check, so Ethos grades and rows are kept from the last good live Ethos pull (Mon Dec 21 4:05 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Still ungraded as of that pull: Precalculus Final Exam Part 1 (Dec 16) and Part 2 (Dec 18), and Physics Semester 1 Final - Zoom/GAC Sync (Dec 17). Nothing is due through the next week.",
-        "Mon Dec 21 4:17 PM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Mon Dec 21 12:06 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Mon Dec 21 4:17 PM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are as previously published, kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. All five courses ended Dec 18 and show Expired on the Ethos dashboard.",
-        "Mon Dec 21 12:06 PM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Mon Dec 21 8:08 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Mon Dec 21 12:06 PM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are as previously published, kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. All five courses ended Dec 18 and show Expired on the Ethos dashboard."
+        "Mon Dec 21 4:17 PM CT check (live Canvas, observer data filtered to Sky): Canvas unchanged since the Mon Dec 21 12:06 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Mon Dec 21 4:17 PM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are as previously published, kept from the last good live Ethos pull (Mon Dec 21 4:06 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. All five courses ended Dec 18 and show Expired on the Ethos dashboard."
       ],
       "courses": [
         {
@@ -2172,7 +2172,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 96,
-          "note": "96% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 36 of 50) · 0 zero(s) · 14 with no grade posted (50 items) · unchanged vs Wed Dec 23 12:05 PM CT",
+          "note": "96% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 36 of 50) · 0 zero(s) · 14 with no grade posted (50 items) · unchanged vs Wed Dec 23 4:09 PM CT publish",
           "work": [
             {
               "title": "Membean due 11/15!",
@@ -2520,7 +2520,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 79,
-          "note": "79% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 39 of 49) · 5 zero(s) · 10 with no grade posted (49 items) · due dates now shown on all rows again (the first 25 were blank Fri Dec 18 afternoon/evening) · unchanged vs Wed Dec 23 12:05 PM CT",
+          "note": "79% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 39 of 49) · 5 zero(s) · 10 with no grade posted (49 items) · due dates now shown on all rows again (the first 25 were blank Fri Dec 18 afternoon/evening) · unchanged vs Wed Dec 23 4:09 PM CT publish",
           "work": [
             {
               "title": "Lockdown Browser Tutorial",
@@ -2895,7 +2895,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 83,
-          "note": "83% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items) · unchanged vs Wed Dec 23 12:05 PM CT",
+          "note": "83% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items) · unchanged vs Wed Dec 23 4:09 PM CT publish",
           "work": [
             {
               "title": "Synch #1 Make Up",
@@ -3241,7 +3241,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 84,
-          "note": "84% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 38 of 41) · 16 zero(s) · 3 with no grade posted (41 items) · gradebook detail loaded live again (it showed No records found Fri Dec 18 4 PM and 8 PM); rows match the last good detail pull Fri Dec 18 8:08 AM CT · unchanged vs Wed Dec 23 12:05 PM CT",
+          "note": "84% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 38 of 41) · 16 zero(s) · 3 with no grade posted (41 items) · gradebook detail loaded live again (it showed No records found Fri Dec 18 4 PM and 8 PM); rows match the last good detail pull Fri Dec 18 8:08 AM CT · unchanged vs Wed Dec 23 4:09 PM CT publish",
           "work": [
             {
               "title": "Quiz 1.1 - 1.3",
@@ -3633,7 +3633,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 32 of 47) · 2 zero(s) · 15 with no grade posted (47 items) · unchanged vs Wed Dec 23 12:05 PM CT",
+          "note": "87% · live Ethos pull Wed Dec 23 3:55 PM CT (Assignments 32 of 47) · 2 zero(s) · 15 with no grade posted (47 items) · unchanged vs Wed Dec 23 4:09 PM CT publish",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
@@ -4163,7 +4163,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Wed Dec 23 4:09 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work."
+          "note": "Wed Dec 23 5:21 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work."
         },
         {
           "name": "Graphic Design",
@@ -4300,7 +4300,7 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Wed Dec 23 4:09 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work."
+          "note": "Wed Dec 23 5:21 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work."
         }
       ],
       "ethos_status": "ok",
