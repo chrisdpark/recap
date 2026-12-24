@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, December 24, 2026 · 8:08 AM CT",
+  "updated": "Thursday, December 24, 2026 · 12:08 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Thu Dec 24 12:08 PM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Thursday, December 24, 2026 · 8:08 AM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page after Week 4 are posted. No new Canvas inbox messages and no new announcements.",
         "Thu Dec 24 8:08 AM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Thursday, December 24, 2026 · 4:10 AM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page after Week 4 are posted. No new Canvas inbox messages and no new announcements.",
         "Thu Dec 24 4:10 AM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Thursday, December 24, 2026 · 12:13 AM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page after Week 4 are posted. No new Canvas inbox messages and no new announcements.",
         "Thu Dec 24 12:13 AM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Wednesday, December 23, 2026 · 8:14 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page after Week 4 are posted. No new Canvas inbox messages and no new announcements.",
@@ -483,7 +484,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 87.92% unchanged."
+          "note": "Thu Dec 24 12:08 PM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -788,7 +789,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 98.4% unchanged. TAPPS Solo - First Class Performance due Jan 15 and TAPPS Solo Performance - Second Class Performance due Jan 29."
+          "note": "Thu Dec 24 12:08 PM CT pull: 98.4% unchanged. TAPPS Solo - First Class Performance due Jan 15 and TAPPS Solo Performance - Second Class Performance due Jan 29."
         },
         {
           "name": "Algebra I",
@@ -1020,7 +1021,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 32.39% unchanged. Semester Exam (100 pts, due Fri Dec 18 9:00 AM CT): the teacher graded it at 11:48 AM CT but no score is posted yet, so it is not in the average."
+          "note": "Thu Dec 24 12:08 PM CT pull: 32.39% unchanged. Semester Exam (100 pts, due Fri Dec 18 9:00 AM CT): the teacher graded it at 11:48 AM CT but no score is posted yet, so it is not in the average."
         },
         {
           "name": "German I",
@@ -1345,7 +1346,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 86.13% unchanged."
+          "note": "Thu Dec 24 12:08 PM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1568,7 +1569,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 88.83% unchanged."
+          "note": "Thu Dec 24 12:08 PM CT pull: 88.83% unchanged."
         },
         {
           "name": "Biology",
@@ -1857,7 +1858,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 75.53% unchanged."
+          "note": "Thu Dec 24 12:08 PM CT pull: 75.53% unchanged."
         },
         {
           "name": "English I",
@@ -2145,13 +2146,14 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 83.93% unchanged. Includes Membean."
+          "note": "Thu Dec 24 12:08 PM CT pull: 83.93% unchanged. Includes Membean."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Thu Dec 24 12:08 PM CT check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Thursday, December 24, 2026 · 8:08 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Thu Dec 24 12:08 PM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 24 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%.",
         "Thu Dec 24 8:08 AM CT check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Thursday, December 24, 2026 · 4:10 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was logged out and the login form was blank at Thu Dec 24 8:08 AM CT, and the saved-login fill is not available in this run, so Ethos grades and rows are kept from the last good live Ethos pull (Thu Dec 24 4:10 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%.",
         "Thu Dec 24 4:10 AM CT check (live Canvas and live Ethos): Canvas grades and work unchanged since the Thursday, December 24, 2026 · 12:13 AM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was pulled live at Thu Dec 24 4:10 AM CT: English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, with every gradebook row unchanged since the Thu Dec 24 12:15 AM CT pull.",
         "Thu Dec 24 12:13 AM CT check (live Canvas and live Ethos): Canvas grades and work unchanged since the Wednesday, December 23, 2026 · 8:14 PM CT publish (Apologetics 84.74, Graphic Design 96.8; no missing, late or upcoming work; nothing newly submitted or graded; no new announcements or messages). Ethos was pulled live at Thu Dec 24 12:15 AM CT: English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, with every gradebook row unchanged since the Wed Dec 23 3:55 PM CT pull.",
@@ -2180,7 +2182,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 96,
-          "note": "96% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 36 of 50) · 0 zero(s) · 14 with no grade posted (50 items) · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 8:08 AM CT)",
+          "note": "96% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 36 of 50) · 0 zero(s) · 14 with no grade posted (50 items) · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 12:08 PM CT)",
           "work": [
             {
               "title": "Membean due 11/15!",
@@ -2528,7 +2530,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 79,
-          "note": "79% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 39 of 49) · 5 zero(s) · 10 with no grade posted (49 items) · due dates now shown on all rows again (the first 25 were blank Fri Dec 18 afternoon/evening) · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 8:08 AM CT)",
+          "note": "79% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 39 of 49) · 5 zero(s) · 10 with no grade posted (49 items) · due dates now shown on all rows again (the first 25 were blank Fri Dec 18 afternoon/evening) · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 12:08 PM CT)",
           "work": [
             {
               "title": "Lockdown Browser Tutorial",
@@ -2903,7 +2905,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 83,
-          "note": "83% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items) · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 8:08 AM CT)",
+          "note": "83% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 34 of 48) · 2 zero(s) · 14 with no grade posted (48 items) · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 12:08 PM CT)",
           "work": [
             {
               "title": "Synch #1 Make Up",
@@ -3249,7 +3251,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 84,
-          "note": "84% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 38 of 41) · 16 zero(s) · 3 with no grade posted (41 items) · gradebook detail loaded live again (it showed No records found Fri Dec 18 4 PM and 8 PM); rows match the last good detail pull Fri Dec 18 8:08 AM CT · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 8:08 AM CT)",
+          "note": "84% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 38 of 41) · 16 zero(s) · 3 with no grade posted (41 items) · gradebook detail loaded live again (it showed No records found Fri Dec 18 4 PM and 8 PM); rows match the last good detail pull Fri Dec 18 8:08 AM CT · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 12:08 PM CT)",
           "work": [
             {
               "title": "Quiz 1.1 - 1.3",
@@ -3641,7 +3643,7 @@ window.RECAP_DATA = {
           "period": "Ethos",
           "source": "Ethos",
           "grade": 87,
-          "note": "87% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 32 of 47) · 2 zero(s) · 15 with no grade posted (47 items) · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 8:08 AM CT)",
+          "note": "87% · live Ethos pull Thu Dec 24 4:10 AM CT (Assignments 32 of 47) · 2 zero(s) · 15 with no grade posted (47 items) · unchanged vs Wed Dec 23 4:09 PM CT publish · kept from last good (Ethos login form blank Thu Dec 24 12:08 PM CT)",
           "work": [
             {
               "title": "Synchro Session Attendance: Units 1-3",
@@ -4171,7 +4173,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 84.74% unchanged. No missing, late, or upcoming work."
+          "note": "Thu Dec 24 12:08 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work."
         },
         {
           "name": "Graphic Design",
@@ -4308,11 +4310,11 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Thu Dec 24 8:08 AM CT pull: 96.8% unchanged. No missing, late, or upcoming work."
+          "note": "Thu Dec 24 12:08 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work."
         }
       ],
       "ethos_status": "logged_out_kept_last_good",
-      "ethos_pulled": "Kept from last good live Ethos pull Thu Dec 24 4:10 AM CT (Thu Dec 24 8:08 AM CT: Ethos login form was blank, so Ethos was not re-pulled)"
+      "ethos_pulled": "Kept from last good live Ethos pull Thu Dec 24 4:10 AM CT (Thu Dec 24 12:08 PM CT: Ethos login form was blank, so Ethos was not re-pulled)"
     }
   }
 }
