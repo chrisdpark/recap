@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Friday, December 25, 2026 · 4:11 PM CT",
+  "updated": "Friday, December 25, 2026 · 4:52 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Fri Dec 25 4:52 PM CT 5 PM recap pull (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Friday, December 25, 2026 · 4:11 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page after Week 4 are posted. No new Canvas inbox messages and no new announcements.",
         "Fri Dec 25 4:11 PM CT 4 PM check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Friday, December 25, 2026 · 12:14 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page after Week 4 are posted. No new Canvas inbox messages and no new announcements.",
         "Fri Dec 25 12:14 PM CT 12 PM check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Friday, December 25, 2026 · 8:11 AM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page after Week 4 are posted. No new Canvas inbox messages and no new announcements.",
         "Fri Dec 25 8:11 AM CT 8 AM check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Friday, December 25, 2026 · 4:11 AM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page after Week 4 are posted. No new Canvas inbox messages and no new announcements.",
@@ -32,8 +33,7 @@ window.RECAP_DATA = {
         "Tue Dec 22 12:14 AM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Monday, December 21, 2026 · 8:10 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page for this week are posted. Upcoming on the Canvas calendars: Intro to Worship Culture TAPPS solo performances Jan 15 and Jan 29, and Biology January assignments due Jan 13-20. No new Canvas inbox messages and no new announcements.",
         "Mon Dec 21 8:10 PM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Monday, December 21, 2026 · 5:15 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page for this week are posted. Nothing due on the Canvas calendars this week (Dec 21-25); Intro to Worship Culture has TAPPS solo performances Jan 15 and Jan 29, and Biology has January assignments due Jan 13-20. No new Canvas inbox messages and no new announcements.",
         "Mon Dec 21 4:52 PM CT 5 PM recap pull (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Monday, December 21, 2026 · 4:17 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages unchanged; no Algebra Unit 3 schedule page and no Geography schedule page for this week are posted. Nothing due on the Canvas calendars this week (Dec 21-25). No new Canvas inbox messages and no new announcements.",
-        "Mon Dec 21 4:17 PM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Mon Dec 21 12:06 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18 8:16 PM CT. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page for Dec 14-18 are posted. Nothing due on the Canvas calendars this week (Dec 21-25); Intro to Worship Culture has TAPPS solo performances Jan 15 and Jan 29, and Biology has January assignments due Jan 13-20. No new Canvas inbox messages and no new announcements.",
-        "Mon Dec 21 12:06 PM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Mon Dec 21 8:08 AM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18 8:16 PM CT. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page for Dec 14-18 are posted. Nothing due on the Canvas calendars this week (Dec 21-25); Intro to Worship Culture has TAPPS solo performances Jan 15 and Jan 29, and Biology has January assignments due Jan 13-20. No new Canvas inbox messages and no new announcements."
+        "Mon Dec 21 4:17 PM CT check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Mon Dec 21 12:06 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18 8:16 PM CT. Schedule pages (Algebra Unit 2, Geography Week 4 Dec 7-11, Biology lab schedule and lab doc, English Membean) unchanged; no Algebra Unit 3 schedule page and no Geography schedule page for Dec 14-18 are posted. Nothing due on the Canvas calendars this week (Dec 21-25); Intro to Worship Culture has TAPPS solo performances Jan 15 and Jan 29, and Biology has January assignments due Jan 13-20. No new Canvas inbox messages and no new announcements."
       ],
       "courses": [
         {
@@ -492,7 +492,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Fri Dec 25 4:11 PM CT pull: 87.92% unchanged."
+          "note": "Fri Dec 25 4:52 PM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -797,7 +797,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Fri Dec 25 4:11 PM CT pull: 98.4% unchanged. TAPPS Solo - First Class Performance due Jan 15 and TAPPS Solo Performance - Second Class Performance due Jan 29."
+          "note": "Fri Dec 25 4:52 PM CT pull: 98.4% unchanged. TAPPS Solo - First Class Performance due Jan 15 and TAPPS Solo Performance - Second Class Performance due Jan 29."
         },
         {
           "name": "Algebra I",
@@ -1029,7 +1029,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Fri Dec 25 4:11 PM CT pull: 32.39% unchanged. Semester Exam (100 pts, due Fri Dec 18 9:00 AM CT): the teacher graded it at 11:48 AM CT but no score is posted yet, so it is not in the average."
+          "note": "Fri Dec 25 4:52 PM CT pull: 32.39% unchanged. Semester Exam (100 pts, due Fri Dec 18 9:00 AM CT): the teacher graded it at 11:48 AM CT but no score is posted yet, so it is not in the average."
         },
         {
           "name": "German I",
@@ -1354,7 +1354,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Fri Dec 25 4:11 PM CT pull: 86.13% unchanged."
+          "note": "Fri Dec 25 4:52 PM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1577,7 +1577,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Fri Dec 25 4:11 PM CT pull: 88.83% unchanged."
+          "note": "Fri Dec 25 4:52 PM CT pull: 88.83% unchanged."
         },
         {
           "name": "Biology",
@@ -1866,7 +1866,7 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Fri Dec 25 4:11 PM CT pull: 75.53% unchanged."
+          "note": "Fri Dec 25 4:52 PM CT pull: 75.53% unchanged."
         },
         {
           "name": "English I",
@@ -2154,7 +2154,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Fri Dec 25 4:11 PM CT pull: 83.93% unchanged. Includes Membean."
+          "note": "Fri Dec 25 4:52 PM CT pull: 83.93% unchanged. Includes Membean."
         }
       ]
     },
