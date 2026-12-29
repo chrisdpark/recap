@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Tuesday, December 29, 2026 · 4:53 PM CT",
+  "updated": "Tuesday, December 29, 2026 · 5:17 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2186,6 +2186,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Tue Dec 29 5:17 PM CT Sky recap (live Canvas, observer data filtered to Sky): Canvas unchanged since Monday's recap (Apologetics 84.74, Graphic Design 96.8; no missing, late, or upcoming work through the next week; nothing newly submitted or graded; no new announcements or messages). Ethos as of 3:52 PM CT today: English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, unchanged. Still no grade posted for Precalculus Final Exam Part 1 (Dec 16) and Part 2 (Dec 18), or Physics Semester 1 Final - Zoom/GAC Sync (Dec 17). Nothing due through the next week.",
         "Tue Dec 29 4:06 PM CT 4 PM check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Tuesday, December 29, 2026 · 12:09 PM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Live Ethos pull Tue Dec 29 4:07 PM CT (autofilled sign-in; detail status ok): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, unchanged vs Tue Dec 29 12:07 PM CT.",
         "Tue Dec 29 12:07 PM CT noon check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Tuesday, December 29, 2026 · 8:08 AM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Live Ethos pull Tue Dec 29 12:07 PM CT (autofilled sign-in; detail status ok): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, unchanged vs Tue Dec 29 8:08 AM CT.",
         "Tue Dec 29 8:05 AM CT 8 AM check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Tuesday, December 29, 2026 · 4:07 AM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Live Ethos pull Tue Dec 29 8:06 AM CT (autofilled sign-in; detail status ok): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%, unchanged vs Tue Dec 29 4:07 AM CT.",
@@ -4239,7 +4240,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Tue Dec 29 4:06 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work through the next week."
+          "note": "Tue Dec 29 5:17 PM CT Sky recap: 84.74% unchanged. No missing, late, or upcoming work through the next week. Upcoming: Class Engagement: Quarter 3 (1 of 3), due Jan 29, 2027."
         },
         {
           "name": "Graphic Design",
@@ -4376,11 +4377,11 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Tue Dec 29 4:06 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work through the next week."
+          "note": "Tue Dec 29 5:17 PM CT Sky recap: 96.8% unchanged. No missing, late, or upcoming work through the next week."
         }
       ],
       "ethos_status": "live",
-      "ethos_pulled": "Live Ethos pull Tue Dec 29 4:07 PM CT (autofilled sign-in; detail status ok; grades and rows unchanged vs Tue Dec 29 12:07 PM CT)"
+      "ethos_pulled": "Ethos as of 3:52 PM CT today (Tue Dec 29 4pm login check; status ok; grades and rows unchanged vs Mon Dec 28 recap)"
     }
   }
 }
