@@ -1,5 +1,5 @@
 window.RECAP_DATA = {
-  "updated": "Friday, January 1, 2027 · 4:50 PM CT",
+  "updated": "Friday, January 1, 2027 · 5:12 PM CT",
   "students": {
     "olen": {
       "name": "Olen",
@@ -2214,6 +2214,7 @@ window.RECAP_DATA = {
     "sky": {
       "name": "Sky",
       "attention": [
+        "Fri Jan 1 5:12 PM CT Sky 5pm recap (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since Thursday's recap. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No missing, late, or zero work, and nothing newly submitted or graded. No new Canvas inbox messages. No new announcements. Ethos as of 3:49 PM CT today (status ok): dashboard says Sky is currently enrolled in 4 spring courses — English 12, Physics, Economics, and Precalculus, each Spring 2027 (Jan 4–Apr 30, 2027) with No grade. Spring assignment titles are listed, but every Grade and Due Date cell was blank. No zeros, overdue, or incomplete statuses were shown. No new Ethos messages or announcements. Fall gradebook detail pages were empty and no longer have course cards. Sky Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 30 8:11 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%.",
         "Fri Jan 1 4:02 PM CT 4 PM check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Friday, January 1, 2027 · 12:06 PM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Ethos login form was autofilled and signed in at 3:49 PM CT. The dashboard still says \"This student is currently enrolled in 4 courses\": English 12, Physics, Economics, and Precalculus, each Spring 2027 (Jan 4–Apr 30, 2027) with \"No grade\". Gradebook detail pages listed spring assignment titles, but every Grade and Due Date cell was blank. The fall gradebook detail pages were empty after reload and no longer have course cards to reopen. Sky Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 30 8:11 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%.",
         "Fri Jan 1 12:06 PM CT noon (12 PM) check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Friday, January 1, 2027 · 8:08 AM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Ethos login form was autofilled and signed in at about 12:06 PM CT. The dashboard now says \"This student is currently enrolled in 4 courses\": English 12, Physics, Economics, and Precalculus, each Spring 2027 (Jan 4–Apr 30, 2027) with \"No grade\". Gradebook detail pages listed upcoming spring assignment titles, but every Grade and Due Date cell was blank, and the gradebook counted 0 of 0 assignments. No term selector was available to reopen the fall gradebook. Sky Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 30 8:11 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%.",
         "Fri Jan 1 8:08 AM CT 8 AM check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Friday, January 1, 2027 · 4:06 AM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Ethos login form was autofilled and signed in at 8:08 AM CT, but the dashboard said \"This student is not enrolled in any courses,\" and the gradebook listed no courses. Detail pages were empty after reload; there were no course cards to reopen and no term selector. Sky Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 30 8:11 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. The five Ethos courses are retained from the currently published dashboard.",
@@ -4288,7 +4289,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Fri Jan 1 4:02 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work through the next week."
+          "note": "Fri Jan 1 5:12 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work through the next week."
         },
         {
           "name": "Graphic Design",
@@ -4425,11 +4426,11 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Fri Jan 1 4:02 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work through the next week."
+          "note": "Fri Jan 1 5:12 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work through the next week."
         }
       ],
       "ethos_status": "signed_in_spring_no_grades_kept_last_good",
-      "ethos_pulled": "Kept from last good live Ethos pull Wed Dec 30 8:11 AM CT (signed in Fri Jan 1 3:49 PM CT; dashboard said Sky is currently enrolled in 4 spring courses, all with no grade, and spring assignment rows had blank grades)."
+      "ethos_pulled": "Kept from last good live Ethos pull Wed Dec 30 8:11 AM CT (Ethos as of 3:49 PM CT today, status ok; dashboard said Sky is currently enrolled in 4 spring courses, all with no grade, and spring assignment rows had blank grades)."
     }
   }
-};
+}
