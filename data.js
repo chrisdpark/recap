@@ -1,9 +1,10 @@
 window.RECAP_DATA = {
-  "updated": "Thursday, December 31, 2026 · 8:09 PM CT",
+  "updated": "Friday, January 1, 2027 · 12:07 AM CT",
   "students": {
     "olen": {
       "name": "Olen",
       "attention": [
+        "Fri Jan 1 12:07 AM CT 12 AM check (live Canvas, observer data filtered to Olen): Canvas changes since the Thursday, December 31, 2026 · 8:09 PM CT publish: English I grade 83.93 to 82.46; English I grade list: 1 added, 0 removed, 0 changed. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 82.46. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Schedule pages (Algebra Unit 2, Algebra Unit 3 notes, Geography Week 4 Dec 7-11, Biology lab schedule, English Membean) unchanged. No new Canvas inbox messages. No new announcements.",
         "Thu Dec 31 8:07 PM CT 8 PM check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Thursday, December 31, 2026 · 5:19 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Algebra Unit 3 notes, Geography Week 4 Dec 7-11, Biology lab schedule, English Membean) unchanged. No new Canvas inbox messages. No new announcements.",
         "Thu Dec 31 4:55 PM CT 5 PM recap (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Thursday, December 31, 2026 · 4:08 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39.",
         "Thu Dec 31 4:05 PM CT 4 PM check (live Canvas, observer data filtered to Olen): all Canvas course grades, posted grade lists and work lists unchanged since the Thursday, December 31, 2026 · 12:13 PM CT publish. Grades now: Bible 87.92, Intro to Worship Culture 98.4, Algebra I 32.39, German I 86.13, World Geography 88.83, Biology 75.53, English I 83.93. Algebra I Semester Exam is still graded (Fri Dec 18 11:48 AM CT) with no score posted, so it stays pending review and the Algebra I average is still 32.39. Nothing newly posted, graded or submitted since Fri Dec 18. Schedule pages (Algebra Unit 2, Algebra Unit 3 notes, Geography Week 4 Dec 7-11, Biology lab schedule, English Membean) unchanged. No new Canvas inbox messages. No new announcements.",
@@ -532,7 +533,7 @@ window.RECAP_DATA = {
               "due": "Oct 8"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 87.92% unchanged."
+          "note": "Fri Jan 1 12:07 AM CT pull: 87.92% unchanged."
         },
         {
           "name": "Intro to Worship Culture",
@@ -837,7 +838,7 @@ window.RECAP_DATA = {
               "due": "Sep 29"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 98.4% unchanged. TAPPS Solo - First Class Performance due Jan 15 and TAPPS Solo Performance - Second Class Performance due Jan 29."
+          "note": "Fri Jan 1 12:07 AM CT pull: 98.4% unchanged. TAPPS Solo - First Class Performance due Jan 15 and TAPPS Solo Performance - Second Class Performance due Jan 29."
         },
         {
           "name": "Algebra I",
@@ -1069,7 +1070,7 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 32.39% unchanged. Semester Exam (100 pts, due Fri Dec 18 9:00 AM CT): the teacher graded it at 11:48 AM CT but no score is posted yet, so it is not in the average."
+          "note": "Fri Jan 1 12:07 AM CT pull: 32.39% unchanged. Semester Exam (100 pts, due Fri Dec 18 9:00 AM CT): the teacher graded it at 11:48 AM CT but no score is posted yet, so it is not in the average."
         },
         {
           "name": "German I",
@@ -1394,7 +1395,7 @@ window.RECAP_DATA = {
               "due": "Dec 11"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 86.13% unchanged."
+          "note": "Fri Jan 1 12:07 AM CT pull: 86.13% unchanged."
         },
         {
           "name": "World Geography",
@@ -1617,7 +1618,7 @@ window.RECAP_DATA = {
               "due": "Sep 18"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 88.83% unchanged."
+          "note": "Fri Jan 1 12:07 AM CT pull: 88.83% unchanged."
         },
         {
           "name": "Biology",
@@ -1906,14 +1907,14 @@ window.RECAP_DATA = {
               "due": "Dec 9"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 75.53% unchanged."
+          "note": "Fri Jan 1 12:07 AM CT pull: 75.53% unchanged."
         },
         {
           "name": "English I",
           "teacher": "MacAllister",
           "period": "P8",
           "source": "canvas",
-          "grade": 83.93,
+          "grade": 82.46,
           "work": [
             {
               "title": "Quarter 1 Extra Credit ",
@@ -2125,6 +2126,13 @@ window.RECAP_DATA = {
               "due": "Aug 26"
             },
             {
+              "title": "Semester One Exam ",
+              "score": "81/100",
+              "percent": 81,
+              "group": "Semester Exam (GB)",
+              "due": "Dec 16"
+            },
+            {
               "title": "TKAM Ch. 1-7 ",
               "score": "85/100",
               "percent": 85,
@@ -2194,13 +2202,14 @@ window.RECAP_DATA = {
               "due": "Dec 10"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 83.93% unchanged. Includes Membean."
+          "note": "Fri Jan 1 12:07 AM CT pull: changed from 83.93% to 82.46%. Includes Membean."
         }
       ]
     },
     "sky": {
       "name": "Sky",
       "attention": [
+        "Fri Jan 1 12:07 AM CT 12 AM check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Thursday, December 31, 2026 · 8:09 PM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Ethos login form was autofilled and signed in at 12:07 AM CT, but the dashboard said \"This student is not enrolled in any courses,\" and the gradebook listed no courses. Detail pages were empty after reload; there were no course cards to reopen and no term selector. Sky Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 30 8:11 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. The five Ethos courses are retained from the currently published dashboard.",
         "Thu Dec 31 8:07 PM CT 8 PM check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Thursday, December 31, 2026 · 5:19 PM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Ethos login form was autofilled and signed in at 8:08 PM CT, but the dashboard said \"This student is not enrolled in any courses,\" and the gradebook listed no courses. Detail pages were empty after reload; there were no course cards to reopen and no term selector. Sky Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 30 8:11 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. The five Ethos courses are retained from the currently published dashboard.",
         "Thu Dec 31 5:19 PM CT Sky 5pm recap (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since Wednesday's recap. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Ethos signed in at 3:47 PM CT today, but the dashboard said \"This student is not enrolled in any courses,\" and the gradebook pages were empty. Sky Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 30 8:11 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%.",
         "Thu Dec 31 4:05 PM CT 4 PM check (live Canvas, observer data filtered to Sky): Canvas grades and work unchanged since the Thursday, December 31, 2026 · 12:13 PM CT publish. Grades now: Apologetics 84.74, Graphic Design 96.8. No Apologetics or Graphic Design work needs attention through the next week. No new Canvas inbox messages. No new announcements. Ethos was already signed in at 4:07 PM CT, but the dashboard said \"This student is not enrolled in any courses,\" and the gradebook listed no courses. Detail pages were empty after reload; there were no course cards to reopen and no term selector. Sky Ethos grades and rows are kept from the last good live Ethos pull (Wed Dec 30 8:11 AM CT): English 12 96%, Physics 79%, Government 83%, Precalculus 84%, Sociology 87%. Still no grade posted for Precalculus Final Exam Part 1 (Dec 16) and Part 2 (Dec 18), or Physics Semester 1 Final - Zoom/GAC Sync (Dec 17). Nothing due through the next week. The five Ethos courses are retained from the currently published dashboard.",
@@ -4270,7 +4279,7 @@ window.RECAP_DATA = {
               "due": "Aug 28"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 84.74% unchanged. No missing, late, or upcoming work through the next week."
+          "note": "Fri Jan 1 12:07 AM CT pull: 84.74% unchanged. No missing, late, or upcoming work through the next week."
         },
         {
           "name": "Graphic Design",
@@ -4407,11 +4416,11 @@ window.RECAP_DATA = {
               "due": "Oct 6"
             }
           ],
-          "note": "Thu Dec 31 8:07 PM CT pull: 96.8% unchanged. No missing, late, or upcoming work through the next week."
+          "note": "Fri Jan 1 12:07 AM CT pull: 96.8% unchanged. No missing, late, or upcoming work through the next week."
         }
       ],
       "ethos_status": "signed_in_not_enrolled_kept_last_good",
-      "ethos_pulled": "Kept from last good live Ethos pull Wed Dec 30 8:11 AM CT (signed in Thu Dec 31 8:08 PM CT, but the dashboard said \"This student is not enrolled in any courses.\")"
+      "ethos_pulled": "Kept from last good live Ethos pull Wed Dec 30 8:11 AM CT (signed in Fri Jan 1 12:07 AM CT, but the dashboard said \"This student is not enrolled in any courses.\")"
     }
   }
 }
